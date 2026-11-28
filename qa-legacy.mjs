@@ -26,7 +26,7 @@ try{
  await q.waitForFunction(()=>document.querySelector('#status').textContent.includes('已记住此设备'),{},{timeout:90000});
  await q.locator('#tab-trash').click();
  assert.equal(await q.locator('#trash-panel').isVisible(),true);
- assert.match(await q.locator('#trash-total').textContent(),new RegExp(String(report.trash)));
+ assert.equal(Number((await q.locator('#trash-total').textContent()).replace(/[^0-9]/g,'')),report.trash);
  await q.reload();
  await q.waitForFunction(()=>document.querySelector('#status').textContent.includes('已自动连接 GitHub'),{},{timeout:90000});
  console.log('PASS: actual GitHub API reads restored ledger and recycle bin; refresh retains authentication');

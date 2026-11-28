@@ -1,4 +1,4 @@
-name: Restore original ENWAN content and QA
+name: Restore original ENWAN content and QA (acceptance)
 on:
   push:
     branches: ['qa/legacy-restoration']
@@ -14,6 +14,7 @@ jobs:
         with:
           ref: qa/legacy-restoration
       - name: Fetch verified original legacy assets
+        if: ${{ false }}
         run: |
           git init source
           git -C source remote add origin https://github.com/raynacocobobobo-arch/DND.git
@@ -28,6 +29,7 @@ jobs:
           node --check admin-v73.js
           node --check github-direct-v73.js
       - name: Commit validated data to QA branch only
+        if: ${{ false }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
