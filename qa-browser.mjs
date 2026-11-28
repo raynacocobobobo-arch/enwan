@@ -6,6 +6,7 @@ try{
  const page=await context.newPage();
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:8765/admin-v72.html');
+ await page.locator('#show-auth').click();
  await page.locator('#admin-password').fill(process.env.GH_TEST_TOKEN);
  assert.equal(await page.locator('#remember-device').isChecked(),true);
  await page.locator('#login').click();
@@ -20,7 +21,8 @@ try{
  await page.locator('#tab-live').click();
  await page.locator('#logout').click();
  await page.waitForFunction(()=>!localStorage.getItem('enwan-admin-github-pat-v1'));
- assert.equal(await page.locator('#auth').isVisible(),true);
+ assert.equal(await page.locator('#auth').isVisible(),false);
+ assert.equal(await page.locator('#show-auth').isVisible(),true);
  assert.deepEqual(errors,[]);
  console.log('PASS: real GitHub load, remember device, reload, recycle bin, logout');
 }finally{await browser.close()}
