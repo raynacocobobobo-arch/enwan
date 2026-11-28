@@ -495,17 +495,6 @@
     "git_blob": "894b1e6f1592530d22098dadaf9a982646bda425"
   },
   {
-    "source_key": "R352",
-    "sha256": "8826472a8b1d3e8d61bf8e5b34243ec6fc0ed2ce81c7a1c58b4292f985a3fc40",
-    "file_size": 144300,
-    "assigned_card_id": "A65",
-    "visual_description": "手触摸旧木门",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。手触摸旧木门",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R352.jpeg",
-    "git_blob": "b1b4e4c429908667e8243e480fa7703335eb7d50"
-  },
-  {
     "source_key": "R353",
     "sha256": "e0cea4b84a9a289a9e5a12926fa3276427655c0874e693a068de1169a871f979",
     "file_size": 266643,
@@ -858,17 +847,6 @@
     "git_blob": "0723a57cf6f7fb2174861fb4966cf1c88e9857b4"
   },
   {
-    "source_key": "R424",
-    "sha256": "9a94e7b73c4540948bac7285c1afea45b5c0a06afa4d6762f821b3776a674d95",
-    "file_size": 268236,
-    "assigned_card_id": "A65",
-    "visual_description": "木雕工具与木屑俯拍",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具与木屑俯拍",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R424.jpeg",
-    "git_blob": "e0d0f89bbcadbe3ebfa8f83246c26b18200d0d3b"
-  },
-  {
     "source_key": "R425",
     "sha256": "140833f6c18265825e183d241ba18353b2e39d7ab3f4c2bc6b58a8bad51eaf5b",
     "file_size": 261381,
@@ -878,28 +856,6 @@
     "match_type": "none",
     "path": "assets/references/reviewed/R425.jpeg",
     "git_blob": "63286f21fe7219cd60b32381220f1053f448ebd3"
-  },
-  {
-    "source_key": "R426",
-    "sha256": "17e843afc08761b41617b226b02599f10719f28ddc36409eac573c2710abe05b",
-    "file_size": 230163,
-    "assigned_card_id": "A65",
-    "visual_description": "工匠侧脸与鸟形装饰",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠侧脸与鸟形装饰",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R426.jpeg",
-    "git_blob": "1a4dadbdcc714eef23d97f0cd39ee130642c19e9"
-  },
-  {
-    "source_key": "R427",
-    "sha256": "7e5a70829c0c0cfd136079774ffb0ed0b16f53bbae9da08d88686389384a959a",
-    "file_size": 240464,
-    "assigned_card_id": "A65",
-    "visual_description": "工匠举手触摸鸟形装饰",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠举手触摸鸟形装饰",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R427.jpeg",
-    "git_blob": "e7bcedf29b690399092021db6cf5b9522276b1a4"
   },
   {
     "source_key": "R428",
@@ -922,28 +878,6 @@
     "match_type": "none",
     "path": "assets/references/reviewed/R429.jpeg",
     "git_blob": "aee0a0732a66bfb5ce4b7b030ea1f17691d5b592"
-  },
-  {
-    "source_key": "R430",
-    "sha256": "8a528052e0c4199a2aeb15971e78c10ae063d34adce55c4a3ea495f8e134bd9a",
-    "file_size": 275145,
-    "assigned_card_id": "A65",
-    "visual_description": "工匠站在庭院装饰树旁",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠站在庭院装饰树旁",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R430.jpeg",
-    "git_blob": "58ef506c420d46c52bd9fb807e3dcfa70c5c4620"
-  },
-  {
-    "source_key": "R431",
-    "sha256": "6ba2890d2c974fd427688e1ae5fec7932c5ad7365d76d3957f01b9753a570e57",
-    "file_size": 224171,
-    "assigned_card_id": "A65",
-    "visual_description": "工匠背影及装饰树",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背影及装饰树",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R431.jpeg",
-    "git_blob": "1682d3df6227f7464f86475bd186d5d68a601907"
   },
   {
     "source_key": "R432",
@@ -1054,28 +988,6 @@
     "match_type": "none",
     "path": "assets/references/reviewed/R441.jpeg",
     "git_blob": "3de76673f36dfcd0791ef256f32ad7d5e37fcd70"
-  },
-  {
-    "source_key": "R443",
-    "sha256": "60f2e1ebfe77d4902492bb884dc6519290427e29b6b480641c638906fafcd55f",
-    "file_size": 234475,
-    "assigned_card_id": "A65",
-    "visual_description": "工匠在工作室俯身雕刻",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠在工作室俯身雕刻",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R443.jpeg",
-    "git_blob": "13e70ebff874693de164adc3574e018db2b2bd29"
-  },
-  {
-    "source_key": "R444",
-    "sha256": "05541d391feb00db89ba71e7a65af0fd72841a795b023d033a40d542e91bbd90",
-    "file_size": 248188,
-    "assigned_card_id": "A65",
-    "visual_description": "工匠背面雕刻",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背面雕刻",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R444.jpeg",
-    "git_blob": "2846b7e8a79221887b3e00e55d4ccc8bad3eba63"
   },
   {
     "source_key": "R445",

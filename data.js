@@ -7008,53 +7008,13 @@ window.ENWAN_DATA = {
       "delivery_check": "动作明确、材料质感及完成状态。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/R352.jpeg",
-        "assets/references/reviewed/R424.jpeg",
         "assets/references/reviewed/R425.jpeg",
-        "assets/references/reviewed/R426.jpeg",
-        "assets/references/reviewed/R427.jpeg",
-        "assets/references/reviewed/R430.jpeg",
-        "assets/references/reviewed/R431.jpeg",
-        "assets/references/reviewed/R443.jpeg",
-        "assets/references/reviewed/R444.jpeg",
         "assets/references/reviewed/W479.jpeg"
       ],
       "image_notes": [
         {
-          "source": "R352",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。手触摸旧木门"
-        },
-        {
-          "source": "R424",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具与木屑俯拍"
-        },
-        {
           "source": "R425",
           "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具同构图"
-        },
-        {
-          "source": "R426",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠侧脸与鸟形装饰"
-        },
-        {
-          "source": "R427",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠举手触摸鸟形装饰"
-        },
-        {
-          "source": "R430",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠站在庭院装饰树旁"
-        },
-        {
-          "source": "R431",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背影及装饰树"
-        },
-        {
-          "source": "R443",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠在工作室俯身雕刻"
-        },
-        {
-          "source": "R444",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背面雕刻"
         },
         {
           "source": "W479",
@@ -7255,7 +7215,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 458,
+    "images": 450,
     "core_cards": 24,
     "additional_cards": 42
   },
