@@ -32,8 +32,11 @@ function buildRelease(data, groups, index) {
   const b64=bytes=>{let s="";for(let i=0;i<bytes.length;i+=16384)s+=String.fromCharCode(...bytes.subarray(i,i+16384));return btoa(s)};
   const decode=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,"")),c=>c.charCodeAt(0)));
   let direct=null;
-  function clearAccess(){direct=null;token="";}
-  async function server(action,payload={}){if(!direct)throw Error("请先输入 GitHub 仓库授权令牌");return direct(action,payload)}
+  const DEVICE_KEY="enwan-admin-github-pat-v1";
+  function clearAccess(){direct=null;token="";try{localStorage.removeItem(DEVICE_KEY)}catch{}}
+  function storedCredential(){try{return localStorage.getItem(DEVICE_KEY)||""}catch{return ""}}
+  function setConnection(credential){direct=window.ENWAN_DIRECT(credential);token="connected";}
+  async function server(action,payload={}){if(!direct)throw Error("请先输入 GitHub 仓库授权令牌");try{return await direct(action,payload)}catch(e){if(e.status===401){clearAccess();$("auth").hidden=false;$("auth").open=true;$("writebar").hidden=true;$("editor").hidden=true;data=null;libraryMode="live";$("visual").hidden=false;$("task-admin").hidden=false;$("tab-live").classList.add("active");$("tab-trash").classList.remove("active");$("tab-live").setAttribute("aria-pressed","true");$("tab-trash").setAttribute("aria-pressed","false");throw Error("GitHub 令牌已失效，请重新连接")}throw e}}
   function applySnapshot(v){if(!/^[a-f0-9]{40}$/.test(v?.head||"")||!v.data?.cards||!v.index?.counts||!v.groups||!Array.isArray(v.published))throw Error("服务器未返回完整保存结果，请重新读取核对");head=v.head;baseTree=v.baseTree;data=v.data;index=v.index;groups=v.groups;published=v.published;for(const s of staged.values())URL.revokeObjectURL(s.url);staged.clear();dirty=false;selectedCard=data.cards.some(c=>c.id===selectedCard)?selectedCard:data.cards[0]?.id||"";$("editor").hidden=false;$("writebar").hidden=false;$("auth").hidden=true;$("connect-retry").hidden=true;render();updateTargetOptions();syncUndo()}
   async function load(){status("正在读取正式照片，可先点击要删除的照片…");applySnapshot(await server("load"));status("已连接 · 勾选照片即可批量操作。");focusRequested()}
   async function loginComplete(){await load();if(pendingDelete){const target=pendingDelete;pendingDelete=null;await deletePhoto(target)}}
@@ -156,7 +159,7 @@ function buildRelease(data, groups, index) {
     $("ctitle").value=c.title;$("ccat").value=c.category;$("clevel").value=c.action_level||LEVELS[1];$("cwhen").value=c.applicable_when||"";$("cprompt").value=c.prompt||"";$("ccamera").value=c.camera||"";$("ccheck").value=c.delivery_check||"";
     $("card-images").textContent="已采用 "+c.images.length+" 张图片";
   }
-  $("login").onclick=()=>run(async()=>{const credential=$("admin-password").value.trim();$("admin-password").value="";clearAccess();direct=window.ENWAN_DIRECT(credential);token="connected";try{await loginComplete()}catch(e){clearAccess();throw e}});
+  $("login").onclick=()=>run(async()=>{const credential=$("admin-password").value.trim(),remember=$("remember-device").checked;$("admin-password").value="";clearAccess();setConnection(credential);try{await loginComplete()}catch(e){clearAccess();throw e}if(remember){try{localStorage.setItem(DEVICE_KEY,credential)}catch{status("已连接 GitHub，但浏览器禁止保存令牌，刷新后需重新输入。")}}});
 
   $("reload").onclick=()=>{if(dirty&&!confirm("放弃未提交修改并重新读取 GitHub？"))return;lastRemoved=null;lastBatch=null;liveSelected.clear();trashSelected.clear();run(load)};
   $("logout").onclick=()=>{if(dirty&&!confirm("放弃未提交修改并退出？"))return;clearAccess();location.reload()};
@@ -296,5 +299,6 @@ function buildRelease(data, groups, index) {
   $("auth").hidden=false;$("auth").open=true;
   async function connect(){try{await loginComplete()}catch(e){if(!data){$("auth").hidden=false;$("connect-retry").hidden=false;$("auth").open=true;}throw e}}
   $("connect-retry").onclick=()=>run(connect);
+  const remembered=storedCredential();if(remembered){try{setConnection(remembered);$("auth").hidden=true;run(connect)}catch{clearAccess();$("auth").hidden=false;$("auth").open=true}}
   window.addEventListener("beforeunload",e=>{if(dirty||uploadQueue.length){e.preventDefault();e.returnValue=""}});
 })();
