@@ -1,5 +1,5 @@
 window.ENWAN_DATA = {
-  "version": "7.6",
+  "version": "7.17",
   "stages": [
     {
       "id": "S1",
@@ -1515,6 +1515,36 @@ window.ENWAN_DATA = {
           "reference_ids": []
         },
         {
+          "id": "L-groom-8-1",
+          "title": "新郎变装（转场镜头）： 第一套造型 → 第二套造型转场",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-8-2",
+          "title": "新郎变装（转场镜头）： 遮挡转场（手 / 门 / 衣服挡镜头）",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-8-3",
+          "title": "新郎变装（转场镜头）： 换装定格 / 快速剪辑素材",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
           "id": "L-groom-7-1",
           "title": "新郎酷炫造型镜头： 甩披风 / 西装（慢动作）",
           "side": "groom",
@@ -1572,36 +1602,6 @@ window.ENWAN_DATA = {
           "source_tip": "",
           "phase_id": "S5",
           "parent_id": "S5-9",
-          "reference_ids": []
-        },
-        {
-          "id": "L-groom-8-1",
-          "title": "新郎变装（转场镜头）： 第一套造型 → 第二套造型转场",
-          "side": "groom",
-          "priority": "必拍",
-          "source_tip": "",
-          "phase_id": "S2",
-          "parent_id": null,
-          "reference_ids": []
-        },
-        {
-          "id": "L-groom-8-2",
-          "title": "新郎变装（转场镜头）： 遮挡转场（手 / 门 / 衣服挡镜头）",
-          "side": "groom",
-          "priority": "选拍",
-          "source_tip": "",
-          "phase_id": "S2",
-          "parent_id": null,
-          "reference_ids": []
-        },
-        {
-          "id": "L-groom-8-3",
-          "title": "新郎变装（转场镜头）： 换装定格 / 快速剪辑素材",
-          "side": "groom",
-          "priority": "选拍",
-          "source_tip": "",
-          "phase_id": "S2",
-          "parent_id": null,
           "reference_ids": []
         },
         {
@@ -1788,7 +1788,7 @@ window.ENWAN_DATA = {
     },
     {
       "id": "L-groom-P3",
-      "title": "原流程 · 男方 · 出发迎亲",
+      "title": "原流程 · 男方 · 男方家 · 出发迎亲",
       "desc": "原站详细流程保留；按实际婚礼环节选用。",
       "items": [
         {
@@ -2232,7 +2232,7 @@ window.ENWAN_DATA = {
     },
     {
       "id": "L-groom-P5",
-      "title": "原流程 · 男方 · 返程 · 男方家",
+      "title": "原流程 · 男方 · 迎亲返程 · 男方家",
       "desc": "原站详细流程保留；按实际婚礼环节选用。",
       "items": [
         {
@@ -3190,6 +3190,46 @@ window.ENWAN_DATA = {
           "reference_ids": []
         },
         {
+          "id": "L-bride-13-1",
+          "title": "新娘情感镜头： 采访：与新郎相识的过程",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-13-2",
+          "title": "新娘情感镜头： 采访：一件感动或印象深刻的事",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-13-3",
+          "title": "新娘情感镜头： 采访：对两人未来生活的想法",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-13-4",
+          "title": "新娘情感镜头： 情绪特写 / 眼眶",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
           "id": "L-bride-9-1",
           "title": "新娘变装（转场镜头）： 第一套造型 → 第二套造型转场",
           "side": "bride",
@@ -3327,46 +3367,6 @@ window.ENWAN_DATA = {
           "source_tip": "",
           "phase_id": "S5",
           "parent_id": "S5-10",
-          "reference_ids": []
-        },
-        {
-          "id": "L-bride-13-1",
-          "title": "新娘情感镜头： 采访：与新郎相识的过程",
-          "side": "bride",
-          "priority": "必拍",
-          "source_tip": "",
-          "phase_id": "S2",
-          "parent_id": null,
-          "reference_ids": []
-        },
-        {
-          "id": "L-bride-13-2",
-          "title": "新娘情感镜头： 采访：一件感动或印象深刻的事",
-          "side": "bride",
-          "priority": "必拍",
-          "source_tip": "",
-          "phase_id": "S2",
-          "parent_id": null,
-          "reference_ids": []
-        },
-        {
-          "id": "L-bride-13-3",
-          "title": "新娘情感镜头： 采访：对两人未来生活的想法",
-          "side": "bride",
-          "priority": "必拍",
-          "source_tip": "",
-          "phase_id": "S2",
-          "parent_id": null,
-          "reference_ids": []
-        },
-        {
-          "id": "L-bride-13-4",
-          "title": "新娘情感镜头： 情绪特写 / 眼眶",
-          "side": "bride",
-          "priority": "选拍",
-          "source_tip": "",
-          "phase_id": "S2",
-          "parent_id": null,
           "reference_ids": []
         },
         {
@@ -7283,20 +7283,20 @@ window.ENWAN_DATA = {
         "original_reference_count": 9
       },
       {
-        "id": "G-L-groom-7",
-        "title": "新郎酷炫造型镜头",
-        "stage_id": "L-groom-P1",
-        "spec": "3-4组 · 每组3-5个镜头",
-        "tip": "",
-        "original_reference_count": 6
-      },
-      {
         "id": "G-L-groom-8",
         "title": "新郎变装（转场镜头）",
         "stage_id": "L-groom-P1",
         "spec": "1组 · 2-4个镜头",
         "tip": "转场点要拍干净，方便后期剪辑卡点",
         "original_reference_count": 3
+      },
+      {
+        "id": "G-L-groom-7",
+        "title": "新郎酷炫造型镜头",
+        "stage_id": "L-groom-P1",
+        "spec": "3-4组 · 每组3-5个镜头",
+        "tip": "",
+        "original_reference_count": 6
       },
       {
         "id": "G-L-groom-9",
@@ -7571,6 +7571,14 @@ window.ENWAN_DATA = {
         "original_reference_count": 7
       },
       {
+        "id": "G-L-bride-13",
+        "title": "新娘情感镜头",
+        "stage_id": "L-bride-Q1",
+        "spec": "1-3组 · 每组3-5个镜头",
+        "tip": "原文：纪实才有，化妆期间拍。务必保证同期声清晰",
+        "original_reference_count": 3
+      },
+      {
         "id": "G-L-bride-9",
         "title": "新娘变装（转场镜头）",
         "stage_id": "L-bride-Q1",
@@ -7601,14 +7609,6 @@ window.ENWAN_DATA = {
         "spec": "2-3组 · 每组3-5个镜头",
         "tip": "本环节原文未附参考图",
         "original_reference_count": 0
-      },
-      {
-        "id": "G-L-bride-13",
-        "title": "新娘情感镜头",
-        "stage_id": "L-bride-Q1",
-        "spec": "1-3组 · 每组3-5个镜头",
-        "tip": "原文：纪实才有，化妆期间拍。务必保证同期声清晰",
-        "original_reference_count": 3
       },
       {
         "id": "G-L-bride-14",
@@ -7797,57 +7797,77 @@ window.ENWAN_DATA = {
           "title": "男方家 · 晨间准备",
           "groups": [
             {
-              "id": "M-groom-P1-1",
-              "title": "空镜",
+              "id": "M-groom-P1-outside",
+              "title": "小区及住宅外部",
               "original_ids": [
                 "G-L-groom-1",
-                "G-L-groom-2",
+                "G-L-groom-2"
+              ],
+              "cards": [
+                "A50",
+                "A63"
+              ],
+              "reference_shots": {
+                "G-L-groom-2": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            },
+            {
+              "id": "M-groom-P1-inside",
+              "title": "婚房及客厅",
+              "original_ids": [
                 "G-L-groom-3",
                 "G-L-groom-4"
               ],
               "cards": [
-                "A50",
-                "A63",
                 "A51",
-                "A65",
-                "A62",
                 "A52",
-                "A30"
-              ]
+                "A30",
+                "A65",
+                "A62"
+              ],
+              "reference_shots": {
+                "G-L-groom-2": [
+                  4
+                ]
+              }
             },
             {
-              "id": "M-groom-P1-2",
-              "title": "新郎准备",
+              "id": "M-groom-P1-getting-ready",
+              "title": "新郎晨间准备",
               "original_ids": [
                 "G-L-groom-5",
-                "G-L-groom-6"
+                "G-L-groom-6",
+                "G-L-groom-8"
               ],
               "cards": [
                 "A36",
                 "A37",
-                "A02"
+                "A02",
+                "A53",
+                "A62"
               ]
             },
             {
-              "id": "M-groom-P1-3",
-              "title": "新郎拍摄",
+              "id": "M-groom-P1-ready",
+              "title": "新郎准备完成后",
               "original_ids": [
                 "G-L-groom-7",
-                "G-L-groom-8",
                 "G-L-groom-9"
               ],
               "cards": [
                 "A38",
                 "A34",
-                "A53",
-                "A62",
                 "A39",
                 "A26"
               ]
             },
             {
-              "id": "M-groom-P1-4",
-              "title": "家人与亲友",
+              "id": "M-groom-P1-family",
+              "title": "家人及亲友筹备",
               "original_ids": [
                 "G-L-groom-10",
                 "G-L-groom-11",
@@ -7864,22 +7884,31 @@ window.ENWAN_DATA = {
         },
         {
           "id": "groom-P3",
-          "title": "出发迎亲",
+          "title": "男方家 · 出发迎亲",
           "groups": [
             {
-              "id": "M-groom-P3-1",
-              "title": "出发与上车",
+              "id": "M-groom-P3-living-room",
+              "title": "客厅出发仪式",
               "original_ids": [
-                "G-L-groom-13",
-                "G-L-groom-14"
+                "G-L-groom-13"
               ],
               "cards": [
-                "A42",
-                "A72"
+                "A42"
               ]
             },
             {
-              "id": "M-groom-P3-2",
+              "id": "M-groom-P3-door",
+              "title": "住宅门口及上车",
+              "original_ids": [
+                "G-L-groom-14"
+              ],
+              "cards": [
+                "A72",
+                "A54"
+              ]
+            },
+            {
+              "id": "M-groom-P3-road",
               "title": "迎亲途中",
               "original_ids": [
                 "G-L-groom-15",
@@ -7898,32 +7927,32 @@ window.ENWAN_DATA = {
           "title": "女方家 · 接亲",
           "groups": [
             {
-              "id": "M-groom-P4-1",
-              "title": "堵门与游戏",
+              "id": "M-groom-P4-door",
+              "title": "女方家门口",
               "original_ids": [
                 "G-L-groom-17",
-                "G-L-groom-18",
-                "G-L-groom-19"
+                "G-L-groom-18"
               ],
               "cards": [
-                "A55",
-                "A06"
+                "A55"
               ]
             },
             {
-              "id": "M-groom-P4-2",
-              "title": "献花与亲吻",
+              "id": "M-groom-P4-room",
+              "title": "女方家婚房",
               "original_ids": [
+                "G-L-groom-19",
                 "G-L-groom-20"
               ],
               "cards": [
+                "A06",
                 "A56",
                 "A05"
               ]
             },
             {
-              "id": "M-groom-P4-3",
-              "title": "接亲礼俗",
+              "id": "M-groom-P4-living-room",
+              "title": "女方家客厅",
               "original_ids": [
                 "G-L-groom-21"
               ],
@@ -7932,23 +7961,46 @@ window.ENWAN_DATA = {
               ]
             },
             {
-              "id": "M-groom-P4-4",
-              "title": "新娘出发",
+              "id": "M-groom-P4-before-leave",
+              "title": "新娘出门前",
               "original_ids": [
                 "G-L-groom-22"
               ],
               "cards": [
                 "A49"
-              ]
+              ],
+              "reference_shots": {
+                "G-L-groom-22": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            },
+            {
+              "id": "M-groom-P4-leave",
+              "title": "女方家门口及婚车",
+              "original_ids": [],
+              "cards": [
+                "A49",
+                "A48"
+              ],
+              "reference_shots": {
+                "G-L-groom-22": [
+                  5,
+                  6
+                ]
+              }
             }
           ]
         },
         {
           "id": "groom-P5",
-          "title": "返程 · 男方家",
+          "title": "迎亲返程 · 男方家",
           "groups": [
             {
-              "id": "M-groom-P5-1",
+              "id": "M-groom-P5-road",
               "title": "返程途中",
               "original_ids": [
                 "G-L-groom-23",
@@ -7961,22 +8013,30 @@ window.ENWAN_DATA = {
               ]
             },
             {
-              "id": "M-groom-P5-2",
-              "title": "入门与礼俗",
+              "id": "M-groom-P5-door",
+              "title": "男方家门口",
               "original_ids": [
-                "G-L-groom-25",
-                "G-L-groom-26"
+                "G-L-groom-25"
               ],
               "cards": [
                 "A55",
+                "A05"
+              ]
+            },
+            {
+              "id": "M-groom-P5-inside",
+              "title": "男方家室内",
+              "original_ids": [
+                "G-L-groom-26"
+              ],
+              "cards": [
                 "A57",
-                "A05",
                 "A48"
               ]
             },
             {
-              "id": "M-groom-P5-3",
-              "title": "新人拍摄",
+              "id": "M-groom-P5-after",
+              "title": "仪式完成后",
               "original_ids": [
                 "G-L-groom-27",
                 "G-L-groom-28"
@@ -8005,33 +8065,78 @@ window.ENWAN_DATA = {
           "title": "酒店典礼",
           "groups": [
             {
-              "id": "M-groom-P6-1",
-              "title": "抵达酒店",
+              "id": "M-groom-P6-road",
+              "title": "前往酒店途中",
               "original_ids": [
-                "G-L-groom-29",
-                "G-L-groom-30"
+                "G-L-groom-29"
               ],
               "cards": [
                 "A54",
-                "A63",
-                "A73"
+                "A63"
               ]
             },
             {
-              "id": "M-groom-P6-2",
-              "title": "空镜",
+              "id": "M-groom-P6-entrance",
+              "title": "酒店门口及入口",
               "original_ids": [
-                "G-L-groom-31",
+                "G-L-groom-30",
+                "G-L-groom-31"
+              ],
+              "cards": [
+                "A73",
+                "A54",
+                "A31",
+                "A64"
+              ],
+              "reference_shots": {
+                "G-L-groom-31": [
+                  1
+                ]
+              }
+            },
+            {
+              "id": "M-groom-P6-lobby",
+              "title": "酒店大堂及迎宾区",
+              "original_ids": [],
+              "cards": [
+                "A31",
+                "A64",
+                "A24"
+              ],
+              "reference_shots": {
+                "G-L-groom-31": [
+                  2,
+                  3
+                ],
+                "G-L-groom-32": [
+                  1
+                ]
+              }
+            },
+            {
+              "id": "M-groom-P6-hall-before",
+              "title": "宴会厅 · 典礼前",
+              "original_ids": [
                 "G-L-groom-32"
               ],
               "cards": [
                 "A31",
-                "A64"
-              ]
+                "A64",
+                "A62"
+              ],
+              "reference_shots": {
+                "G-L-groom-32": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
             },
             {
-              "id": "M-groom-P6-3",
-              "title": "典礼纪实",
+              "id": "M-groom-P6-hall-during",
+              "title": "宴会厅 · 典礼中",
               "original_ids": [
                 "G-L-groom-33"
               ],
@@ -8041,21 +8146,21 @@ window.ENWAN_DATA = {
                 "A19",
                 "A20",
                 "A21",
-                "A22",
-                "A23",
-                "A35",
-                "A24",
-                "A62"
+                "A24"
               ]
             },
             {
-              "id": "M-groom-P6-4",
-              "title": "大合影",
+              "id": "M-groom-P6-after",
+              "title": "典礼结束后",
               "original_ids": [
                 "G-L-groom-34"
               ],
               "cards": [
-                "A27"
+                "A22",
+                "A23",
+                "A27",
+                "A35",
+                "A24"
               ]
             }
           ]
@@ -8071,77 +8176,97 @@ window.ENWAN_DATA = {
           "title": "女方家 · 晨间准备",
           "groups": [
             {
-              "id": "M-bride-Q1-1",
-              "title": "空镜",
+              "id": "M-bride-Q1-outside",
+              "title": "小区及住宅外部",
               "original_ids": [
                 "G-L-bride-1",
-                "G-L-bride-2",
+                "G-L-bride-2"
+              ],
+              "cards": [
+                "A50",
+                "A63"
+              ],
+              "reference_shots": {
+                "G-L-bride-2": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            },
+            {
+              "id": "M-bride-Q1-inside",
+              "title": "婚房及客厅",
+              "original_ids": [
                 "G-L-bride-3",
                 "G-L-bride-4"
               ],
               "cards": [
-                "A50",
-                "A63",
                 "A51",
-                "A65",
-                "A62",
                 "A52",
-                "A30"
-              ]
+                "A30",
+                "A65",
+                "A62"
+              ],
+              "reference_shots": {
+                "G-L-bride-2": [
+                  4
+                ]
+              }
             },
             {
-              "id": "M-bride-Q1-2",
-              "title": "晨袍阶段",
+              "id": "M-bride-Q1-robe",
+              "title": "晨袍及化妆阶段",
               "original_ids": [
                 "G-L-bride-5",
                 "G-L-bride-6",
                 "G-L-bride-7",
-                "G-L-bride-8"
+                "G-L-bride-8",
+                "G-L-bride-13"
               ],
               "cards": [
                 "A43",
                 "A71",
                 "A44",
-                "A45",
                 "A34",
                 "A47",
                 "A30",
-                "A65"
-              ]
-            },
-            {
-              "id": "M-bride-Q1-3",
-              "title": "秀禾服阶段",
-              "original_ids": [
-                "G-L-bride-9",
-                "G-L-bride-10",
-                "G-L-bride-11",
-                "G-L-bride-12"
-              ],
-              "cards": [
-                "A66",
-                "A62",
-                "A67",
-                "A30",
-                "A46",
-                "A68",
-                "A34"
-              ]
-            },
-            {
-              "id": "M-bride-Q1-4",
-              "title": "情感镜头",
-              "original_ids": [
-                "G-L-bride-13"
-              ],
-              "cards": [
+                "A65",
                 "A60",
                 "A26"
               ]
             },
             {
-              "id": "M-bride-Q1-5",
-              "title": "家人与亲友",
+              "id": "M-bride-Q1-change",
+              "title": "更换秀禾服阶段",
+              "original_ids": [
+                "G-L-bride-9",
+                "G-L-bride-10"
+              ],
+              "cards": [
+                "A66",
+                "A62",
+                "A67",
+                "A30"
+              ]
+            },
+            {
+              "id": "M-bride-Q1-ready",
+              "title": "秀禾服准备完成后",
+              "original_ids": [
+                "G-L-bride-11",
+                "G-L-bride-12"
+              ],
+              "cards": [
+                "A46",
+                "A68",
+                "A34",
+                "A30"
+              ]
+            },
+            {
+              "id": "M-bride-Q1-family",
+              "title": "家人及亲友筹备",
               "original_ids": [
                 "G-L-bride-14",
                 "G-L-bride-15",
@@ -8164,31 +8289,43 @@ window.ENWAN_DATA = {
           "title": "女方家 · 接亲",
           "groups": [
             {
-              "id": "M-bride-Q4-1",
-              "title": "堵门与游戏",
+              "id": "M-bride-Q4-door",
+              "title": "女方家门口",
               "original_ids": [
-                "G-L-bride-18",
-                "G-L-bride-19"
+                "G-L-bride-18"
               ],
               "cards": [
-                "A55",
-                "A06"
-              ]
+                "A55"
+              ],
+              "reference_shots": {
+                "G-L-bride-18": [
+                  1,
+                  3
+                ]
+              }
             },
             {
-              "id": "M-bride-Q4-2",
-              "title": "献花与亲吻",
+              "id": "M-bride-Q4-room",
+              "title": "女方家婚房",
               "original_ids": [
+                "G-L-bride-19",
                 "G-L-bride-20"
               ],
               "cards": [
+                "A06",
                 "A56",
-                "A05"
-              ]
+                "A05",
+                "A55"
+              ],
+              "reference_shots": {
+                "G-L-bride-18": [
+                  2
+                ]
+              }
             },
             {
-              "id": "M-bride-Q4-3",
-              "title": "接亲礼俗",
+              "id": "M-bride-Q4-living-room",
+              "title": "女方家客厅",
               "original_ids": [
                 "G-L-bride-21"
               ],
@@ -8197,19 +8334,39 @@ window.ENWAN_DATA = {
               ]
             },
             {
-              "id": "M-bride-Q4-4",
-              "title": "告别与出门",
+              "id": "M-bride-Q4-before-leave",
+              "title": "新娘出门前",
               "original_ids": [
                 "G-L-bride-22"
               ],
               "cards": [
                 "A49",
                 "A48"
-              ]
+              ],
+              "reference_shots": {
+                "G-L-bride-22": [
+                  1,
+                  2,
+                  4
+                ]
+              }
             },
             {
-              "id": "M-bride-Q4-5",
-              "title": "First Look",
+              "id": "M-bride-Q4-leave",
+              "title": "女方家门口及婚车",
+              "original_ids": [],
+              "cards": [
+                "A49"
+              ],
+              "reference_shots": {
+                "G-L-bride-22": [
+                  3
+                ]
+              }
+            },
+            {
+              "id": "M-bride-Q4-first-look",
+              "title": "First Look（按实际安排）",
               "original_ids": [
                 "G-L-bride-23"
               ],
@@ -8224,20 +8381,64 @@ window.ENWAN_DATA = {
           "title": "酒店典礼",
           "groups": [
             {
-              "id": "M-bride-Q5-1",
-              "title": "空镜",
+              "id": "M-bride-Q5-entrance",
+              "title": "酒店外部及入口",
               "original_ids": [
-                "G-L-bride-24",
-                "G-L-bride-25"
+                "G-L-bride-24"
               ],
               "cards": [
                 "A31",
                 "A64"
-              ]
+              ],
+              "reference_shots": {
+                "G-L-bride-24": [
+                  1
+                ]
+              }
             },
             {
-              "id": "M-bride-Q5-2",
-              "title": "典礼纪实",
+              "id": "M-bride-Q5-lobby",
+              "title": "酒店大堂及迎宾区",
+              "original_ids": [],
+              "cards": [
+                "A31",
+                "A64",
+                "A24"
+              ],
+              "reference_shots": {
+                "G-L-bride-24": [
+                  2,
+                  3
+                ],
+                "G-L-bride-25": [
+                  1
+                ]
+              }
+            },
+            {
+              "id": "M-bride-Q5-hall-before",
+              "title": "宴会厅 · 典礼前",
+              "original_ids": [
+                "G-L-bride-25"
+              ],
+              "cards": [
+                "A31",
+                "A64",
+                "A45",
+                "A62"
+              ],
+              "reference_shots": {
+                "G-L-bride-25": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            },
+            {
+              "id": "M-bride-Q5-hall-during",
+              "title": "宴会厅 · 典礼中",
               "original_ids": [
                 "G-L-bride-26"
               ],
@@ -8247,22 +8448,21 @@ window.ENWAN_DATA = {
                 "A19",
                 "A20",
                 "A21",
-                "A22",
-                "A23",
-                "A35",
-                "A45",
-                "A24",
-                "A62"
+                "A24"
               ]
             },
             {
-              "id": "M-bride-Q5-3",
-              "title": "大合影",
+              "id": "M-bride-Q5-after",
+              "title": "典礼结束后",
               "original_ids": [
                 "G-L-bride-27"
               ],
               "cards": [
-                "A27"
+                "A22",
+                "A23",
+                "A27",
+                "A35",
+                "A24"
               ]
             }
           ]

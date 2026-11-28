@@ -17,5 +17,8 @@
   function query(root,stage,group){const p=new URLSearchParams();if(root)p.set('side',root);if(stage)p.set('stage',stage);if(group)p.set('module',group);return p}
   function shared(roots,id){const uses=locations(roots,id);return {uses,common:uses.length>1,both:new Set(uses.map(x=>x.root.id)).size>1,label:uses.length>1?(new Set(uses.map(x=>x.root.id)).size>1?'男女共用':'多场景共用'):''}}
   function moduleShared(data,roots,module){const cards=module.cards.map(id=>data.cards.find(c=>c.id===id)).filter(Boolean);const common=cards.filter(c=>shared(roots,c.id).common);const both=common.filter(c=>shared(roots,c.id).both);return {total:cards.length,count:common.length,both:both.length,label:!common.length?'':common.length===cards.length?'共用镜头':'含共用镜头',names:common.map(c=>c.title)}}
-  window.ENWAN_DIRECTORY={directory,ids,locations,add,path,scope,match,query,shared,moduleShared};
+  function projectIds(m){return [...new Set([...(m.original_ids||[]),...Object.keys(m.reference_shots||{})])]}
+  function includesShot(m,id,taskId){const n=m.reference_shots?.[id];return !n||n.includes(Number(taskId.split('-').pop()))}
+  function mergeProjects(dest,src){const ids=[...new Set([...projectIds(dest),...projectIds(src)])],scopes={};for(const id of ids){const a=projectIds(dest).includes(id),b=projectIds(src).includes(id),x=dest.reference_shots?.[id],y=src.reference_shots?.[id];if(a&&!x||b&&!y)continue;scopes[id]=[...new Set([...(x||[]),...(y||[])])].sort((a,b)=>a-b)}dest.original_ids=[...new Set([...(dest.original_ids||[]),...(src.original_ids||[])])];if(Object.keys(scopes).length)dest.reference_shots=scopes;else delete dest.reference_shots}
+  window.ENWAN_DIRECTORY={directory,ids,locations,add,path,scope,match,query,shared,moduleShared,projectIds,includesShot,mergeProjects};
 })();
