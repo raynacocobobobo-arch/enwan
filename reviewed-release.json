@@ -2302,9 +2302,9 @@
     "source_key": "U209ab074c562afacd6ca7b64",
     "sha256": "209ab074c562afacd6ca7b64660467f3f8022298380cbbb1242ec20c729d167d",
     "file_size": 12503,
-    "assigned_card_id": "A37",
+    "assigned_card_id": "A40",
     "visual_description": "男方 · 穿衣 · 原图 35",
-    "match_reason": "恢复初版已使用参考图：按原始分组「男方 · 穿衣」恢复至「新郎穿衣与整理西装」。保留原图及原始来源，不作二次筛除。",
+    "match_reason": "用户批量调整至 新郎与伴郎互动",
     "match_type": "reference",
     "path": "assets/references/reviewed/U209ab074c562afacd6ca7b64.jpeg",
     "git_blob": "72c1236549769c1b74161a0d87477af616e3a3f1"
@@ -2577,9 +2577,9 @@
     "source_key": "U5412c9aa50ac579952dd1828",
     "sha256": "5412c9aa50ac579952dd1828672e31f37c11d51deadef05cdb529b9717605389",
     "file_size": 18200,
-    "assigned_card_id": "A37",
+    "assigned_card_id": "A40",
     "visual_description": "男方 · 穿衣 · 原图 34",
-    "match_reason": "恢复初版已使用参考图：按原始分组「男方 · 穿衣」恢复至「新郎穿衣与整理西装」。保留原图及原始来源，不作二次筛除。",
+    "match_reason": "用户批量调整至 新郎与伴郎互动",
     "match_type": "reference",
     "path": "assets/references/reviewed/U5412c9aa50ac579952dd1828.jpeg",
     "git_blob": "0bb7ca0bfa3c5e71b31bed75ca56a41dda798fad"

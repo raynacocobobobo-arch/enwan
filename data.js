@@ -5450,8 +5450,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U95a6118e0d298cb26184b1b2.jpeg",
         "assets/references/reviewed/Udedbc6b5ec34debf1cdb8912.jpeg",
         "assets/references/reviewed/Ud63deee83625cab6e6fae2b8.jpeg",
-        "assets/references/reviewed/U5412c9aa50ac579952dd1828.jpeg",
-        "assets/references/reviewed/U209ab074c562afacd6ca7b64.jpeg",
         "assets/references/reviewed/Uf50601e67e9616df71374a49.jpeg",
         "assets/references/reviewed/Ud18a16d08ee96b2ba915502e.jpeg"
       ],
@@ -5474,14 +5472,6 @@ window.ENWAN_DATA = {
         },
         {
           "source": "Ud63deee83625cab6e6fae2b8",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 穿衣」恢复至「新郎穿衣与整理西装」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U5412c9aa50ac579952dd1828",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 穿衣」恢复至「新郎穿衣与整理西装」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U209ab074c562afacd6ca7b64",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 穿衣」恢复至「新郎穿衣与整理西装」。保留原图及原始来源，不作二次筛除。"
         },
         {
@@ -5618,7 +5608,9 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ud346c52665f54658c7844b4d.jpeg",
         "assets/references/reviewed/U4d5bcccc2f6a55adabd5bbee.jpeg",
         "assets/references/reviewed/U9bdf5b6e506b536253eafb4b.jpeg",
-        "assets/references/reviewed/U35990ebd8ef4df1fdb876532.jpeg"
+        "assets/references/reviewed/U35990ebd8ef4df1fdb876532.jpeg",
+        "assets/references/reviewed/U209ab074c562afacd6ca7b64.jpeg",
+        "assets/references/reviewed/U5412c9aa50ac579952dd1828.jpeg"
       ],
       "image_notes": [
         {
@@ -5644,6 +5636,14 @@ window.ENWAN_DATA = {
         {
           "source": "U35990ebd8ef4df1fdb876532",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 伴郎」恢复至「新郎与伴郎互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U209ab074c562afacd6ca7b64",
+          "reason": "用户批量调整至 新郎与伴郎互动"
+        },
+        {
+          "source": "U5412c9aa50ac579952dd1828",
+          "reason": "用户批量调整至 新郎与伴郎互动"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
