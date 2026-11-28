@@ -6,6 +6,7 @@ try{
  const page=await context.newPage();
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:8765/admin-v72.html');
+ assert.equal(await page.locator('#auth').isVisible(),false);
  await page.locator('#show-auth').click();
  await page.locator('#admin-password').fill(process.env.GH_TEST_TOKEN);
  assert.equal(await page.locator('#remember-device').isChecked(),true);
@@ -13,8 +14,19 @@ try{
  await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已记住此设备'),{},{timeout:90000});
  assert.equal(await page.locator('#auth').isVisible(),false);
  assert.equal(await page.evaluate(()=>Boolean(localStorage.getItem('enwan-admin-github-pat-v1'))),true);
+ await page.route('https://api.github.com/repos/raynacocobobobo-arch/enwan/**',route=>route.fulfill({status:503,headers:{'access-control-allow-origin':'*','access-control-allow-headers':'authorization,accept,x-github-api-version','access-control-allow-methods':'GET,OPTIONS'},body:'{}'}));
+ await page.reload();
+ await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已保留本机授权'),{},{timeout:90000});
+ assert.equal(await page.locator('#auth').isVisible(),false);
+ assert.equal(await page.locator('#connect-retry').isVisible(),true);
+ assert.equal(await page.evaluate(()=>Boolean(localStorage.getItem('enwan-admin-github-pat-v1'))),true);
+ await page.unroute('https://api.github.com/repos/raynacocobobobo-arch/enwan/**');
+ await page.locator('#connect-retry').click();
+ await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已自动连接 GitHub'),{},{timeout:90000});
+ assert.equal(await page.locator('#auth').isVisible(),false);
  await page.reload();
  await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('已自动连接 GitHub'),{},{timeout:90000});
+ assert.equal(await page.locator('#auth').isVisible(),false);
  await page.locator('#tab-trash').click();
  assert.equal(await page.locator('#trash-panel').isVisible(),true);
  const n=await page.locator('#trash-total').textContent();assert.match(n,/张/);

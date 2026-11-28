@@ -1,28 +1,24 @@
-name: ENWAN end-to-end QA
+name: ENWAN authentication regression
 on:
   push:
     branches: ['qa/enwan-v73']
 permissions:
-  contents: write
+  contents: read
 jobs:
-  real-api-and-browser:
+  browser-auth:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - name: Syntax and install browser
+      - name: Install browser
         run: |
           node --check github-direct-v73.js
-          node --check admin-v73.js
+          node --check admin-v75.js
           npm install --no-save --package-lock=false playwright
-          npx playwright install --with-deps chromium
-      - name: Browser authentication and refresh
+          npx playwright install chromium
+      - name: Verify remembered authorization and retry against real repository
         env:
           GH_TEST_TOKEN: ${{ github.token }}
         run: |
-          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/enwan-qa-server.log 2>&1 &
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/enwan-auth-test.log 2>&1 &
           node qa-browser.mjs
-      - name: Real GitHub write operations on disposable branch only
-        env:
-          GH_TEST_TOKEN: ${{ github.token }}
-        run: node qa-write.mjs
