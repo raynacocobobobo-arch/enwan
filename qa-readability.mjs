@@ -31,6 +31,7 @@ try{
  await q.waitForSelector('#task-select option',{state:'attached'});
  assert.equal(await q.locator('#task-select option').count(),375);
  assert.equal(await q.locator('#task-select optgroup').count(),71);
+ await q.locator('#task-admin > summary').click();
  await q.locator('#task-select').selectOption('L-groom-4-1');
  assert.equal(await q.locator('#ttitle').inputValue(),'戒指特写（旋转 / 光影）');
  assert.deepEqual(errors,[]);
