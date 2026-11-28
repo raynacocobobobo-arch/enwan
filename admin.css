@@ -83,3 +83,7 @@ main{max-width:1480px;padding:12px 20px 130px}
  .archive .item strong{font-size:11px}.archive .photo-select{background:#fffffff0}
  .bulk-bar{padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
 }
+
+/* Trash cards toggle selection; thumbnails are not links. */
+#trash-panel .trash-selectable{cursor:pointer;touch-action:manipulation}
+#trash-panel .trash-selectable img{display:block;cursor:pointer}

@@ -56,6 +56,7 @@ function buildRelease(data, groups, index) {
   function attachCheck(tile,record,map){
     const label=node("label",undefined,"photo-select"),input=node("input");input.type="checkbox";input.checked=map.has(record.source);input.setAttribute("aria-label","选择照片 "+record.source);label.append(input);tile.append(label);tile.classList.toggle("selected-photo",input.checked);
     input.onchange=()=>{if(!token||!data){input.checked=false;canEdit(record.card);return}if(busy||dirty){input.checked=map.has(record.source);return}if(input.checked)map.set(record.source,record);else map.delete(record.source);tile.classList.toggle("selected-photo",input.checked);syncBulk()};
+    return input;
   }
   function updateTargetOptions(){const s=$("bulk-target"),prev=s.value;s.replaceChildren(opt("",libraryMode==="trash"?"选择恢复目标动作卡":"选择目标动作卡"));if(data)for(const cat of CATS){const group=node("optgroup");group.label=cat;for(const c of data.cards.filter(c=>c.category===cat))group.append(opt(c.id,c.title));if(group.children.length)s.append(group)}if([...s.options].some(x=>x.value===prev))s.value=prev}
   function syncBulk(){
@@ -147,8 +148,8 @@ function buildRelease(data, groups, index) {
     const missing=rows().filter(r=>!r.purged_at&&r.review_status==="excluded"&&/^[WR]\d+$/.test(r.source_key)&&!(r.path&&r.git_blob)).length;$("trash-import-panel").hidden=!missing;$("trash-import-count").textContent="原图待补录 "+missing+" 张";$("trash-import").disabled=busy||dirty;const limit=40;page=Math.max(0,Math.min(page,Math.ceil(list.length/limit)-1));$("trash-total").textContent=`${rows().filter(r=>!r.purged_at&&r.review_status==="excluded"&&!r.assigned_card_id).length.toLocaleString("zh-CN")} 张`;$("page").textContent=$("page-bottom").textContent=`${q?list.length+" 张 · ":""}${page+1} / ${Math.max(1,Math.ceil(list.length/limit))} 页`;$("prev").disabled=$("prev-bottom").disabled=page===0;$("next").disabled=$("next-bottom").disabled=(page+1)*limit>=list.length;
     trashVisible=list.filter(r=>r.review_status==="excluded"&&r.path&&r.git_blob).map(r=>selectionRecord(r,true));trashPage=list.slice(page*limit,(page+1)*limit).filter(r=>r.review_status==="excluded"&&r.path&&r.git_blob).map(r=>selectionRecord(r,true));const g=$("images");g.replaceChildren();if(!list.length)g.append(node("p",q?"没有匹配的照片":"回收站为空"));
     for(const r of list.slice(page*limit,(page+1)*limit)){
-      const a=node("article",undefined,"item");const url=imageUrl(r);if(url){const link=node("a");link.href=url;link.target="_blank";link.rel="noopener noreferrer";const im=node("img");im.src=url;im.loading="lazy";im.alt=r.source_key+" "+r.visual_description;link.append(im);a.append(link)}else a.append(node("div",r.review_status==="excluded"?"原图待补录":"未发布原图","noimage"));
-      a.append(node("strong",r.source_key));if(r.path&&r.git_blob)attachCheck(a,selectionRecord(r,true),trashSelected);
+      const a=node("article",undefined,"item");const url=imageUrl(r);if(url){const im=node("img");im.src=url;im.loading="lazy";im.alt=r.source_key+" "+r.visual_description;a.append(im)}else a.append(node("div",r.review_status==="excluded"?"原图待补录":"未发布原图","noimage"));
+      a.append(node("strong",r.source_key));if(r.path&&r.git_blob){const input=attachCheck(a,selectionRecord(r,true),trashSelected);a.classList.add("trash-selectable");a.onclick=e=>{if(!e.target.closest(".photo-select"))input.click()};}
       g.append(a);
     }
     syncBulk();
