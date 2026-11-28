@@ -4491,9 +4491,9 @@
     "source_key": "W466",
     "sha256": "78f70462519baec2b40e695a59ce62679db531c64a6c260cc7d7b6259a2b8aa5",
     "file_size": 63796,
-    "assigned_card_id": "A62",
+    "assigned_card_id": "A43",
     "visual_description": "女子隔玻璃向外看，前景反射",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。女子隔玻璃向外看，前景反射",
+    "match_reason": "用户批量调整至 新娘化妆",
     "match_type": "none",
     "path": "assets/references/reviewed/W466.jpeg",
     "git_blob": "3cfa684d0e0fbb67069cb2f6d6948d8ad588d844"

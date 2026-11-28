@@ -5797,7 +5797,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U090da790a4f9589d19c2be2f.jpeg",
         "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
         "assets/references/reviewed/W472.jpeg",
-        "assets/references/reviewed/W462.jpeg"
+        "assets/references/reviewed/W462.jpeg",
+        "assets/references/reviewed/W466.jpeg"
       ],
       "image_notes": [
         {
@@ -5842,6 +5843,10 @@ window.ENWAN_DATA = {
         },
         {
           "source": "W462",
+          "reason": "用户批量调整至 新娘化妆"
+        },
+        {
+          "source": "W466",
           "reason": "用户批量调整至 新娘化妆"
         }
       ],
@@ -7036,7 +7041,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R388.jpeg",
         "assets/references/reviewed/R398.jpeg",
         "assets/references/reviewed/R399.jpeg",
-        "assets/references/reviewed/W466.jpeg",
         "assets/references/reviewed/W477.jpeg",
         "assets/references/reviewed/W478.jpeg",
         "assets/references/reviewed/W482.jpeg",
@@ -7065,10 +7069,6 @@ window.ENWAN_DATA = {
         {
           "source": "R399",
           "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。门洞前进模糊画面"
-        },
-        {
-          "source": "W466",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。女子隔玻璃向外看，前景反射"
         },
         {
           "source": "W477",
