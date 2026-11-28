@@ -59,6 +59,18 @@ try{
  assert.equal(await q.locator('#dir-stage option').count(),8);
  assert.equal(await q.locator('#dir-cards option').count(),data.cards.length);
  assert.equal(await q.locator('#task-select optgroup').count(),69);
+ assert.equal(await q.locator('.scene-choice').count(),8);
+ for(const r of data.reference_directory)for(const st of r.stages)for(const m of st.groups){
+   const params=new URLSearchParams({side:r.id,stage:st.id,module:m.id});
+   await p.goto('http://127.0.0.1:8765/#view=cards&'+params);
+   await q.goto('http://127.0.0.1:8765/admin.html?'+params);
+   await p.waitForSelector('.scene-reference');await q.waitForSelector('.visual-card');
+   assert.deepEqual(await q.locator('.visual-card .visual-head h3').allTextContents(),await p.locator('.scene-reference-head h3').allTextContents(),r.title+' / '+st.title+' / '+m.title);
+   assert.deepEqual(await q.locator('.visual-card .photo-tile img').evaluateAll(xs=>xs.map(x=>x.src)),await p.locator('.scene-photo img').evaluateAll(xs=>xs.map(x=>x.src)),m.id);
+   assert.equal(await q.locator('#visual-path').innerText(),await p.locator('#card-path').innerText());
+   assert.ok(!(await q.locator('#visual-cards').innerText()).match(/\bA\d+\b/));
+ }
+ await q.goto('http://127.0.0.1:8765/admin.html');await q.waitForSelector('#task-select option',{state:'attached'});
  await q.locator('#task-admin > summary').click();
  await q.locator('#task-select').selectOption('L-groom-4-1');
  assert.equal(await q.locator('#ttitle').inputValue(),'戒指特写（旋转 / 光影）');

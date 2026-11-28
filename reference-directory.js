@@ -11,5 +11,9 @@
   function ids(roots,root='',stage='',group=''){return new Set(roots.filter(r=>!root||r.id===root).flatMap(r=>r.stages.filter(s=>!stage||s.id===stage).flatMap(s=>s.groups.filter(g=>!group||g.id===group).flatMap(g=>g.cards))))}
   function locations(roots,id){return roots.flatMap(r=>r.stages.flatMap(s=>s.groups.filter(g=>g.cards.includes(id)).map(g=>({root:r,stage:s,group:g}))))}
   function add(data,groupId,cardId){for(const r of data.reference_directory||[])for(const s of r.stages)for(const g of s.groups)if(g.id===groupId&&!g.cards.includes(cardId)){g.cards.push(cardId);return}}
-  window.ENWAN_DIRECTORY={directory,ids,locations,add};
+  function path(root,stage,group){return [root?.title,stage?.title,group?.title].filter(Boolean).join(' / ')}
+  function scope(roots,rootId='',stageId='',groupId=''){const root=roots.find(r=>r.id===rootId),stage=root?.stages.find(s=>s.id===stageId),group=stage?.groups.find(g=>g.id===groupId);return {root,stage,group,ids:ids(roots,root?.id||'',stage?.id||'',group?.id||'')}}
+  function match(data,roots,c,q){q=q.trim().toLowerCase();const text=[c.title,c.category,c.prompt,c.camera,c.applicable_when,...locations(roots,c.id).map(x=>path(x.root,x.stage,x.group))].join(' ').toLowerCase();const whole=!q||text.includes(q);const indices=c.images.map((_,i)=>i).filter(i=>whole||(c.image_notes?.[i]?.reason||'').toLowerCase().includes(q));return {matches:whole||indices.length>0,whole,indices}}
+  function query(root,stage,group){const p=new URLSearchParams();if(root)p.set('side',root);if(stage)p.set('stage',stage);if(group)p.set('module',group);return p}
+  window.ENWAN_DIRECTORY={directory,ids,locations,add,path,scope,match,query};
 })();

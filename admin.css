@@ -92,3 +92,6 @@ main{max-width:1480px;padding:12px 20px 130px}
 .visual .filters select{max-width:min(100%,260px)}.category-heading{text-align:center}
 
 #cdirs{width:100%;min-height:160px}#cdirs option{padding:5px}
+
+/* Shared scene navigation */
+.scene-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.scene-chips button{font-size:13px;padding:7px 10px}.scene-chips button[aria-pressed=true]{background:#284d3b;color:white;border-color:#284d3b}.scene-path{font-size:12px;color:#65766c;margin:8px 0}.scene-picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.scene-side{background:#fff;border:1px solid #d9dfd8;border-radius:10px;padding:12px}.scene-choice{display:block;width:100%;text-align:left;margin:6px 0;padding:12px;font-weight:600}.select-line a{align-self:center;font-size:13px}.visual-card .photo-tile img{object-fit:contain;aspect-ratio:16/10;background:#eef0ed}.visual-card .visual-head h3{margin:0}.visual-card .visual-head small{font-size:12px}.visual-card .photo-grid{align-items:start}[hidden]{display:none!important}
