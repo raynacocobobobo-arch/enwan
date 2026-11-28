@@ -4477,17 +4477,6 @@
     "git_blob": "529b54137ff74f5e1ca3d7e65240957ce65e463e"
   },
   {
-    "source_key": "W465",
-    "sha256": "e1647df76f0b18a7138d7e3c4380fcc6df086b080473c9d7af2e6f52b1d0cfc0",
-    "file_size": 119929,
-    "assigned_card_id": "A24",
-    "visual_description": "红色婚庆布置室内长者并坐沙发",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「与亲友同框交流」，借鉴拍摄方式，非限定真实婚礼场景。红色婚庆布置室内长者并坐沙发",
-    "match_type": "none",
-    "path": "assets/references/reviewed/W465.jpeg",
-    "git_blob": "1bf1fdd0b110fef7f7930b626af7879807ee528e"
-  },
-  {
     "source_key": "W466",
     "sha256": "78f70462519baec2b40e695a59ce62679db531c64a6c260cc7d7b6259a2b8aa5",
     "file_size": 63796,
@@ -5091,17 +5080,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W556.jpeg",
     "git_blob": "b03f41fa12adc007a22aaefa50c3bc7c12e6e00b"
-  },
-  {
-    "source_key": "W577",
-    "sha256": "8e2ad6d1317541f591b80fe3fd9ce4f611a4795967621538fc94e72befb29ee7",
-    "file_size": 280432,
-    "assigned_card_id": "A24",
-    "visual_description": "三人并排坐在看台，中央女子横持手机，两侧男子探身微笑看屏幕",
-    "match_reason": "三人共同观看手机的中景站位关系清晰，可供新人和亲友同框交流参考；广告画面非实拍婚礼",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W577.jpeg",
-    "git_blob": "d81d951e3a944b05b1a279e6e3637e1625b820e0"
   },
   {
     "source_key": "W606",

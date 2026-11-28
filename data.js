@@ -5242,7 +5242,6 @@ window.ENWAN_DATA = {
       "delivery_check": "关系清晰的群体镜头＋人物反应；不影响就餐。",
       "is_core": true,
       "images": [
-        "assets/references/reviewed/W577.jpeg",
         "assets/references/reviewed/W719.jpeg",
         "assets/references/reviewed/W896.jpeg",
         "assets/references/reviewed/W042.jpeg",
@@ -5252,14 +5251,9 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U0ac3598f78c6c3af32bd1729.jpeg",
         "assets/references/reviewed/U37b85b8ef807cb870b7c625d.jpeg",
         "assets/references/reviewed/Ubc6873d8b77ee52f40b03a12.jpeg",
-        "assets/references/reviewed/Uf37602e77767447968105b66.jpeg",
-        "assets/references/reviewed/W465.jpeg"
+        "assets/references/reviewed/Uf37602e77767447968105b66.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "W577",
-          "reason": "三人共同观看手机的中景站位关系清晰，可供新人和亲友同框交流参考；广告画面非实拍婚礼"
-        },
         {
           "source": "W719",
           "reason": "采用：补充A24亲友同框交流，呈现新人被亲友围绕拍摄的社交场景及前景手机构图；与现有三人共看手机不同。"
@@ -5299,10 +5293,6 @@ window.ENWAN_DATA = {
         {
           "source": "Uf37602e77767447968105b66",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘亲友：早上筹备婚礼」恢复至「与亲友同框交流」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "W465",
-          "reason": "用户保留图恢复：按现有画面描述归入「与亲友同框交流」，借鉴拍摄方式，非限定真实婚礼场景。红色婚庆布置室内长者并坐沙发"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -7636,7 +7626,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 531,
+    "images": 529,
     "core_cards": 25,
     "additional_cards": 42
   },
