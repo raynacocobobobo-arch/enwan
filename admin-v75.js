@@ -27,7 +27,7 @@ function buildRelease(data, groups, index) {
   const rows=()=>Object.values(groups).flat();
   const uploadQueue=[],localPreviews=new Map();let uploading=false,uploadSeq=0;
   let libraryMode="live",liveVisible=[],trashPage=[],trashVisible=[],lastBatch=null;const liveSelected=new Map(),trashSelected=new Map();
-  const status=t=>{$("status").textContent=t};
+  const status=t=>{$("status").textContent=t;const d=$("directory-status");if(d)d.textContent=t};
   function syncUndo(){$("quick-undo").hidden=(!lastRemoved&&!lastBatch)||!token||!data;$("quick-undo").disabled=busy;}
   const b64=bytes=>{let s="";for(let i=0;i<bytes.length;i+=16384)s+=String.fromCharCode(...bytes.subarray(i,i+16384));return btoa(s)};
   const decode=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,"")),c=>c.charCodeAt(0)));
@@ -200,7 +200,7 @@ function buildRelease(data, groups, index) {
     (groups["reviews/uploads.json"]??=[]).push(r);staged.set(id,{path,sha:b.sha,url:URL.createObjectURL(f)});return r;
   }
   function canEdit(card){
-    if(uploading){status("照片正在保存，可以继续添加照片或浏览，其他编辑请在保存结束后操作。");return false}if(token&&data)return true;requestedCard=card||requestedCard;$("auth").open=true;$("auth").scrollIntoView({behavior:"smooth",block:"start"});$("admin-password").focus();status("请输入仅授权 enwan 仓库的 GitHub Token。");return false;
+    if(uploading){status("照片正在保存，可以继续添加照片或浏览，其他编辑请在保存结束后操作。");return false}if(token&&data)return true;if($("directory-dialog")?.open)$("directory-dialog").close();requestedCard=card||requestedCard;$("auth").open=true;$("auth").scrollIntoView({behavior:"smooth",block:"start"});$("admin-password").focus();status("请输入仅授权 enwan 仓库的 GitHub Token。");return false;
   }
   function focusRequested(){if(!requestedCard)return;const v=data||window.ENWAN_DATA,id=v?.card_aliases?.[requestedCard]||requestedCard;requestedCard="";let c=document.getElementById("card-"+id);if(!c){const loc=window.ENWAN_DIRECTORY.locations(window.ENWAN_DIRECTORY.directory(v),id)[0];if(loc){$("visual-search").value="";chooseScene(loc.root.id,loc.stage.id,loc.group.id);c=document.getElementById("card-"+id)}}if(c)c.scrollIntoView({behavior:"smooth",block:"start"})}
   function exclude(r,why){r.last_card_id=r.assigned_card_id;r.assigned_card_id=null;r.review_status="excluded";r.review_notes=(r.review_notes||"")+"；原采用依据："+r.match_reason+"；用户移除 "+new Date().toISOString();r.match_reason=why;}
