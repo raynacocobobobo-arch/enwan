@@ -3993,17 +3993,6 @@
     "git_blob": "01ed5866a98eda150e59f4967f3f4a50f000819a"
   },
   {
-    "source_key": "W377",
-    "sha256": "f0b8993d5fb62504f2d3a872b42b2db59dcc14ff4e5423dae229677ade5af84b",
-    "file_size": 72908,
-    "assigned_card_id": "A25",
-    "visual_description": "两双手递接红色红包",
-    "match_reason": "A25：红包在双手交接中心，可参考婚礼赠礼手部细节；非婚礼实拍",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W377.jpeg",
-    "git_blob": "463423b7ea908463082baabe5c480fc3589aa392"
-  },
-  {
     "source_key": "W380",
     "sha256": "006cf844734363d40f6f24b37bb23e64c3aca00cfe9fa44f9b45c3414430b88c",
     "file_size": 115498,
@@ -5334,36 +5323,6 @@
     "git_blob": "2beaff71d1e77e7dd9d759f83ab6f0e30311b76a"
   },
   {
-    "source_key": "W705",
-    "sha256": "e9e4b0b794ad4e9d5610fc0bef7a024ea3ee056896bbbf970abce3950b0857bf",
-    "assigned_card_id": "A25",
-    "visual_description": "室内门口，女子双手持一件扁平白色礼物或信封递向男子，男子伸手接取，两人面对面微笑，前景有虚化花束。",
-    "match_reason": "采用：补充A25礼物交接的双人中景，明确呈现递出与接取关系；与现有W377红包手部近景不同。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W705.jpeg",
-    "git_blob": "bbfeccb287ff22fe047d2e94bb3d334e1eb0e88f"
-  },
-  {
-    "source_key": "W706",
-    "sha256": "1b95a00a5632567f4b0254831e4a26e4210b98046d3db3603df06e925e18a578",
-    "assigned_card_id": "A25",
-    "visual_description": "同一室内门口的相邻帧，男女继续拿着同一件白色礼物，动作和机位与W705高度相似。",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「交换礼物或赠花」，借鉴拍摄方式，非限定真实婚礼场景。同一室内门口的相邻帧，男女继续拿着同一件白色礼物，动作和机位与W705高度相似。",
-    "match_type": "none",
-    "path": "assets/references/reviewed/W706.jpeg",
-    "git_blob": "1e80bea5f434c92ba09f86871dc99972ac00fceb"
-  },
-  {
-    "source_key": "W709",
-    "sha256": "3f33d247d2dc3945931820cb9a147ec4adfa60c0f45bfb9aaa32e4112f097bb6",
-    "assigned_card_id": "A25",
-    "visual_description": "室内暖光环境中，女子微笑着把一只深色长方礼盒递向画面前景的另一人，礼盒与双方手部形成明确交接中心。",
-    "match_reason": "采用：补充A25礼盒交接的过肩构图，前景接收者与递礼者同框；与W705扁平信封的正面中景不同。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W709.jpeg",
-    "git_blob": "75983de974a3ed35b1bb659e8fcfca2d25411529"
-  },
-  {
     "source_key": "W719",
     "sha256": "8621640992d29a9385908e87b922b638641c9337d00bec8c3ca54d998a19c5a2",
     "assigned_card_id": "A24",
@@ -5372,16 +5331,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W719.jpeg",
     "git_blob": "6196cddef9784fd655dc28c4b3150adb0237b7cf"
-  },
-  {
-    "source_key": "W737",
-    "sha256": "6f12c78639910d2cb13b323bef7c440f771603ab2ddc6bc51cb3e4605433d169",
-    "assigned_card_id": "A25",
-    "visual_description": "户外节日建筑前，两名男子面对面各自拿着小礼盒，低头查看并完成互相递送，双方全身和环境同时入镜。",
-    "match_reason": "采用：补充A25礼物交换的双人全景/中远景，明确双方相对站位和交接场景；与W377红包手部、W705室内中景不同。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W737.png",
-    "git_blob": "4315ae853aa93b772aeb119350c8b4e822235193"
   },
   {
     "source_key": "W752",
@@ -5412,27 +5361,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W768.jpeg",
     "git_blob": "b892955758e250c0a99dec8b6302fc39c2547fb8"
-  },
-  {
-    "source_key": "W777",
-    "sha256": "9a3f3ca9eb8905938720080cddd219eeec320f57de2d45bbb7f07f8fbfcb16f8",
-    "assigned_card_id": "A25",
-    "visual_description": "汽车后备厢上方，两个人的手分别从两侧托住一束混合花材，花束正在双方手间交接，画面清楚保留接收与递出手势。",
-    "match_reason": "采用：补充A25赠花的手部交接特写；与W770单枝玫瑰的双人表情中景互补，花束交接动作明确。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W777.jpeg",
-    "git_blob": "575afb79f39f346f3efdffed70681cc196c123e0"
-  },
-  {
-    "source_key": "W792",
-    "sha256": "8538b5de6ba601bc45031a8af150c86013ef0ee43d2fa16629ea5c4c083f5a0b",
-    "file_size": 251650,
-    "assigned_card_id": "A25",
-    "visual_description": "从室内窗框拍向门外，男子向女子递大束花",
-    "match_reason": "采用：利用前景遮挡和双方递接关系表现赠花",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W792.png",
-    "git_blob": "f76c9180b724325def4212daab2035103932487a"
   },
   {
     "source_key": "W805",

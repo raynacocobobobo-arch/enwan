@@ -5302,46 +5302,9 @@ window.ENWAN_DATA = {
       "camera": "先拍交付关系，再拍物品和收到礼物时的反应。",
       "delivery_check": "交接、打开、反应；没有礼物不临时制造惊喜。",
       "is_core": true,
-      "images": [
-        "assets/references/reviewed/W377.jpeg",
-        "assets/references/reviewed/W705.jpeg",
-        "assets/references/reviewed/W709.jpeg",
-        "assets/references/reviewed/W737.png",
-        "assets/references/reviewed/W777.jpeg",
-        "assets/references/reviewed/W792.png",
-        "assets/references/reviewed/W706.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W377",
-          "reason": "A25：红包在双手交接中心，可参考婚礼赠礼手部细节；非婚礼实拍"
-        },
-        {
-          "source": "W705",
-          "reason": "采用：补充A25礼物交接的双人中景，明确呈现递出与接取关系；与现有W377红包手部近景不同。"
-        },
-        {
-          "source": "W709",
-          "reason": "采用：补充A25礼盒交接的过肩构图，前景接收者与递礼者同框；与W705扁平信封的正面中景不同。"
-        },
-        {
-          "source": "W737",
-          "reason": "采用：补充A25礼物交换的双人全景/中远景，明确双方相对站位和交接场景；与W377红包手部、W705室内中景不同。"
-        },
-        {
-          "source": "W777",
-          "reason": "采用：补充A25赠花的手部交接特写；与W770单枝玫瑰的双人表情中景互补，花束交接动作明确。"
-        },
-        {
-          "source": "W792",
-          "reason": "采用：利用前景遮挡和双方递接关系表现赠花"
-        },
-        {
-          "source": "W706",
-          "reason": "用户保留图恢复：按现有画面描述归入「交换礼物或赠花」，借鉴拍摄方式，非限定真实婚礼场景。同一室内门口的相邻帧，男女继续拿着同一件白色礼物，动作和机位与W705高度相似。"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
     },
     {
       "id": "A26",
@@ -7621,7 +7584,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 528,
+    "images": 521,
     "core_cards": 25,
     "additional_cards": 42
   },
