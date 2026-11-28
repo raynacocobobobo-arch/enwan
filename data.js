@@ -6063,52 +6063,10 @@ window.ENWAN_DATA = {
       "delivery_check": "入口、住宅外景及一组可用于转场的环境镜头。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/U794d667d60b46e0591b2554d.jpeg",
-        "assets/references/reviewed/U7dd0b52a6a9e66ffbef0be3d.jpeg",
-        "assets/references/reviewed/U1af15b6437a717a38dc03455.jpeg",
-        "assets/references/reviewed/Ufe2f3b85a0569614ccfcf052.jpeg",
-        "assets/references/reviewed/Ue8169bd62d7a7ac76a4fc36e.jpeg",
-        "assets/references/reviewed/U8d47d97cb7dc435a978b55e2.jpeg",
-        "assets/references/reviewed/Uf79f8bb062ea28540e741928.jpeg",
         "assets/references/reviewed/U296fef6e4b9d38653ce14494.jpeg",
-        "assets/references/reviewed/U968e11ca4717ab76429c68aa.jpeg",
-        "assets/references/reviewed/Uf29f708d46efe6f85f941739.jpeg",
-        "assets/references/reviewed/U75ea231a44dcc7a6a927fab4.jpeg",
-        "assets/references/reviewed/Ud516975b157768faebac6dae.jpeg",
-        "assets/references/reviewed/U224d8bf26fd42513b61ff179.jpeg",
-        "assets/references/reviewed/Ub9c4eb5dbc826f701a7523be.jpeg",
-        "assets/references/reviewed/Uc57a16c3218f0cc1adf752ae.jpeg",
-        "assets/references/reviewed/U7dad990c505e5060fccbb587.jpeg"
+        "assets/references/reviewed/U968e11ca4717ab76429c68aa.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "U794d667d60b46e0591b2554d",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 小区空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U7dd0b52a6a9e66ffbef0be3d",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 小区空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U1af15b6437a717a38dc03455",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 小区空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Ufe2f3b85a0569614ccfcf052",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 小区空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Ue8169bd62d7a7ac76a4fc36e",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 主家房子空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U8d47d97cb7dc435a978b55e2",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 主家房子空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Uf79f8bb062ea28540e741928",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 主家房子空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
         {
           "source": "U296fef6e4b9d38653ce14494",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 主家房子空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
@@ -6116,34 +6074,6 @@ window.ENWAN_DATA = {
         {
           "source": "U968e11ca4717ab76429c68aa",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 小区空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Uf29f708d46efe6f85f941739",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 小区空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U75ea231a44dcc7a6a927fab4",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 主家房子布置空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Ud516975b157768faebac6dae",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 主家房子布置空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U224d8bf26fd42513b61ff179",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 主家房子布置空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Ub9c4eb5dbc826f701a7523be",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 主家房子布置空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Uc57a16c3218f0cc1adf752ae",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 主家房子布置空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U7dad990c505e5060fccbb587",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 主家房子布置空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -7325,7 +7255,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 472,
+    "images": 458,
     "core_cards": 24,
     "additional_cards": 42
   },
