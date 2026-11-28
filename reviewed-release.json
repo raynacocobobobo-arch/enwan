@@ -3652,17 +3652,6 @@
     "git_blob": "98008513c528a5471bc872c0292d84ba3b3ee369"
   },
   {
-    "source_key": "W014",
-    "sha256": "f49dc2eaac4c9b957752546a297a093dd93c4d50f6e2e348892a134329b8d36e",
-    "file_size": 170292,
-    "assigned_card_id": "A35",
-    "visual_description": "暮色女子向镜头伸出发光道具，光点清晰脸部虚化",
-    "match_reason": "采用：近距离光源与人物虚实关系，采用安全LED道具",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W014.jpeg",
-    "git_blob": "07bb7b2d1bc59853f09cb1c14054cb34db3b41c3"
-  },
-  {
     "source_key": "W023",
     "sha256": "4180ac04cf43db6efe7b8321dce9942ece708f5a627cd0fe646cd194151953d0",
     "file_size": 112939,
@@ -5798,39 +5787,6 @@
     "git_blob": "2a1cfe0701c744e148d87dd86ac576da1ce25a3c"
   },
   {
-    "source_key": "W954",
-    "sha256": "07783f9852a47d666bcbbc6462c40fc84c2d3247feedf3c75eabc094fe0d21bb",
-    "file_size": 202813,
-    "assigned_card_id": "A35",
-    "visual_description": "夜色中男女贴近微笑，前景有两支亮点道具",
-    "match_reason": "采用：双人亲密互动与光点前景，适合夜间补拍",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W954.jpeg",
-    "git_blob": "4c240ce058f8b61b9a9f9f231a22d884ecff2ee7"
-  },
-  {
-    "source_key": "W956",
-    "sha256": "05cd96351ed830379d80d07b06145fdecdf734acc28b0bc36fde8b1b52652ca3",
-    "file_size": 148531,
-    "assigned_card_id": "A35",
-    "visual_description": "低机位仰拍多人举起亮点道具，手部在暗色前景",
-    "match_reason": "采用：多人共同举手的局部庆祝构图",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W956.jpeg",
-    "git_blob": "302b09166b2c21b10fc5f886038f4ad8dd91573c"
-  },
-  {
-    "source_key": "W957",
-    "sha256": "8fe660a686c92ef8915bace4e7585a1efa5ca3eddd1a0860d4429f15ced338a2",
-    "file_size": 129841,
-    "assigned_card_id": "A35",
-    "visual_description": "夜空下多人并肩举亮点道具，人物呈剪影",
-    "match_reason": "采用：夜间群体背影和大面积天空留白",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W957.jpeg",
-    "git_blob": "ec5f81ffb6aad0c182e4ca778239d34d0301d9dc"
-  },
-  {
     "source_key": "W959",
     "sha256": "be8b8ab002a6a41dc10efe24ed4e9361c569cf0513f5ec304c9465be04821b5d",
     "file_size": 164003,
@@ -5840,72 +5796,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W959.jpeg",
     "git_blob": "b418f2c959ffdaeb1eb4e0321cc17611499dbdd6"
-  },
-  {
-    "source_key": "W967",
-    "sha256": "d489a8966e480be6c2c64b8538ef38caffa1d0fbcd4c7a3f7ba129659fb1eb1c",
-    "file_size": 89148,
-    "assigned_card_id": "A35",
-    "visual_description": "女子微笑，前景亮点和背景金色圆形散景包围",
-    "match_reason": "采用：夜间光斑前景与表情近景",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W967.jpeg",
-    "git_blob": "44cc085b731d853d76b02a109374ef9f94902155"
-  },
-  {
-    "source_key": "W973",
-    "sha256": "dfa11a615bf3ebcda6d73cb45af78ea7b23922a63d4df8f80a4c4369f028609b",
-    "file_size": 69453,
-    "assigned_card_id": "A35",
-    "visual_description": "从低处仰拍四人围成圈，手部亮点聚向中央",
-    "match_reason": "采用：群体围圈的向心构图，使用安全LED光源模拟",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W973.jpeg",
-    "git_blob": "f760dce839111c1e6c48851b8411793c4a3d52e2"
-  },
-  {
-    "source_key": "W975",
-    "sha256": "93edc9d13849dee9c72ffa77f85f4417fd9aee2157607c9264733e460e5fb826",
-    "file_size": 73148,
-    "assigned_card_id": "A35",
-    "visual_description": "夜间两名女子面对面笑，手持亮点，其他人居后",
-    "match_reason": "采用：群体庆祝中人物表情和前后景关系",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W975.jpeg",
-    "git_blob": "a84b648d00ec23382d7e471302912226b0ec4a59"
-  },
-  {
-    "source_key": "W978",
-    "sha256": "4c21cb5489382410882c3aa7aadc01696321e5ab6fdf73c8715ae192df09809b",
-    "file_size": 78985,
-    "assigned_card_id": "A35",
-    "visual_description": "夜空中远处烟花，地面多人背向镜头举亮点",
-    "match_reason": "采用：夜间庆祝的大环境远景及人物尺度",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W978.jpeg",
-    "git_blob": "3b9d246a35ff35d7cfc2aff43ef3ddd1d46a375f"
-  },
-  {
-    "source_key": "W994",
-    "sha256": "1815d85066a424a1532c873e4029bcedb0d41d133d7f7297ad5da9a2ae0f3861",
-    "file_size": 90889,
-    "assigned_card_id": "A35",
-    "visual_description": "日落海滩远景两人张开双臂并肩站立，水面倒影",
-    "match_reason": "采用：双人剪影与海面反射的大环境构图",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W994.jpeg",
-    "git_blob": "b9ddc65d8693e64ddc618866311a68555454cdf0"
-  },
-  {
-    "source_key": "W1000",
-    "sha256": "9bafab097778b2f00524633988ca61677c27d4332be9e600de1c6758e565c69e",
-    "file_size": 72792,
-    "assigned_card_id": "A35",
-    "visual_description": "暮色天空下年长女子手持亮点微笑，暖光照脸",
-    "match_reason": "采用：长辈参与夜间庆祝的单人反应近景",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W1000.jpeg",
-    "git_blob": "0f33bab8eb4f032bda088fdcf946ebf0069f4835"
   },
   {
     "source_key": "W1025",
