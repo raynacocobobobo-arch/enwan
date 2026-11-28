@@ -57,7 +57,8 @@ try{
  await q.waitForSelector('#task-select option',{state:'attached'});
  assert.equal(await q.locator('#task-select option').count(),311);
  assert.equal(await q.locator('#dir-stage option').count(),8);
- assert.equal(await q.locator('#dir-new').count(),1);assert.equal(await q.locator('#dir-delete').count(),1);assert.equal(await q.locator('#dir-merge').count(),1);
+ assert.equal(await q.locator('.scene-sidebar').count(),1);assert.equal(await q.locator('#dir-card-picker .reference-choice').count(),data.cards.length);
+ assert.equal(await q.locator('#target-dialog').count(),1);assert.equal(await q.locator('#dir-new').count(),1);assert.equal(await q.locator('#dir-delete').count(),1);assert.equal(await q.locator('#dir-merge').count(),1);
  assert.equal(await q.locator('#dir-cards option').count(),data.cards.length);
  assert.equal(await q.locator('#task-select optgroup').count(),69);
  assert.equal(await q.locator('.scene-choice').count(),8);
@@ -74,6 +75,7 @@ try{
    assert.ok(!(await q.locator('#visual-cards').innerText()).match(/\bA\d+\b/));
  }
  await q.goto('http://127.0.0.1:8765/admin.html');await q.waitForSelector('#task-select option',{state:'attached'});
+ const scene=data.reference_directory[0].stages[0];await q.goto('http://127.0.0.1:8765/admin.html?'+new URLSearchParams({side:'groom',stage:scene.id,module:scene.groups[0].id}));await q.locator('#edit-scene').click();assert.ok(await q.locator('#directory-dialog').evaluate(x=>x.open));assert.ok(await q.locator('#dir-card-picker input[type=checkbox]').count());await q.locator('#close-directory').click();assert.equal(await q.locator('#directory-dialog').evaluate(x=>x.open),false);
  await q.locator('#task-admin > summary').click();
  await q.locator('#task-select').selectOption('L-groom-4-1');
  assert.equal(await q.locator('#ttitle').inputValue(),'戒指特写（旋转 / 光影）');
