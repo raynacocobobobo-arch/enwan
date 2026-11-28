@@ -462,17 +462,6 @@
     "git_blob": "cca0595faa57c90652ecc5d31882d6e7381a32d9"
   },
   {
-    "source_key": "R339",
-    "sha256": "991515252cd97983f06f2d053b88402d6d23d434abc8f9a74e0ca72c257a2ee3",
-    "file_size": 112672,
-    "assigned_card_id": "A24",
-    "visual_description": "礼服人群中一人俯身与周围人交流",
-    "match_reason": "采用：宴会交流的群体空间、前后景层次及侧向全景，作为调度类比",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/R339.jpeg",
-    "git_blob": "3412677ffb31a10058eae6b5717b0a8c16baa16a"
-  },
-  {
     "source_key": "R349",
     "sha256": "e49a9b21d6b7f5708c328c261e79c10cf4e89de7ddc23d5b558b372b160448c4",
     "file_size": 212243,
@@ -561,17 +550,6 @@
     "git_blob": "3d192c156b8035a62236ada2784bf22700ff148c"
   },
   {
-    "source_key": "R376",
-    "sha256": "233a6c5b77b806a08fddaccecd136dea398bc4d949169b74bb5b78158942ce20",
-    "file_size": 117293,
-    "assigned_card_id": "A26",
-    "visual_description": "摄影展转角及墙面照片",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。摄影展转角及墙面照片",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R376.jpeg",
-    "git_blob": "c72ffdadf8448c5594da3ec60cd56bfc21728eed"
-  },
-  {
     "source_key": "R377",
     "sha256": "5a46db851d05e5acc20a5197ab26e8976033118f26798fd53fa9f5ca57d67829",
     "file_size": 100910,
@@ -581,17 +559,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R377.jpeg",
     "git_blob": "0641087d58937364fb440dee1a09ef54be27596b"
-  },
-  {
-    "source_key": "R378",
-    "sha256": "70aed006fa35f9a85b9e8ff7ea0af8d841a99fada2919e1ff2bf7780b462bf99",
-    "file_size": 116288,
-    "assigned_card_id": "A26",
-    "visual_description": "狭长摄影展廊",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。狭长摄影展廊",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R378.jpeg",
-    "git_blob": "e2535ac92c34dd7402e00bf7eaa810b6ca127112"
   },
   {
     "source_key": "R379",
@@ -682,17 +649,6 @@
     "git_blob": "0cb3d662492792235e90ebc6541b0d653cf9e5bb"
   },
   {
-    "source_key": "R388",
-    "sha256": "7ba118802dcc4e2f3a7e03bb004cb66b4b092a114b7ec27ab3a30f23ca762968",
-    "file_size": 45985,
-    "assigned_card_id": "A62",
-    "visual_description": "太阳与建筑屋檐",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。太阳与建筑屋檐",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R388.jpeg",
-    "git_blob": "a6b00ca408aa8d0e3e5710ffb295cf3b04ab5dcb"
-  },
-  {
     "source_key": "R389",
     "sha256": "3c59b5f5fe0ec3e17d08db7e5dca9118ebba306f2b166e262503d36360c6c89d",
     "file_size": 257655,
@@ -724,28 +680,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R391.jpeg",
     "git_blob": "42573f4cc6bb70f39a2778330c6a3a5035d6fb02"
-  },
-  {
-    "source_key": "R398",
-    "sha256": "94c6752134adc3a506235a4a15cd2515b388b7ce2e9d3845e4949195c928168d",
-    "file_size": 173690,
-    "assigned_card_id": "A62",
-    "visual_description": "窄巷快速前进模糊",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。窄巷快速前进模糊",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R398.jpeg",
-    "git_blob": "718d6e3c7cde04612602b3b7623d8f7472ca47a7"
-  },
-  {
-    "source_key": "R399",
-    "sha256": "5767ba4acab0411e4edd02659b93a3829dff61ad05204a3a146dcca0b4a1bb25",
-    "file_size": 134217,
-    "assigned_card_id": "A62",
-    "visual_description": "门洞前进模糊画面",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。门洞前进模糊画面",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R399.jpeg",
-    "git_blob": "bf86a43b7f7e27b736c461865846beecab1c27f0"
   },
   {
     "source_key": "R402",
@@ -2695,17 +2629,6 @@
     "git_blob": "9f33add75c95e12f9216ac36f4f46f3fd7a52ff2"
   },
   {
-    "source_key": "Ubc6873d8b77ee52f40b03a12",
-    "sha256": "bc6873d8b77ee52f40b03a125a0fe55f0cbe104a1a11db8ac3d9c5e6ccec4bd1",
-    "file_size": 13863,
-    "assigned_card_id": "A24",
-    "visual_description": "女方 · 新娘亲友：早上筹备婚礼 · 原图 62",
-    "match_reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘亲友：早上筹备婚礼」恢复至「与亲友同框交流」。保留原图及原始来源，不作二次筛除。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/Ubc6873d8b77ee52f40b03a12.jpeg",
-    "git_blob": "4ed4435381d0c727362aec4db63e32bc13fba367"
-  },
-  {
     "source_key": "Ubcb85fcaa1397af36e173eee",
     "sha256": "bcb85fcaa1397af36e173eeeb085bfdbc61f4768a359bb626518ed76c2d05635",
     "file_size": 10578,
@@ -3386,17 +3309,6 @@
     "match_type": "none",
     "path": "assets/references/reviewed/W041.jpeg",
     "git_blob": "7de7ccbfe16d525d1e0938b7327e5f541a7b5fd7"
-  },
-  {
-    "source_key": "W042",
-    "sha256": "9a67335cc7287cbbb0a96fec47a5c05967fb0f3162b3ccb2c423e25c0509d309",
-    "file_size": 222589,
-    "assigned_card_id": "A24",
-    "visual_description": "两位礼服女子面对面俯身靠近，窗光逆光",
-    "match_reason": "采用：亲友靠近交流的双人关系和低角度环境光",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W042.jpeg",
-    "git_blob": "c5865a2f6a67489bd64c4c49e86643522cfe085f"
   },
   {
     "source_key": "W043",
@@ -4158,28 +4070,6 @@
     "git_blob": "c1fe6a4d557a52cb8a9e21bb119a91e4b8d46f9c"
   },
   {
-    "source_key": "W469",
-    "sha256": "bba02fd30d1d52b710ec9cff72d2189fa7143c5ab07369ebd549dddbb0bddbd5",
-    "file_size": 100440,
-    "assigned_card_id": "A52",
-    "visual_description": "中年男子独坐桌边查看黑色皮鞋，旁有鞋盒",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。中年男子独坐桌边查看黑色皮鞋，旁有鞋盒",
-    "match_type": "none",
-    "path": "assets/references/reviewed/W469.jpeg",
-    "git_blob": "ebee5553b052602d7f68b92c739893aec22f594b"
-  },
-  {
-    "source_key": "W470",
-    "sha256": "19c6519d2e13ba341da2b22d9459232bdae980e47b8c65506b2eb79d872c11e0",
-    "file_size": 81936,
-    "assigned_card_id": "A65",
-    "visual_description": "低机位拍中年男子拿鞋、穿西装青年站在其后",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。低机位拍中年男子拿鞋、穿西装青年站在其后",
-    "match_type": "none",
-    "path": "assets/references/reviewed/W470.jpeg",
-    "git_blob": "0a1d86cd83e370129434fe9a6cb06e8503b433e6"
-  },
-  {
     "source_key": "W471",
     "sha256": "95ba6b8e57f20292550f617108ef2c1ea0c9bbfe3c71c8825ad14c5f1e2c350f",
     "file_size": 103518,
@@ -4411,17 +4301,6 @@
     "git_blob": "2a059103167d7d2b479ea3f71b399134fb4578cc"
   },
   {
-    "source_key": "W495",
-    "sha256": "5501b8c32d84652781ddf53c2a6e877fc06e545e2fc5f545377bfcff1f4e79b8",
-    "file_size": 56633,
-    "assigned_card_id": "A52",
-    "visual_description": "数个红色气球局部特写，带品牌水印",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。数个红色气球局部特写，带品牌水印",
-    "match_type": "none",
-    "path": "assets/references/reviewed/W495.jpeg",
-    "git_blob": "b6c1f76c8951d595ad8b2e757983b581ce44b957"
-  },
-  {
     "source_key": "W496",
     "sha256": "05b6a1c49d64dfb8cd8195ca1a2423973b90920d160fcde39b3adb229ec26bc6",
     "file_size": 192760,
@@ -4552,17 +4431,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W509.jpeg",
     "git_blob": "9b23bcefb4d8e6a43a0c3580b2d18ee8f913341f"
-  },
-  {
-    "source_key": "W510",
-    "sha256": "dde3cb411059085363ad75acd1bc078bebc504f97e87b7743e80399b463b6a0c",
-    "file_size": 174176,
-    "assigned_card_id": "A26",
-    "visual_description": "室内男女共同搬举大型相框，逆光窗帘与暖色光线构成空间",
-    "match_reason": "共同展示或搬挂照片的完整动作，可作为婚礼回忆环节的生活化调度参考",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W510.jpeg",
-    "git_blob": "3d34579674427db073166c343345133b945f4054"
   },
   {
     "source_key": "W514",
@@ -5004,16 +4872,6 @@
     "git_blob": "2beaff71d1e77e7dd9d759f83ab6f0e30311b76a"
   },
   {
-    "source_key": "W719",
-    "sha256": "8621640992d29a9385908e87b922b638641c9337d00bec8c3ca54d998a19c5a2",
-    "assigned_card_id": "A24",
-    "visual_description": "宴席桌旁男女并肩贴近，男子揽住女子肩部，两侧各有亲友举手机为他们拍照，桌面花艺和餐具交代聚会环境。",
-    "match_reason": "采用：补充A24亲友同框交流，呈现新人被亲友围绕拍摄的社交场景及前景手机构图；与现有三人共看手机不同。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W719.jpeg",
-    "git_blob": "6196cddef9784fd655dc28c4b3150adb0237b7cf"
-  },
-  {
     "source_key": "W752",
     "sha256": "32ab0505352997c75f5d79e7dc0cb982a744202a37457853ad37f2d6c414d507",
     "assigned_card_id": "A52",
@@ -5130,17 +4988,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W854.jpeg",
     "git_blob": "670ce233b660385a40409e7187e3683afad24071"
-  },
-  {
-    "source_key": "W896",
-    "sha256": "389aa197d74a1ff60b39d91d8a37236a15ac4ec8c3fb547cf58f6a776495bae8",
-    "file_size": 9079,
-    "assigned_card_id": "A24",
-    "visual_description": "暖色室内两人隔圆桌相对而坐，餐具和灯具围绕",
-    "match_reason": "采用：双人餐桌交流的空间全景；原图低清仅作构图参考",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W896.jpeg",
-    "git_blob": "5598d5d1371fa470dc35168db7a5c0a217c88afd"
   },
   {
     "source_key": "W920",
@@ -5339,16 +5186,5 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W1026.jpeg",
     "git_blob": "b084bcfd21511f72c56333b4562b88aa19c6ac5f"
-  },
-  {
-    "source_key": "W1027",
-    "sha256": "21f53a576454b38fc6f7ba83d44a46ec8f57b9d8c2f87d7bee478808f9d04c15",
-    "file_size": 329931,
-    "assigned_card_id": "A26",
-    "visual_description": "两人坐在大幅旅行影像投影前",
-    "match_reason": "采用：回忆影像与人物同框的环境全景",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W1027.png",
-    "git_blob": "11f99abadba2af42ca77ff55bc6705eb1d1b738c"
   }
 ]

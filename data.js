@@ -5152,34 +5152,13 @@ window.ENWAN_DATA = {
       "delivery_check": "关系清晰的群体镜头＋人物反应；不影响就餐。",
       "is_core": true,
       "images": [
-        "assets/references/reviewed/W719.jpeg",
-        "assets/references/reviewed/W896.jpeg",
-        "assets/references/reviewed/W042.jpeg",
-        "assets/references/reviewed/R339.jpeg",
         "assets/references/reviewed/U340e5a4d77468b7ef5a77f51.jpeg",
         "assets/references/reviewed/U1681f21b7b302999598dce27.jpeg",
         "assets/references/reviewed/U0ac3598f78c6c3af32bd1729.jpeg",
         "assets/references/reviewed/U37b85b8ef807cb870b7c625d.jpeg",
-        "assets/references/reviewed/Ubc6873d8b77ee52f40b03a12.jpeg",
         "assets/references/reviewed/Uf37602e77767447968105b66.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "W719",
-          "reason": "采用：补充A24亲友同框交流，呈现新人被亲友围绕拍摄的社交场景及前景手机构图；与现有三人共看手机不同。"
-        },
-        {
-          "source": "W896",
-          "reason": "采用：双人餐桌交流的空间全景；原图低清仅作构图参考"
-        },
-        {
-          "source": "W042",
-          "reason": "采用：亲友靠近交流的双人关系和低角度环境光"
-        },
-        {
-          "source": "R339",
-          "reason": "采用：宴会交流的群体空间、前后景层次及侧向全景，作为调度类比"
-        },
         {
           "source": "U340e5a4d77468b7ef5a77f51",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 新郎亲友」恢复至「与亲友同框交流」。保留原图及原始来源，不作二次筛除。"
@@ -5194,10 +5173,6 @@ window.ENWAN_DATA = {
         },
         {
           "source": "U37b85b8ef807cb870b7c625d",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘亲友：早上筹备婚礼」恢复至「与亲友同框交流」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Ubc6873d8b77ee52f40b03a12",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘亲友：早上筹备婚礼」恢复至「与亲友同框交流」。保留原图及原始来源，不作二次筛除。"
         },
         {
@@ -5219,14 +5194,10 @@ window.ENWAN_DATA = {
       "is_core": true,
       "images": [
         "assets/references/reviewed/W473.jpeg",
-        "assets/references/reviewed/W510.jpeg",
         "assets/references/reviewed/W945.jpeg",
-        "assets/references/reviewed/W1027.png",
         "assets/references/reviewed/R353.jpeg",
         "assets/references/reviewed/U16e33b218d9a23c5fda2593e.jpeg",
-        "assets/references/reviewed/W008.png",
-        "assets/references/reviewed/R376.jpeg",
-        "assets/references/reviewed/R378.jpeg"
+        "assets/references/reviewed/W008.png"
       ],
       "image_notes": [
         {
@@ -5234,16 +5205,8 @@ window.ENWAN_DATA = {
           "reason": "清楚表现照片回看与记忆影像的屏幕拍法；仅作为A26照片回忆的物件细节参考，不推断二人同时观看。"
         },
         {
-          "source": "W510",
-          "reason": "共同展示或搬挂照片的完整动作，可作为婚礼回忆环节的生活化调度参考"
-        },
-        {
           "source": "W945",
           "reason": "采用：纪念照片展示和情侣合影式互动"
-        },
-        {
-          "source": "W1027",
-          "reason": "采用：回忆影像与人物同框的环境全景"
         },
         {
           "source": "R353",
@@ -5256,14 +5219,6 @@ window.ENWAN_DATA = {
         {
           "source": "W008",
           "reason": "用户批量恢复至 照片展示与回忆"
-        },
-        {
-          "source": "R376",
-          "reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。摄影展转角及墙面照片"
-        },
-        {
-          "source": "R378",
-          "reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。狭长摄影展廊"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6378,8 +6333,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W403.jpeg",
         "assets/references/reviewed/W458.jpeg",
         "assets/references/reviewed/W468.jpeg",
-        "assets/references/reviewed/W469.jpeg",
-        "assets/references/reviewed/W495.jpeg",
         "assets/references/reviewed/W514.jpeg",
         "assets/references/reviewed/W752.jpeg",
         "assets/references/reviewed/W753.jpeg"
@@ -6456,14 +6409,6 @@ window.ENWAN_DATA = {
         {
           "source": "W468",
           "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。手抚摸红色双喜刺绣织物"
-        },
-        {
-          "source": "W469",
-          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。中年男子独坐桌边查看黑色皮鞋，旁有鞋盒"
-        },
-        {
-          "source": "W495",
-          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。数个红色气球局部特写，带品牌水印"
         },
         {
           "source": "W514",
@@ -6882,9 +6827,6 @@ window.ENWAN_DATA = {
       "images": [
         "assets/references/reviewed/R185.jpeg",
         "assets/references/reviewed/R226.jpeg",
-        "assets/references/reviewed/R388.jpeg",
-        "assets/references/reviewed/R398.jpeg",
-        "assets/references/reviewed/R399.jpeg",
         "assets/references/reviewed/W477.jpeg",
         "assets/references/reviewed/W478.jpeg",
         "assets/references/reviewed/W482.jpeg",
@@ -6901,18 +6843,6 @@ window.ENWAN_DATA = {
         {
           "source": "R226",
           "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。暗场狭窄亮缝"
-        },
-        {
-          "source": "R388",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。太阳与建筑屋檐"
-        },
-        {
-          "source": "R398",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。窄巷快速前进模糊"
-        },
-        {
-          "source": "R399",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。门洞前进模糊画面"
         },
         {
           "source": "W477",
@@ -7157,7 +7087,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R431.jpeg",
         "assets/references/reviewed/R443.jpeg",
         "assets/references/reviewed/R444.jpeg",
-        "assets/references/reviewed/W470.jpeg",
         "assets/references/reviewed/W479.jpeg"
       ],
       "image_notes": [
@@ -7196,10 +7125,6 @@ window.ENWAN_DATA = {
         {
           "source": "R444",
           "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背面雕刻"
-        },
-        {
-          "source": "W470",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。低机位拍中年男子拿鞋、穿西装青年站在其后"
         },
         {
           "source": "W479",
@@ -7400,7 +7325,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 487,
+    "images": 472,
     "core_cards": 24,
     "additional_cards": 42
   },
