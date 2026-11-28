@@ -6371,7 +6371,6 @@ window.ENWAN_DATA = {
       "is_core": false,
       "images": [
         "assets/references/reviewed/U426a35c1c0f01a9f2b3b951c.jpeg",
-        "assets/references/reviewed/U76fcec68186eef34d2d8fc0d.jpeg",
         "assets/references/reviewed/U8cbb94b55425938d26e11fdf.jpeg",
         "assets/references/reviewed/Ua199f4ac0f0f064ee6ca7cde.jpeg",
         "assets/references/reviewed/U7d3620823baaa72eab22b7d6.jpeg",
@@ -6398,10 +6397,6 @@ window.ENWAN_DATA = {
       "image_notes": [
         {
           "source": "U426a35c1c0f01a9f2b3b951c",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 细节空镜：戒指、手捧花、秀禾」恢复至「婚礼物件细节」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U76fcec68186eef34d2d8fc0d",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 细节空镜：戒指、手捧花、秀禾」恢复至「婚礼物件细节」。保留原图及原始来源，不作二次筛除。"
         },
         {
@@ -7420,7 +7415,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 491,
+    "images": 490,
     "core_cards": 24,
     "additional_cards": 42
   },

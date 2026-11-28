@@ -1892,17 +1892,6 @@
     "git_blob": "d234657e8289a9f963023b0d4f585c2ecfc107dc"
   },
   {
-    "source_key": "U76fcec68186eef34d2d8fc0d",
-    "sha256": "76fcec68186eef34d2d8fc0deab86b2d3cb488e11526a99e02a4ff2b127f2216",
-    "file_size": 23273,
-    "assigned_card_id": "A52",
-    "visual_description": "男方 · 细节空镜：戒指、手捧花、秀禾 · 原图 19",
-    "match_reason": "恢复初版已使用参考图：按原始分组「男方 · 细节空镜：戒指、手捧花、秀禾」恢复至「婚礼物件细节」。保留原图及原始来源，不作二次筛除。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/U76fcec68186eef34d2d8fc0d.jpeg",
-    "git_blob": "009ef982fbf7fe2b0d8ef7ce3a15f41a8bb28957"
-  },
-  {
     "source_key": "U82d084b9c3007f93c0422f0d",
     "sha256": "82d084b9c3007f93c0422f0d15e0137774ddaeb7962e067b35b6a9e189196f4a",
     "file_size": 23508,
