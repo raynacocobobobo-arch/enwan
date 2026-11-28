@@ -5293,20 +5293,6 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A25",
-      "category": "宴会与庆祝",
-      "title": "交换礼物或赠花",
-      "action_level": "条件选拍",
-      "applicable_when": "确有礼物、信件或花束准备时，可安排在安静间隙。",
-      "prompt": "把你准备的东西交给对方，拆开看看就行。",
-      "camera": "先拍交付关系，再拍物品和收到礼物时的反应。",
-      "delivery_check": "交接、打开、反应；没有礼物不临时制造惊喜。",
-      "is_core": true,
-      "images": [],
-      "image_notes": [],
-      "reference_note": ""
-    },
-    {
       "id": "A26",
       "category": "宴会与庆祝",
       "title": "照片展示与回忆",
@@ -7585,7 +7571,7 @@ window.ENWAN_DATA = {
   ],
   "reviewed_release": {
     "images": 521,
-    "core_cards": 25,
+    "core_cards": 24,
     "additional_cards": 42
   },
   "reference_categories": [
@@ -8211,8 +8197,7 @@ window.ENWAN_DATA = {
                 "A53",
                 "A62",
                 "A39",
-                "A26",
-                "A25"
+                "A26"
               ]
             },
             {
@@ -8227,8 +8212,7 @@ window.ENWAN_DATA = {
                 "A40",
                 "A41",
                 "A02",
-                "A24",
-                "A25"
+                "A24"
               ]
             }
           ]
@@ -8299,8 +8283,7 @@ window.ENWAN_DATA = {
                 "G-L-groom-21"
               ],
               "cards": [
-                "A57",
-                "A25"
+                "A57"
               ]
             },
             {
@@ -8343,8 +8326,7 @@ window.ENWAN_DATA = {
                 "A55",
                 "A57",
                 "A05",
-                "A48",
-                "A25"
+                "A48"
               ]
             },
             {
@@ -8509,8 +8491,7 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A60",
-                "A26",
-                "A25"
+                "A26"
               ]
             },
             {
@@ -8528,7 +8509,6 @@ window.ENWAN_DATA = {
                 "A48",
                 "A02",
                 "A24",
-                "A25",
                 "A26"
               ]
             }
@@ -8568,8 +8548,7 @@ window.ENWAN_DATA = {
                 "G-L-bride-21"
               ],
               "cards": [
-                "A57",
-                "A25"
+                "A57"
               ]
             },
             {
