@@ -99,3 +99,5 @@ main{max-width:1480px;padding:12px 20px 130px}
 .photo-selectable,.photo-selectable>img{cursor:pointer;touch-action:manipulation}.photo-selectable>img{display:block;width:100%;user-select:none;-webkit-user-drag:none}
 
 .shared-mark{display:inline-block;margin-left:6px;padding:1px 5px;border:1px solid #c8d3cb;border-radius:4px;color:#52715e;font-size:10px;font-weight:400;line-height:1.5;vertical-align:middle;white-space:nowrap}.scene-chips button[aria-pressed=true] .shared-mark{color:inherit;border-color:currentColor}.shared-detail{display:block;max-width:700px;margin-top:3px;font-size:11px;color:#65766c;line-height:1.5}
+
+.directory-create{display:flex;align-items:end;gap:8px;flex-wrap:wrap;background:#f3f6f3;border:1px solid #d9dfd8;border-radius:7px;padding:10px;margin:6px 0}.directory-create label{flex:1;min-width:160px;margin:0}.directory-create button{flex:none;min-height:38px}

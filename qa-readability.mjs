@@ -57,6 +57,7 @@ try{
  await q.waitForSelector('#task-select option',{state:'attached'});
  assert.equal(await q.locator('#task-select option').count(),311);
  assert.equal(await q.locator('#dir-stage option').count(),8);
+ assert.equal(await q.locator('#dir-new').count(),1);assert.equal(await q.locator('#dir-delete').count(),1);assert.equal(await q.locator('#dir-merge').count(),1);
  assert.equal(await q.locator('#dir-cards option').count(),data.cards.length);
  assert.equal(await q.locator('#task-select optgroup').count(),69);
  assert.equal(await q.locator('.scene-choice').count(),8);
