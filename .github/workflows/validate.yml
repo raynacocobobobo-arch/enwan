@@ -1,0 +1,27 @@
+name: Validate ENWAN
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax and assets
+        run: |
+          node --check github-direct.js
+          node --check admin.js
+          node --check app.js
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('.')
+          idx=json.loads((p/'reviews/index.json').read_text())
+          rows=[r for f in idx['files'] for r in json.loads((p/f).read_text())]
+          expected={r['path'] for r in rows if not r.get('purged_at') and r.get('path')}
+          actual={str(f) for f in (p/'assets/references/reviewed').iterdir() if f.is_file()}
+          assert expected==actual,(len(expected),len(actual))
+          assert all(not r.get('path') for r in rows if r.get('purged_at'))
+          print('verified',len(actual),'assets')
+          PY
