@@ -682,17 +682,6 @@
     "git_blob": "0cb3d662492792235e90ebc6541b0d653cf9e5bb"
   },
   {
-    "source_key": "R387",
-    "sha256": "d84ffa85f3ec39a7808d8aa9eb157697857ce1acaa829d19e1ad4f84202f9962",
-    "file_size": 55493,
-    "assigned_card_id": "A63",
-    "visual_description": "建筑檐口三角形天空",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。建筑檐口三角形天空",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R387.jpeg",
-    "git_blob": "a09e4fe98572d1a1f7d5e1e0365849b864153247"
-  },
-  {
     "source_key": "R388",
     "sha256": "7ba118802dcc4e2f3a7e03bb004cb66b4b092a114b7ec27ab3a30f23ca762968",
     "file_size": 45985,
@@ -735,72 +724,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R391.jpeg",
     "git_blob": "42573f4cc6bb70f39a2778330c6a3a5035d6fb02"
-  },
-  {
-    "source_key": "R392",
-    "sha256": "d219d3409b2f27469682dab65b28f1441dded130ae1d042fe888142770f72848",
-    "file_size": 169173,
-    "assigned_card_id": "A63",
-    "visual_description": "拱门内白塔较近景",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。拱门内白塔较近景",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R392.jpeg",
-    "git_blob": "2672499cea5cebec6ae1cd1d68e8721a578e71b6"
-  },
-  {
-    "source_key": "R393",
-    "sha256": "a008d54c6c657046c09b5a6ebd71e188c8f19db960fc4be33f38cf4a7097e5b5",
-    "file_size": 192522,
-    "assigned_card_id": "A63",
-    "visual_description": "地铁车厢中轴运动模糊",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢中轴运动模糊",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R393.jpeg",
-    "git_blob": "cb78d150c3a59524c3dd1cac800e9f55517a323e"
-  },
-  {
-    "source_key": "R394",
-    "sha256": "76e42024fd74960283e7a12e9d3997eeb357c5ab536469c2b19346362b33cb92",
-    "file_size": 208200,
-    "assigned_card_id": "A63",
-    "visual_description": "地铁车厢内乘客",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢内乘客",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R394.jpeg",
-    "git_blob": "db1f25528087e9fca48336c7f748a6a06338793e"
-  },
-  {
-    "source_key": "R395",
-    "sha256": "b7a12e65435fe7b5d31b1740dfd563ad516276d85fa000ce116774153a75d95a",
-    "file_size": 173611,
-    "assigned_card_id": "A63",
-    "visual_description": "车厢中轴快速模糊",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。车厢中轴快速模糊",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R395.jpeg",
-    "git_blob": "dee5cdda0ec4823ed4428eccf8f12451fc7173c1"
-  },
-  {
-    "source_key": "R396",
-    "sha256": "4c9b5ff4665f7ec1a4b4ea0a856e9a5d3250976066f90a1187940ec6439a2ecb",
-    "file_size": 565726,
-    "assigned_card_id": "A63",
-    "visual_description": "商业街道纵深与行人",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。商业街道纵深与行人",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R396.png",
-    "git_blob": "15b187cde97ceaa902eeb35d0695354b0b99fd9f"
-  },
-  {
-    "source_key": "R397",
-    "sha256": "462670383b12c0cb44536034aa6a0c4522e589095a14637bc7b86370bd9d704e",
-    "file_size": 581033,
-    "assigned_card_id": "A63",
-    "visual_description": "街道同机位行人",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。街道同机位行人",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R397.png",
-    "git_blob": "785a9b4054b95e4e6540ad3af39e068283d46a70"
   },
   {
     "source_key": "R398",
@@ -935,50 +858,6 @@
     "git_blob": "3a56f37df03dcf642b2e85fcc7a86399e4fdc77c"
   },
   {
-    "source_key": "R412",
-    "sha256": "ecc6aa364152dd0d4dc55c0e6a2a19263d6de161b1f1ebcc9584b668d689bb83",
-    "file_size": 193035,
-    "assigned_card_id": "A63",
-    "visual_description": "城市高层楼群仰拍",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。城市高层楼群仰拍",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R412.jpeg",
-    "git_blob": "6679d33cf24546c26d487ebb919b0d77c0ed072e"
-  },
-  {
-    "source_key": "R413",
-    "sha256": "1cef583f1bc215916cdb5a2de0fb57d092917cb3f075c4dd15a885cbae0d1364",
-    "file_size": 200807,
-    "assigned_card_id": "A63",
-    "visual_description": "高层楼群相邻帧",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高层楼群相邻帧",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R413.jpeg",
-    "git_blob": "fcbefa9e56405d775c882ae72e3b576df8678540"
-  },
-  {
-    "source_key": "R414",
-    "sha256": "5f81d82f9e9807d163e79e0084bfc718d97f04316a65eb5a51fcc7ad4b0419b9",
-    "file_size": 226650,
-    "assigned_card_id": "A63",
-    "visual_description": "超广角仰拍商务高楼",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。超广角仰拍商务高楼",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R414.jpeg",
-    "git_blob": "8a6bb20fe92db51106f2b3d9272c9fc7a3ff85e2"
-  },
-  {
-    "source_key": "R415",
-    "sha256": "efb32313bf6c59cee0387b19758e7c4ef39e1d43156477ac269e95db22196354",
-    "file_size": 232268,
-    "assigned_card_id": "A63",
-    "visual_description": "高楼仰角同构图",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高楼仰角同构图",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R415.jpeg",
-    "git_blob": "e8ce08d22f8a7399dbb81df287436a34c8a2c1f2"
-  },
-  {
     "source_key": "R416",
     "sha256": "3814aa62db718c6eb02d0bc77a3650c4cd0cf7963750a9f1676c9ccad631a823",
     "file_size": 166124,
@@ -999,28 +878,6 @@
     "match_type": "none",
     "path": "assets/references/reviewed/R417.jpeg",
     "git_blob": "bc49050084b9266e2ea7e1adc7c9491dda3306a8"
-  },
-  {
-    "source_key": "R418",
-    "sha256": "487bf8fd7b6b5597b0a1b9a6387555aa9ee3046944c8941a5770a63a509767d0",
-    "file_size": 187830,
-    "assigned_card_id": "A63",
-    "visual_description": "工业建筑与阳光",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑与阳光",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R418.jpeg",
-    "git_blob": "e73a4d2ca5594bcee8485d1ff6b4dd1f79ee5ab2"
-  },
-  {
-    "source_key": "R419",
-    "sha256": "790264e37079e7ba9c85a21ab9c82fc0719dcb6675e1a547f550f3df8f398d46",
-    "file_size": 186806,
-    "assigned_card_id": "A63",
-    "visual_description": "工业建筑同一逆光帧",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑同一逆光帧",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R419.jpeg",
-    "git_blob": "233393b6e08149727e24d7ab4d2166bcfee6d841"
   },
   {
     "source_key": "R420",

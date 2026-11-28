@@ -6973,21 +6973,8 @@ window.ENWAN_DATA = {
       "images": [
         "assets/references/reviewed/R383.jpeg",
         "assets/references/reviewed/R384.jpeg",
-        "assets/references/reviewed/R387.jpeg",
         "assets/references/reviewed/R389.jpeg",
-        "assets/references/reviewed/R390.jpeg",
-        "assets/references/reviewed/R392.jpeg",
-        "assets/references/reviewed/R393.jpeg",
-        "assets/references/reviewed/R394.jpeg",
-        "assets/references/reviewed/R395.jpeg",
-        "assets/references/reviewed/R396.png",
-        "assets/references/reviewed/R397.png",
-        "assets/references/reviewed/R412.jpeg",
-        "assets/references/reviewed/R413.jpeg",
-        "assets/references/reviewed/R414.jpeg",
-        "assets/references/reviewed/R415.jpeg",
-        "assets/references/reviewed/R418.jpeg",
-        "assets/references/reviewed/R419.jpeg"
+        "assets/references/reviewed/R390.jpeg"
       ],
       "image_notes": [
         {
@@ -6999,64 +6986,12 @@ window.ENWAN_DATA = {
           "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。楼阁与红灯笼相邻帧"
         },
         {
-          "source": "R387",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。建筑檐口三角形天空"
-        },
-        {
           "source": "R389",
           "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。玻璃建筑仰视"
         },
         {
           "source": "R390",
           "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。两座玻璃建筑仰视"
-        },
-        {
-          "source": "R392",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。拱门内白塔较近景"
-        },
-        {
-          "source": "R393",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢中轴运动模糊"
-        },
-        {
-          "source": "R394",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢内乘客"
-        },
-        {
-          "source": "R395",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。车厢中轴快速模糊"
-        },
-        {
-          "source": "R396",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。商业街道纵深与行人"
-        },
-        {
-          "source": "R397",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。街道同机位行人"
-        },
-        {
-          "source": "R412",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。城市高层楼群仰拍"
-        },
-        {
-          "source": "R413",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高层楼群相邻帧"
-        },
-        {
-          "source": "R414",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。超广角仰拍商务高楼"
-        },
-        {
-          "source": "R415",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高楼仰角同构图"
-        },
-        {
-          "source": "R418",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑与阳光"
-        },
-        {
-          "source": "R419",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑同一逆光帧"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -7495,7 +7430,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 506,
+    "images": 493,
     "core_cards": 24,
     "additional_cards": 42
   },
