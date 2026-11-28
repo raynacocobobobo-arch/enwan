@@ -14,3 +14,5 @@
 
 /* Original directory hierarchy */
 .directory-path{margin:8px 0 2px;font-size:13px;font-weight:600}.directory-stage,.directory-group{padding:7px 0;border-top:1px solid var(--line)}.directory-group button{font-size:12px}#card-scope button{font-weight:700;min-height:42px}#card-scope{margin:12px 0 4px}.directory-group{margin-bottom:12px}
+
+.flow-module{margin:.6rem 0;padding:.1rem .75rem .35rem;border-left:2px solid #7774}.module-title{font-size:1rem;margin:.65rem 0 .3rem;font-weight:700}.flow-module>p.muted{margin:.2rem 0 .65rem;font-size:.82rem}.context-notes{margin-top:.45rem}.context-notes summary{font-size:.86rem}

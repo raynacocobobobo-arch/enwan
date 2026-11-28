@@ -1,5 +1,5 @@
 window.ENWAN_DATA = {
-  "version": "7.4",
+  "version": "7.6",
   "stages": [
     {
       "id": "S1",
@@ -11,77 +11,120 @@ window.ENWAN_DATA = {
           "title": "场地外观",
           "priority": "必拍",
           "id": "S1-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "婚礼日期与新人姓名",
           "priority": "必拍",
           "id": "S1-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-4",
+            "G-L-bride-4"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "婚房全景",
           "priority": "必拍",
           "id": "S1-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "戒指与婚礼信物",
           "priority": "必拍",
           "id": "S1-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "请柬及誓言卡",
           "priority": "选拍",
           "id": "S1-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-4",
+            "G-L-bride-4"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "窗光及空间细节",
           "priority": "选拍",
           "id": "S1-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "工作人员布置",
           "priority": "选拍",
           "id": "S1-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-3",
+            "G-L-bride-3"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "bride",
           "title": "婚纱全貌",
           "priority": "必拍",
           "id": "S1-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "bride",
           "title": "婚鞋及首饰",
           "priority": "必拍",
           "id": "S1-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "西装与领结",
           "priority": "必拍",
           "id": "S1-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-4"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "groom",
           "title": "皮鞋及袖扣",
           "priority": "必拍",
           "id": "S1-11",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-4"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         }
       ]
     },
@@ -95,105 +138,135 @@ window.ENWAN_DATA = {
           "title": "准备时的自然交流",
           "priority": "选拍",
           "id": "S2-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "亲友协助及反应",
           "priority": "必拍",
           "id": "S2-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "化妆全景",
           "priority": "必拍",
           "id": "S2-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "眼妆与唇妆",
           "priority": "必拍",
           "id": "S2-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "整理发型及头饰",
           "priority": "必拍",
           "id": "S2-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "伴娘协助穿婚纱",
           "priority": "必拍",
           "id": "S2-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "母亲整理婚纱",
           "priority": "必拍",
           "id": "S2-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "佩戴首饰及婚鞋",
           "priority": "必拍",
           "id": "S2-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "窗边肖像",
           "priority": "选拍",
           "id": "S2-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "穿衬衫及西装",
           "priority": "必拍",
           "id": "S2-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "整理领带",
           "priority": "必拍",
           "id": "S2-11",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "袖扣及手表",
           "priority": "必拍",
           "id": "S2-12",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "穿皮鞋",
           "priority": "必拍",
           "id": "S2-13",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "伴郎整理衣领",
           "priority": "必拍",
           "id": "S2-14",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "镜前整理仪容",
           "priority": "选拍",
           "id": "S2-15",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         }
       ]
     },
@@ -207,70 +280,100 @@ window.ENWAN_DATA = {
           "title": "父母看到新人造型",
           "priority": "必拍",
           "id": "S3-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "父母整理衣物",
           "priority": "必拍",
           "id": "S3-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "新人和父母交流",
           "priority": "必拍",
           "id": "S3-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "父母祝福",
           "priority": "必拍",
           "id": "S3-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "祖辈互动",
           "priority": "选拍",
           "id": "S3-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-11",
+            "G-L-bride-16"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "家庭合影",
           "priority": "必拍",
           "id": "S3-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "亲友拥抱",
           "priority": "选拍",
           "id": "S3-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "伴郎伴娘互动",
           "priority": "选拍",
           "id": "S3-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "母女牵手",
           "priority": "选拍",
           "id": "S3-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-bride-16"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "groom",
           "title": "父子并肩",
           "priority": "选拍",
           "id": "S3-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-11"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         }
       ]
     },
@@ -284,91 +387,120 @@ window.ENWAN_DATA = {
           "title": "敲门与开门",
           "priority": "必拍",
           "id": "S4-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "接亲游戏",
           "priority": "必拍",
           "id": "S4-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "双方首次见面反应",
           "priority": "必拍",
           "id": "S4-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "献花或求婚",
           "priority": "必拍",
           "id": "S4-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "敬茶与接茶",
           "priority": "必拍",
           "id": "S4-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "父母祝福及回礼",
           "priority": "必拍",
           "id": "S4-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "出门送别",
           "priority": "必拍",
           "id": "S4-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "上车与出发",
           "priority": "必拍",
           "id": "S4-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "车内交流",
           "priority": "选拍",
           "id": "S4-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "抵达下一场地",
           "priority": "必拍",
           "id": "S4-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "bride",
           "title": "新娘等待接亲",
           "priority": "必拍",
           "id": "S4-11",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-bride-18"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "groom",
           "title": "接亲车队出发",
           "priority": "必拍",
           "id": "S4-12",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "groom",
           "title": "新郎与伴郎到达",
           "priority": "必拍",
           "id": "S4-13",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         }
       ]
     },
@@ -382,70 +514,90 @@ window.ENWAN_DATA = {
           "title": "并肩站立",
           "priority": "选拍",
           "id": "S5-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "牵手散步",
           "priority": "选拍",
           "id": "S5-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "并肩聊天",
           "priority": "选拍",
           "id": "S5-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "相视转头",
           "priority": "选拍",
           "id": "S5-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "拥抱依靠",
           "priority": "选拍",
           "id": "S5-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "整理捧花或衣物",
           "priority": "选拍",
           "id": "S5-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "建筑或户外大景",
           "priority": "选拍",
           "id": "S5-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "背影与脚步",
           "priority": "选拍",
           "id": "S5-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "单人肖像",
           "priority": "选拍",
           "id": "S5-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         },
         {
           "side": "all",
           "title": "伴郎伴娘合影",
           "priority": "选拍",
           "id": "S5-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "已纳入新人拍摄动作卡和原版项目，取消重复执行条目"
         }
       ]
     },
@@ -459,63 +611,97 @@ window.ENWAN_DATA = {
           "title": "仪式区全景",
           "priority": "必拍",
           "id": "S6-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "通道及舞台",
           "priority": "必拍",
           "id": "S6-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "花艺及桌花",
           "priority": "必拍",
           "id": "S6-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "签到台与指示牌",
           "priority": "必拍",
           "id": "S6-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "空场前景横移",
           "priority": "选拍",
           "id": "S6-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "宾客签到与入场",
           "priority": "必拍",
           "id": "S6-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "新人迎宾",
           "priority": "必拍",
           "id": "S6-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "儿童及老人细节",
           "priority": "选拍",
           "id": "S6-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "主持人准备",
           "priority": "必拍",
           "id": "S6-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         }
       ]
     },
@@ -529,105 +715,175 @@ window.ENWAN_DATA = {
           "title": "开场与全场环境",
           "priority": "必拍",
           "id": "S7-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "新郎入场",
           "priority": "必拍",
           "id": "S7-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "新娘及陪同人员入场",
           "priority": "必拍",
           "id": "S7-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "首次见面反应",
           "priority": "必拍",
           "id": "S7-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "交接与父母反应",
           "priority": "必拍",
           "id": "S7-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "共同走向舞台",
           "priority": "必拍",
           "id": "S7-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "主持人开场",
           "priority": "必拍",
           "id": "S7-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "誓言完整声音",
           "priority": "必拍",
           "id": "S7-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "交换戒指",
           "priority": "必拍",
           "id": "S7-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "亲吻或拥抱",
           "priority": "必拍",
           "id": "S7-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "父母致辞",
           "priority": "必拍",
           "id": "S7-11",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "证婚及祝福",
           "priority": "必拍",
           "id": "S7-12",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "礼成退场",
           "priority": "必拍",
           "id": "S7-13",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "宾客掌声及落泪",
           "priority": "选拍",
           "id": "S7-14",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "撒花与礼花",
           "priority": "选拍",
           "id": "S7-15",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         }
       ]
     },
@@ -641,77 +897,131 @@ window.ENWAN_DATA = {
           "title": "宴会厅全景",
           "priority": "必拍",
           "id": "S8-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "二次入场（如有）",
           "priority": "选拍",
           "id": "S8-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "新人答谢",
           "priority": "必拍",
           "id": "S8-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "举杯祝酒",
           "priority": "必拍",
           "id": "S8-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "敬酒及亲友交流",
           "priority": "必拍",
           "id": "S8-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "切蛋糕（如有）",
           "priority": "选拍",
           "id": "S8-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "游戏及表演（如有）",
           "priority": "选拍",
           "id": "S8-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "亲友合影",
           "priority": "必拍",
           "id": "S8-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "餐桌细节",
           "priority": "选拍",
           "id": "S8-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "送客告别",
           "priority": "必拍",
           "id": "S8-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "收尾空镜",
           "priority": "选拍",
           "id": "S8-11",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-31",
+            "G-L-bride-24"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         }
       ]
     },
@@ -725,70 +1035,122 @@ window.ENWAN_DATA = {
           "title": "First Look",
           "priority": "选拍",
           "id": "S9-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "私人誓言",
           "priority": "选拍",
           "id": "S9-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "中式拜堂",
           "priority": "选拍",
           "id": "S9-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "改口敬茶",
           "priority": "选拍",
           "id": "S9-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "merged",
+          "review_note": "原版已有对应拍摄内容或参考动作，不重复设为执行任务"
         },
         {
           "side": "all",
           "title": "户外证婚",
           "priority": "选拍",
           "id": "S9-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "第一支舞",
           "priority": "选拍",
           "id": "S9-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "抛捧花",
           "priority": "选拍",
           "id": "S9-7",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "投影及回忆环节",
           "priority": "选拍",
           "id": "S9-8",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "烟花或灯光秀",
           "priority": "选拍",
           "id": "S9-9",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         },
         {
           "side": "all",
           "title": "宠物与孩子参与",
           "priority": "选拍",
           "id": "S9-10",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "context",
+          "context_groups": [
+            "G-L-groom-33",
+            "G-L-bride-26"
+          ],
+          "review_note": "如有或时间允许，作为对应原版项目的补充，不增加必拍组完成率"
         }
       ]
     },
@@ -802,48 +1164,54 @@ window.ENWAN_DATA = {
           "title": "检查誓言及致辞录音",
           "priority": "必拍",
           "id": "S10-1",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "technical"
         },
         {
           "side": "all",
           "title": "检查入场与戒指镜头",
           "priority": "必拍",
           "id": "S10-2",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "technical"
         },
         {
           "side": "all",
           "title": "检查父母反应",
           "priority": "必拍",
           "id": "S10-3",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "technical"
         },
         {
           "side": "all",
           "title": "收齐各机位素材",
           "priority": "必拍",
           "id": "S10-4",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "technical"
         },
         {
           "side": "all",
           "title": "两份独立素材备份",
           "priority": "必拍",
           "id": "S10-5",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "technical"
         },
         {
           "side": "all",
           "title": "记录特殊环节及缺失素材",
           "priority": "必拍",
           "id": "S10-6",
-          "reference_ids": []
+          "reference_ids": [],
+          "review_status": "technical"
         }
       ]
     },
     {
       "id": "L-groom-P1",
-      "title": "原流程 · 男方 · 开场空镜",
+      "title": "原流程 · 男方 · 男方家 · 晨间准备",
       "desc": "原站详细流程保留；按实际婚礼环节选用。",
       "items": [
         {
@@ -1045,14 +1413,7 @@ window.ENWAN_DATA = {
           "phase_id": "S1",
           "parent_id": "S1-11",
           "reference_ids": []
-        }
-      ]
-    },
-    {
-      "id": "L-groom-P2",
-      "title": "原流程 · 男方 · 新郎准备",
-      "desc": "原站详细流程保留；按实际婚礼环节选用。",
-      "items": [
+        },
         {
           "id": "L-groom-5-1",
           "title": "新郎 化妆： 发型造型过程",
@@ -1624,7 +1985,7 @@ window.ENWAN_DATA = {
     },
     {
       "id": "L-groom-P4",
-      "title": "原流程 · 男方 · 接亲·女方家",
+      "title": "原流程 · 男方 · 女方家 · 接亲",
       "desc": "原站详细流程保留；按实际婚礼环节选用。",
       "items": [
         {
@@ -1871,7 +2232,7 @@ window.ENWAN_DATA = {
     },
     {
       "id": "L-groom-P5",
-      "title": "原流程 · 男方 · 返程·男方家",
+      "title": "原流程 · 男方 · 返程 · 男方家",
       "desc": "原站详细流程保留；按实际婚礼环节选用。",
       "items": [
         {
@@ -2465,7 +2826,7 @@ window.ENWAN_DATA = {
     },
     {
       "id": "L-bride-Q1",
-      "title": "原流程 · 女方 · 开场空镜",
+      "title": "原流程 · 女方 · 女方家 · 晨间准备",
       "desc": "原站详细流程保留；按实际婚礼环节选用。",
       "items": [
         {
@@ -2677,14 +3038,7 @@ window.ENWAN_DATA = {
           "phase_id": "S1",
           "parent_id": "S1-7",
           "reference_ids": []
-        }
-      ]
-    },
-    {
-      "id": "L-bride-Q2",
-      "title": "原流程 · 女方 · 新娘准备",
-      "desc": "原站详细流程保留；按实际婚礼环节选用。",
-      "items": [
+        },
         {
           "id": "L-bride-5-1",
           "title": "化妆：镜前化妆： 镜前化妆过程",
@@ -3014,14 +3368,7 @@ window.ENWAN_DATA = {
           "phase_id": "S2",
           "parent_id": null,
           "reference_ids": []
-        }
-      ]
-    },
-    {
-      "id": "L-bride-Q3",
-      "title": "原流程 · 女方 · 伴娘·家人",
-      "desc": "原站详细流程保留；按实际婚礼环节选用。",
-      "items": [
+        },
         {
           "id": "L-bride-14-1",
           "title": "伴娘：早上为婚礼做准备： 换装 / 化妆",
@@ -3166,7 +3513,7 @@ window.ENWAN_DATA = {
     },
     {
       "id": "L-bride-Q4",
-      "title": "原流程 · 女方 · 接亲现场",
+      "title": "原流程 · 女方 · 女方家 · 接亲",
       "desc": "原站详细流程保留；按实际婚礼环节选用。",
       "items": [
         {
@@ -7343,7 +7690,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-5",
         "title": "新郎 化妆",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "1组 · 2-3个镜头",
         "tip": "",
         "original_reference_count": 4
@@ -7351,7 +7698,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-6",
         "title": "穿衣",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "2组 · 6-8个镜头",
         "tip": "换装过程建议多机位或多次补拍",
         "original_reference_count": 9
@@ -7359,7 +7706,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-7",
         "title": "新郎酷炫造型镜头",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "3-4组 · 每组3-5个镜头",
         "tip": "",
         "original_reference_count": 6
@@ -7367,7 +7714,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-8",
         "title": "新郎变装（转场镜头）",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "1组 · 2-4个镜头",
         "tip": "转场点要拍干净，方便后期剪辑卡点",
         "original_reference_count": 3
@@ -7375,7 +7722,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-9",
         "title": "新郎情感镜头",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "3组 · 每组3-5个镜头",
         "tip": "情感段落是全片的高潮，务必保证同期声",
         "original_reference_count": 3
@@ -7383,7 +7730,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-10",
         "title": "伴郎",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "2组 · 2-5个镜头",
         "tip": "",
         "original_reference_count": 6
@@ -7391,7 +7738,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-11",
         "title": "新郎父母",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "2组 · 3-5个镜头",
         "tip": "",
         "original_reference_count": 4
@@ -7399,7 +7746,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-12",
         "title": "新郎亲友",
-        "stage_id": "L-groom-P2",
+        "stage_id": "L-groom-P1",
         "spec": "1组 · 2-3个镜头",
         "tip": "",
         "original_reference_count": 2
@@ -7615,7 +7962,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-5",
         "title": "化妆：镜前化妆",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "1组 · 3-5个镜头",
         "tip": "",
         "original_reference_count": 8
@@ -7623,7 +7970,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-6",
         "title": "新娘晨袍单人摆拍",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "1-2组 · 每组2-3个镜头",
         "tip": "本环节原文未附参考图",
         "original_reference_count": 0
@@ -7631,7 +7978,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-7",
         "title": "屋里布景场景摆拍",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "每个场景2-3组 · 每组2-5个镜头",
         "tip": "条件允许可增加室外 2-3 组",
         "original_reference_count": 9
@@ -7639,7 +7986,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-8",
         "title": "新娘伴娘晨袍摆拍",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "2-3组 · 每组3-5个镜头",
         "tip": "",
         "original_reference_count": 7
@@ -7647,7 +7994,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-9",
         "title": "新娘变装（转场镜头）",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "1组 · 1-3个镜头",
         "tip": "本环节原文未附参考图；转场点要拍干净，方便后期卡点",
         "original_reference_count": 0
@@ -7655,7 +8002,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-10",
         "title": "秀禾服换妆造",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "1组 · 3-5个镜头",
         "tip": "本环节原文未附参考图",
         "original_reference_count": 0
@@ -7663,7 +8010,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-11",
         "title": "秀禾服单人摆拍",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "2-3组 · 每组2-5个镜头",
         "tip": "本环节原文未附参考图",
         "original_reference_count": 0
@@ -7671,7 +8018,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-12",
         "title": "新娘伴娘秀禾服摆拍",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "2-3组 · 每组3-5个镜头",
         "tip": "本环节原文未附参考图",
         "original_reference_count": 0
@@ -7679,7 +8026,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-13",
         "title": "新娘情感镜头",
-        "stage_id": "L-bride-Q2",
+        "stage_id": "L-bride-Q1",
         "spec": "1-3组 · 每组3-5个镜头",
         "tip": "原文：纪实才有，化妆期间拍。务必保证同期声清晰",
         "original_reference_count": 3
@@ -7687,7 +8034,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-14",
         "title": "伴娘：早上为婚礼做准备",
-        "stage_id": "L-bride-Q3",
+        "stage_id": "L-bride-Q1",
         "spec": "2-3组 · 每组2-3个镜头",
         "tip": "",
         "original_reference_count": 2
@@ -7695,7 +8042,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-15",
         "title": "新娘父母：早上筹备婚礼",
-        "stage_id": "L-bride-Q3",
+        "stage_id": "L-bride-Q1",
         "spec": "1-2组 · 每组2-3个镜头",
         "tip": "",
         "original_reference_count": 7
@@ -7703,7 +8050,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-16",
         "title": "新娘父母与新娘互动",
-        "stage_id": "L-bride-Q3",
+        "stage_id": "L-bride-Q1",
         "spec": "2组 · 每组3-5个镜头",
         "tip": "两组时机原文已写明：晨袍化妆时、换好秀禾后。本环节原文未附参考图",
         "original_reference_count": 0
@@ -7711,7 +8058,7 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-bride-17",
         "title": "新娘亲友：早上筹备婚礼",
-        "stage_id": "L-bride-Q3",
+        "stage_id": "L-bride-Q1",
         "spec": "1-2组 · 每组2-3个镜头",
         "tip": "",
         "original_reference_count": 4
@@ -7862,6 +8209,504 @@ window.ENWAN_DATA = {
     "audit": "reviews/supplemental/life-growth-complete-review.json"
   },
   "reference_directory": [
+    {
+      "id": "groom",
+      "title": "男方",
+      "stages": [
+        {
+          "id": "groom-P1",
+          "title": "男方家 · 晨间准备",
+          "groups": [
+            {
+              "id": "M-groom-P1-1",
+              "title": "空镜",
+              "original_ids": [
+                "G-L-groom-1",
+                "G-L-groom-2",
+                "G-L-groom-3",
+                "G-L-groom-4"
+              ],
+              "cards": [
+                "A50",
+                "A63",
+                "A51",
+                "A65",
+                "A62",
+                "A52",
+                "A30"
+              ]
+            },
+            {
+              "id": "M-groom-P1-2",
+              "title": "新郎准备",
+              "original_ids": [
+                "G-L-groom-5",
+                "G-L-groom-6"
+              ],
+              "cards": [
+                "A36",
+                "A37",
+                "A02"
+              ]
+            },
+            {
+              "id": "M-groom-P1-3",
+              "title": "新郎拍摄",
+              "original_ids": [
+                "G-L-groom-7",
+                "G-L-groom-8",
+                "G-L-groom-9"
+              ],
+              "cards": [
+                "A38",
+                "A34",
+                "A53",
+                "A62",
+                "A39",
+                "A26",
+                "A25"
+              ]
+            },
+            {
+              "id": "M-groom-P1-4",
+              "title": "家人与亲友",
+              "original_ids": [
+                "G-L-groom-10",
+                "G-L-groom-11",
+                "G-L-groom-12"
+              ],
+              "cards": [
+                "A40",
+                "A41",
+                "A02",
+                "A24",
+                "A25"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P3",
+          "title": "出发迎亲",
+          "groups": [
+            {
+              "id": "M-groom-P3-1",
+              "title": "出发与上车",
+              "original_ids": [
+                "G-L-groom-13",
+                "G-L-groom-14"
+              ],
+              "cards": [
+                "A42",
+                "A72"
+              ]
+            },
+            {
+              "id": "M-groom-P3-2",
+              "title": "迎亲途中",
+              "original_ids": [
+                "G-L-groom-15",
+                "G-L-groom-16"
+              ],
+              "cards": [
+                "A08",
+                "A54",
+                "A63"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P4",
+          "title": "女方家 · 接亲",
+          "groups": [
+            {
+              "id": "M-groom-P4-1",
+              "title": "堵门与游戏",
+              "original_ids": [
+                "G-L-groom-17",
+                "G-L-groom-18",
+                "G-L-groom-19"
+              ],
+              "cards": [
+                "A55",
+                "A06"
+              ]
+            },
+            {
+              "id": "M-groom-P4-2",
+              "title": "献花与亲吻",
+              "original_ids": [
+                "G-L-groom-20"
+              ],
+              "cards": [
+                "A56",
+                "A05"
+              ]
+            },
+            {
+              "id": "M-groom-P4-3",
+              "title": "接亲礼俗",
+              "original_ids": [
+                "G-L-groom-21"
+              ],
+              "cards": [
+                "A57",
+                "A25"
+              ]
+            },
+            {
+              "id": "M-groom-P4-4",
+              "title": "新娘出发",
+              "original_ids": [
+                "G-L-groom-22"
+              ],
+              "cards": [
+                "A49"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P5",
+          "title": "返程 · 男方家",
+          "groups": [
+            {
+              "id": "M-groom-P5-1",
+              "title": "返程途中",
+              "original_ids": [
+                "G-L-groom-23",
+                "G-L-groom-24"
+              ],
+              "cards": [
+                "A54",
+                "A63",
+                "A08"
+              ]
+            },
+            {
+              "id": "M-groom-P5-2",
+              "title": "入门与礼俗",
+              "original_ids": [
+                "G-L-groom-25",
+                "G-L-groom-26"
+              ],
+              "cards": [
+                "A55",
+                "A57",
+                "A05",
+                "A48",
+                "A25"
+              ]
+            },
+            {
+              "id": "M-groom-P5-3",
+              "title": "新人拍摄",
+              "original_ids": [
+                "G-L-groom-27",
+                "G-L-groom-28"
+              ],
+              "cards": [
+                "A61",
+                "A09",
+                "A10",
+                "A11",
+                "A12",
+                "A13",
+                "A14",
+                "A15",
+                "A16",
+                "A17",
+                "A28",
+                "A32",
+                "A62",
+                "A58"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P6",
+          "title": "酒店典礼",
+          "groups": [
+            {
+              "id": "M-groom-P6-1",
+              "title": "抵达酒店",
+              "original_ids": [
+                "G-L-groom-29",
+                "G-L-groom-30"
+              ],
+              "cards": [
+                "A54",
+                "A63",
+                "A73"
+              ]
+            },
+            {
+              "id": "M-groom-P6-2",
+              "title": "空镜",
+              "original_ids": [
+                "G-L-groom-31",
+                "G-L-groom-32"
+              ],
+              "cards": [
+                "A31",
+                "A64"
+              ]
+            },
+            {
+              "id": "M-groom-P6-3",
+              "title": "典礼纪实",
+              "original_ids": [
+                "G-L-groom-33"
+              ],
+              "cards": [
+                "A59",
+                "A18",
+                "A19",
+                "A20",
+                "A21",
+                "A22",
+                "A23",
+                "A35",
+                "A24",
+                "A62"
+              ]
+            },
+            {
+              "id": "M-groom-P6-4",
+              "title": "大合影",
+              "original_ids": [
+                "G-L-groom-34"
+              ],
+              "cards": [
+                "A27"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bride",
+      "title": "女方",
+      "stages": [
+        {
+          "id": "bride-Q1",
+          "title": "女方家 · 晨间准备",
+          "groups": [
+            {
+              "id": "M-bride-Q1-1",
+              "title": "空镜",
+              "original_ids": [
+                "G-L-bride-1",
+                "G-L-bride-2",
+                "G-L-bride-3",
+                "G-L-bride-4"
+              ],
+              "cards": [
+                "A50",
+                "A63",
+                "A51",
+                "A65",
+                "A62",
+                "A52",
+                "A30"
+              ]
+            },
+            {
+              "id": "M-bride-Q1-2",
+              "title": "晨袍阶段",
+              "original_ids": [
+                "G-L-bride-5",
+                "G-L-bride-6",
+                "G-L-bride-7",
+                "G-L-bride-8"
+              ],
+              "cards": [
+                "A43",
+                "A71",
+                "A44",
+                "A45",
+                "A34",
+                "A47",
+                "A30",
+                "A65"
+              ]
+            },
+            {
+              "id": "M-bride-Q1-3",
+              "title": "秀禾服阶段",
+              "original_ids": [
+                "G-L-bride-9",
+                "G-L-bride-10",
+                "G-L-bride-11",
+                "G-L-bride-12"
+              ],
+              "cards": [
+                "A66",
+                "A62",
+                "A67",
+                "A30",
+                "A46",
+                "A68",
+                "A34"
+              ]
+            },
+            {
+              "id": "M-bride-Q1-4",
+              "title": "情感镜头",
+              "original_ids": [
+                "G-L-bride-13"
+              ],
+              "cards": [
+                "A60",
+                "A26",
+                "A25"
+              ]
+            },
+            {
+              "id": "M-bride-Q1-5",
+              "title": "家人与亲友",
+              "original_ids": [
+                "G-L-bride-14",
+                "G-L-bride-15",
+                "G-L-bride-16",
+                "G-L-bride-17"
+              ],
+              "cards": [
+                "A69",
+                "A70",
+                "A48",
+                "A02",
+                "A24",
+                "A25",
+                "A26"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bride-Q4",
+          "title": "女方家 · 接亲",
+          "groups": [
+            {
+              "id": "M-bride-Q4-1",
+              "title": "堵门与游戏",
+              "original_ids": [
+                "G-L-bride-18",
+                "G-L-bride-19"
+              ],
+              "cards": [
+                "A55",
+                "A06"
+              ]
+            },
+            {
+              "id": "M-bride-Q4-2",
+              "title": "献花与亲吻",
+              "original_ids": [
+                "G-L-bride-20"
+              ],
+              "cards": [
+                "A56",
+                "A05"
+              ]
+            },
+            {
+              "id": "M-bride-Q4-3",
+              "title": "接亲礼俗",
+              "original_ids": [
+                "G-L-bride-21"
+              ],
+              "cards": [
+                "A57",
+                "A25"
+              ]
+            },
+            {
+              "id": "M-bride-Q4-4",
+              "title": "告别与出门",
+              "original_ids": [
+                "G-L-bride-22"
+              ],
+              "cards": [
+                "A49",
+                "A48"
+              ]
+            },
+            {
+              "id": "M-bride-Q4-5",
+              "title": "First Look",
+              "original_ids": [
+                "G-L-bride-23"
+              ],
+              "cards": [
+                "A58"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bride-Q5",
+          "title": "酒店典礼",
+          "groups": [
+            {
+              "id": "M-bride-Q5-1",
+              "title": "空镜",
+              "original_ids": [
+                "G-L-bride-24",
+                "G-L-bride-25"
+              ],
+              "cards": [
+                "A31",
+                "A64"
+              ]
+            },
+            {
+              "id": "M-bride-Q5-2",
+              "title": "典礼纪实",
+              "original_ids": [
+                "G-L-bride-26"
+              ],
+              "cards": [
+                "A59",
+                "A18",
+                "A19",
+                "A20",
+                "A21",
+                "A22",
+                "A23",
+                "A35",
+                "A45",
+                "A24",
+                "A62"
+              ]
+            },
+            {
+              "id": "M-bride-Q5-3",
+              "title": "大合影",
+              "original_ids": [
+                "G-L-bride-27"
+              ],
+              "cards": [
+                "A27"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "card_aliases": {
+    "A01": "A45",
+    "A29": "A45",
+    "A07": "A49",
+    "A03": "A48",
+    "A04": "A48",
+    "A33": "A57"
+  },
+  "original_reference_directory": [
     {
       "id": "groom",
       "title": "男方",
@@ -8424,13 +9269,5 @@ window.ENWAN_DATA = {
         }
       ]
     }
-  ],
-  "card_aliases": {
-    "A01": "A45",
-    "A29": "A45",
-    "A07": "A49",
-    "A03": "A48",
-    "A04": "A48",
-    "A33": "A57"
-  }
+  ]
 };
