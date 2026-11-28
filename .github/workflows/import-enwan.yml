@@ -1,0 +1,33 @@
+name: Import clean ENWAN snapshot
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-enwan.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch pinned public source snapshot
+        run: |
+          git init source
+          git -C source remote add origin https://github.com/raynacocobobobo-arch/DND.git
+          git -C source fetch --depth=1 origin 64b247a380eb9bf9857b66ea7fd44b8466f0cb0b
+          git -C source checkout --detach FETCH_HEAD
+      - name: Validate and copy only live assets
+        run: |
+          test ! -f migration-report.json
+          python3 migration.py
+          rm -rf source
+      - name: Commit verified files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit -m "Import verified current ENWAN snapshot without old image backups or history"
+          git push origin HEAD:main
