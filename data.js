@@ -4789,25 +4789,11 @@ window.ENWAN_DATA = {
       "delivery_check": "主体动作或情绪清楚，景别与构图有区别。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/W836.jpeg",
-        "assets/references/reviewed/W943.jpeg",
-        "assets/references/reviewed/W959.jpeg",
-        "assets/references/reviewed/W002.jpeg",
         "assets/references/reviewed/W007.jpeg",
-        "assets/references/reviewed/W023.jpeg",
-        "assets/references/reviewed/W039.jpeg",
-        "assets/references/reviewed/R020.jpeg",
-        "assets/references/reviewed/R025.jpeg",
-        "assets/references/reviewed/R077.jpeg",
         "assets/references/reviewed/R129.jpeg",
         "assets/references/reviewed/R136.jpeg",
-        "assets/references/reviewed/R156.jpeg",
-        "assets/references/reviewed/R178.jpeg",
-        "assets/references/reviewed/R245.jpeg",
         "assets/references/reviewed/R302.jpeg",
-        "assets/references/reviewed/R311.jpeg",
         "assets/references/reviewed/R322.jpeg",
-        "assets/references/reviewed/R052.jpeg",
         "assets/references/reviewed/R033.jpeg",
         "assets/references/reviewed/R047.jpeg",
         "assets/references/reviewed/R057.jpeg",
@@ -4816,7 +4802,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R135.jpeg",
         "assets/references/reviewed/R168.jpeg",
         "assets/references/reviewed/R169.jpeg",
-        "assets/references/reviewed/R171.png",
         "assets/references/reviewed/R184.jpeg",
         "assets/references/reviewed/R225.jpeg",
         "assets/references/reviewed/R309.jpeg",
@@ -4828,44 +4813,8 @@ window.ENWAN_DATA = {
       ],
       "image_notes": [
         {
-          "source": "W836",
-          "reason": "采用：单人举杯肖像，中近景和暖光背景可迁移"
-        },
-        {
-          "source": "W943",
-          "reason": "采用：单人礼服卧姿和柔焦肖像，不要求婚纱身份"
-        },
-        {
-          "source": "W959",
-          "reason": "采用：单人自然侧脸情绪和冷暖背景"
-        },
-        {
-          "source": "W002",
-          "reason": "采用：持花正面笑容，和W001侧面互补"
-        },
-        {
           "source": "W007",
           "reason": "采用：运动中的回望表情和发丝动势近景"
-        },
-        {
-          "source": "W023",
-          "reason": "采用：单人静态回望与W021动态转身互补"
-        },
-        {
-          "source": "W039",
-          "reason": "采用：单人礼服高位全身构图与空间几何"
-        },
-        {
-          "source": "R020",
-          "reason": "采用：自然风与仰角半身肖像，干净背景、面部清楚"
-        },
-        {
-          "source": "R025",
-          "reason": "采用：低对比冷色侧光、安静半身肖像，适合窗光或布景复现"
-        },
-        {
-          "source": "R077",
-          "reason": "采用：黑背景单侧柔光、红色礼服与上扬视线，补充中式礼服独立肖像"
         },
         {
           "source": "R129",
@@ -4876,32 +4825,12 @@ window.ENWAN_DATA = {
           "reason": "采用：新郎西装站姿、窗光与竖向建筑线，适合酒店窗边单人肖像"
         },
         {
-          "source": "R156",
-          "reason": "采用：补充坐姿托腮与侧向窗光，适合婚房安静肖像"
-        },
-        {
-          "source": "R178",
-          "reason": "采用：补充建筑斜线与低机位大留白，适合新郎单人环境调度"
-        },
-        {
-          "source": "R245",
-          "reason": "采用：补充风中行进的自然笑容与逆光中景，与静态逆光参考互补"
-        },
-        {
           "source": "R302",
           "reason": "采用：柔和侧逆光及手部自然姿态，补充室内肖像的冷色光线参考"
         },
         {
-          "source": "R311",
-          "reason": "采用：补充室外单人低坐、侧身和宽景留白；背景马匹非必要"
-        },
-        {
           "source": "R322",
           "reason": "采用：中心透视、对称构图及逆光人物尺度，适合酒店通廊或仪式空间补拍"
-        },
-        {
-          "source": "R052",
-          "reason": "采用：自然风吹发、回望微笑与浅景深，补充户外柔光新娘肖像"
         },
         {
           "source": "R033",
@@ -4934,10 +4863,6 @@ window.ENWAN_DATA = {
         {
           "source": "R169",
           "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子仰头"
-        },
-        {
-          "source": "R171",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。男子背影带专业字样"
         },
         {
           "source": "R184",
@@ -7570,7 +7495,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 521,
+    "images": 506,
     "core_cards": 24,
     "additional_cards": 42
   },
