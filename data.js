@@ -5431,7 +5431,8 @@ window.ENWAN_DATA = {
       "is_core": false,
       "images": [
         "assets/references/reviewed/U108d7f93ba9074427f15e945.jpeg",
-        "assets/references/reviewed/U6761f1797ffacd30722c116a.jpeg"
+        "assets/references/reviewed/U6761f1797ffacd30722c116a.jpeg",
+        "assets/references/reviewed/W499.jpeg"
       ],
       "image_notes": [
         {
@@ -5441,6 +5442,10 @@ window.ENWAN_DATA = {
         {
           "source": "U6761f1797ffacd30722c116a",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 大合影」恢复至「亲友合影」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W499",
+          "reason": "用户批量调整至 亲友合影"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5679,8 +5684,7 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ud346c52665f54658c7844b4d.jpeg",
         "assets/references/reviewed/U4d5bcccc2f6a55adabd5bbee.jpeg",
         "assets/references/reviewed/U9bdf5b6e506b536253eafb4b.jpeg",
-        "assets/references/reviewed/U35990ebd8ef4df1fdb876532.jpeg",
-        "assets/references/reviewed/W499.jpeg"
+        "assets/references/reviewed/U35990ebd8ef4df1fdb876532.jpeg"
       ],
       "image_notes": [
         {
@@ -5706,10 +5710,6 @@ window.ENWAN_DATA = {
         {
           "source": "U35990ebd8ef4df1fdb876532",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 伴郎」恢复至「新郎与伴郎互动」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "W499",
-          "reason": "用户保留图恢复：按现有画面描述归入「新郎与伴郎互动」，借鉴拍摄方式，非限定真实婚礼场景。三名系领结背带的男士并排鼓掌起哄，后方为仪式宾客"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
