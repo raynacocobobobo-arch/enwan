@@ -23,7 +23,16 @@ try{
  assert.equal(await p.locator('.supplement-stage .task').count(),110);
  await p.getByRole('button',{name:'02 · 镜头参考'}).click();
  await p.waitForSelector('.reference-tile');
- assert.equal(await p.locator('.reference-tile').count(),35);
+ assert.equal(await p.locator('.reference-tile').count(),data.cards.length);
+ await p.locator('#card-scope button').filter({hasText:/^男方 /}).click();
+ await p.locator('#categories button').filter({hasText:/^开场空镜$/}).click();
+ await p.locator('#card-groups button').filter({hasText:/^小区空镜$/}).click();
+ assert.equal(await p.locator('.reference-tile').count(),2);
+ await p.locator('#card-scope button').filter({hasText:/^女方 /}).click();
+ await p.locator('#categories button').filter({hasText:/^新娘准备$/}).click();
+ await p.locator('#card-groups button').filter({hasText:/^新娘变装/}).click();
+ assert.equal(await p.locator('.reference-tile').count(),1);
+ assert.match(await p.locator('.reference-tile').textContent(),/新娘变装转场/);
  for(const c of data.cards){await p.evaluate(id=>{location.hash='view=cards&card='+id},c.id);await p.waitForSelector('#card-'+c.id);assert.ok(await p.locator('#card-'+c.id+' h3').textContent());}
  assert.deepEqual(errors,[]);
  const q=await ctx.newPage();q.on('pageerror',e=>errors.push(e.message));
@@ -35,5 +44,5 @@ try{
  await q.locator('#task-select').selectOption('L-groom-4-1');
  assert.equal(await q.locator('#ttitle').inputValue(),'戒指特写（旋转 / 光影）');
  assert.deepEqual(errors,[]);
- console.log('PASS: 265 original labels exact; 61 groups, 110 supplemental tasks, 35 cards, 375 admin options; no repeated preview or browser errors');
+ console.log('PASS: 265 original labels exact; 61 groups, 110 supplemental tasks, directory cards, 375 admin options; no repeated preview or browser errors');
 }finally{await b.close()}

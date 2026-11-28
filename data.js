@@ -3571,27 +3571,6 @@ window.ENWAN_DATA = {
   ],
   "cards": [
     {
-      "id": "A01",
-      "category": "晨间准备",
-      "title": "新娘展示婚纱",
-      "action_level": "轻引导",
-      "applicable_when": "穿好婚纱、造型结束后，房间有自然光时。",
-      "prompt": "站在光线里，把裙摆理好，看看镜子就行。",
-      "camera": "全身交代裙型；侧面抓整理动作；用镜子或门框做前景。",
-      "delivery_check": "全身＋整理细节＋表情；不要求甩裙、旋转或重复试衣。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W939.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W939",
-          "reason": "采用：展示礼服裙摆体量及正面行进姿态，参考新娘展示婚纱；粉色礼服非白色婚纱。"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
       "id": "A02",
       "category": "晨间准备",
       "title": "家人帮忙整理衣服",
@@ -3613,89 +3592,6 @@ window.ENWAN_DATA = {
         {
           "source": "W453",
           "reason": "用户保留图恢复：按现有画面描述归入「家人帮忙整理衣服」，借鉴拍摄方式，非限定真实婚礼场景。女儿站在穿礼服父亲面前，双手调整衣襟"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A03",
-      "category": "家庭与亲友",
-      "title": "新人与父母相见",
-      "action_level": "纪实优先",
-      "applicable_when": "父母第一次看到已换好婚服的新人时。",
-      "prompt": "只协调相见时间，不预告情绪，不安排反复进门。",
-      "camera": "一机对新人，一机对父母；有拥抱则跟拍，优先记录真实反应。",
-      "delivery_check": "相见＋父母反应＋新人反应＋自然靠近。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W380.jpeg",
-        "assets/references/reviewed/W444.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W380",
-          "reason": "A03：长辈与新人同框，手部接触和视线明确，适合见父母调度；非婚礼实拍"
-        },
-        {
-          "source": "W444",
-          "reason": "A03：新娘与长辈对视互动，婚礼环境与情绪关系清楚；不视作拥抱"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A04",
-      "category": "家庭与亲友",
-      "title": "与父母依偎或拥抱",
-      "action_level": "纪实优先",
-      "applicable_when": "送嫁前、仪式前或仪式结束时家人自然靠近。",
-      "prompt": "可以说“跟爸妈抱一下”，不要求说特定台词。",
-      "camera": "中景保留双人关系；侧面拍搭肩与面部；情绪浓烈时保持距离。",
-      "delivery_check": "拥抱前后各留数秒；不打断告别。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W445.jpeg",
-        "assets/references/reviewed/W452.jpeg",
-        "assets/references/reviewed/U20fb4e90c239973bc9780869.jpeg",
-        "assets/references/reviewed/U513d0cb6e3ae77c642f2e1c1.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W445",
-          "reason": "A04：亲子拥抱手臂与情绪细节完整，具备纪实抓拍参考价值"
-        },
-        {
-          "source": "W452",
-          "reason": "A04：与W445正面抱不同的背后亲昵姿势，父女关系和肢体接触明确"
-        },
-        {
-          "source": "U20fb4e90c239973bc9780869",
-          "reason": "采用（影视/广告调度类比）：家人与新人拥抱的侧面中景，具有送别/祝福类情绪参考。"
-        },
-        {
-          "source": "U513d0cb6e3ae77c642f2e1c1",
-          "reason": "采用（影视/广告调度类比）：补足女性与长辈并肩依偎的家庭关系，不同于原有父女拥抱。"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A29",
-      "category": "晨间准备",
-      "title": "婚纱试穿与试装",
-      "action_level": "条件选拍",
-      "applicable_when": "婚礼前试婚纱、试头纱或试礼服时。",
-      "prompt": "按实际试穿过程记录，不要求反复换装或旋转。",
-      "camera": "镜前、试衣间、全身裙型与试穿者反应；避免拍摄更衣隐私。",
-      "delivery_check": "试穿过程、礼服整体和合身细节；与正式婚纱展示区分。",
-      "is_core": false,
-      "images": [
-        "assets/references/reviewed/W430.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W430",
-          "reason": "A29：试装后揭晓婚纱、展示给伴侣，场景及服饰关系明确"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -3814,32 +3710,6 @@ window.ENWAN_DATA = {
         {
           "source": "U207cdff49fa86297631e6d13",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 游戏镜头」恢复至「接亲游戏与朋友反应」。保留原图及原始来源，不作二次筛除。"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A07",
-      "category": "接亲与转场",
-      "title": "离家上婚车",
-      "action_level": "纪实优先",
-      "applicable_when": "新人从家中离开并准备上车。",
-      "prompt": "不为拍摄要求再次上车；提前清理拍摄通道即可。",
-      "camera": "车外侧方拍上车；另一机从安全位置拍家人送别、车内互动。",
-      "delivery_check": "上车全景＋车门细节＋车内表情＋送别动作。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W504.jpeg",
-        "assets/references/reviewed/W506.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W504",
-          "reason": "上车动作和车门框景明确，提供车内向外的调度参考"
-        },
-        {
-          "source": "W506",
-          "reason": "离家转场中具有明确告别互动，与W504登车全景形成不同动作及景别"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5030,20 +4900,6 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A33",
-      "category": "婚礼仪式",
-      "title": "敬茶/奉茶与递杯",
-      "action_level": "纪实优先",
-      "applicable_when": "婚礼流程确有敬茶/奉茶时；普通递杯画面只作手部动作类比。",
-      "prompt": "以实际流程为准，先确认递杯顺序和长辈位置，不重复敬茶。",
-      "camera": "主机交代新人/长辈关系，辅机拍递杯、接杯、双手和长辈反应。",
-      "delivery_check": "正式敬茶需有双方关系与完整交接；普通递杯不得标为婚礼实拍。",
-      "is_core": false,
-      "images": [],
-      "image_notes": [],
-      "reference_note": ""
-    },
-    {
       "id": "A24",
       "category": "家庭与亲友",
       "title": "与亲友同框交流",
@@ -5581,7 +5437,7 @@ window.ENWAN_DATA = {
     {
       "id": "A41",
       "category": "男方拍摄",
-      "title": "新郎与父母互动",
+      "title": "新郎父母筹备与互动",
       "action_level": "纪实优先",
       "applicable_when": "父母筹备婚礼、迎宾或与新郎整理服装、叮嘱时。",
       "prompt": "先记录家人准备，再抓整理衣装、交谈、拥抱等真实互动。",
@@ -5617,20 +5473,16 @@ window.ENWAN_DATA = {
     {
       "id": "A42",
       "category": "男方拍摄",
-      "title": "新郎出门与上车",
+      "title": "新郎出发仪式",
       "action_level": "纪实优先",
-      "applicable_when": "出发迎亲、家人送行、走向婚车时。",
-      "prompt": "跟拍实际出发仪式、出门及上车连续动作，不阻断流程。",
+      "applicable_when": "出发迎亲前，家人送行或出发礼俗进行时。",
+      "prompt": "跟拍实际出发礼俗、家人送行及新郎反应，不补演。",
       "camera": "广角交代送行关系，侧面跟拍和车门近景；主机位不断机。",
-      "delivery_check": "出发、走向婚车、上车及家人反应。",
+      "delivery_check": "完整出发仪式、家人反应及出门过渡。",
       "is_core": false,
       "images": [
         "assets/references/reviewed/U3a9c94700a8da4e24694368a.jpeg",
-        "assets/references/reviewed/U132fa9680e959f0f76902924.jpeg",
-        "assets/references/reviewed/U473b82df0721966fd1d160cf.jpeg",
-        "assets/references/reviewed/U85792775b8a1296750e2d372.jpeg",
-        "assets/references/reviewed/U6aa39f0e20e6d9b3f90dc829.jpeg",
-        "assets/references/reviewed/Uce1a8e6c6071e40370e431cb.jpeg"
+        "assets/references/reviewed/U132fa9680e959f0f76902924.jpeg"
       ],
       "image_notes": [
         {
@@ -5640,22 +5492,6 @@ window.ENWAN_DATA = {
         {
           "source": "U132fa9680e959f0f76902924",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 出发仪式」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U473b82df0721966fd1d160cf",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U85792775b8a1296750e2d372",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U6aa39f0e20e6d9b3f90dc829",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Uce1a8e6c6071e40370e431cb",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5719,10 +5555,10 @@ window.ENWAN_DATA = {
     {
       "id": "A44",
       "category": "女方拍摄",
-      "title": "新娘晨袍与室内单人摆拍",
+      "title": "屋里布景场景摆拍",
       "action_level": "轻引导",
-      "applicable_when": "晨袍或晨间服装造型完成，室内自然光充足时。",
-      "prompt": "窗边坐姿、整理晨袍、自然回望；有宠物或熟悉道具可自然互动。",
+      "applicable_when": "婚房布景、室内造型完成后有补拍时间时。",
+      "prompt": "按每个布景记录正面、侧身、回眸、坐姿和环境关系；有自然互动可保留。",
       "camera": "全身与半身、侧脸和手部，结合婚房环境。",
       "delivery_check": "服装姿态、自然表情、空间关系。",
       "is_core": false,
@@ -5780,14 +5616,16 @@ window.ENWAN_DATA = {
     {
       "id": "A45",
       "category": "女方拍摄",
-      "title": "新娘婚纱单人摆拍",
+      "title": "新娘婚纱拍摄",
       "action_level": "轻引导",
-      "applicable_when": "白纱穿戴完成、造型稳定且流程有空档时。",
-      "prompt": "理裙摆、看镜、自然站定或缓慢行走；注意礼服舒适和安全。",
-      "camera": "全身交代裙型、半身表情、头纱及手部近景。",
-      "delivery_check": "裙型完整、面部清楚、两种以上景别。",
-      "is_core": false,
+      "applicable_when": "婚纱试装、造型完成后及婚礼当天白纱造型补拍时。",
+      "prompt": "理裙摆、看镜、自然站定或缓慢行走；如有实际试装或向伴侣展示，记录真实反应，不要求反复试衣。",
+      "camera": "全身交代裙型、半身表情、镜前或门框构图、头纱及手部细节。",
+      "delivery_check": "完整裙型、自然表情与不同景别；避免拍摄更衣隐私。",
+      "is_core": true,
       "images": [
+        "assets/references/reviewed/W939.jpeg",
+        "assets/references/reviewed/W430.jpeg",
         "assets/references/reviewed/R022.jpeg",
         "assets/references/reviewed/R023.jpeg",
         "assets/references/reviewed/R029.jpeg",
@@ -5805,6 +5643,14 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W432.png"
       ],
       "image_notes": [
+        {
+          "source": "W939",
+          "reason": "目录校订：从「新娘展示婚纱」归并至「新娘婚纱拍摄」；保留原参考说明：采用：展示礼服裙摆体量及正面行进姿态，参考新娘展示婚纱；粉色礼服非白色婚纱。"
+        },
+        {
+          "source": "W430",
+          "reason": "目录校订：从「婚纱试穿与试装」归并至「新娘婚纱拍摄」；保留原参考说明：A29：试装后揭晓婚纱、展示给伴侣，场景及服饰关系明确"
+        },
         {
           "source": "R022",
           "reason": "用户批量恢复至 新娘婚纱单人摆拍"
@@ -5897,16 +5743,14 @@ window.ENWAN_DATA = {
     {
       "id": "A47",
       "category": "女方拍摄",
-      "title": "新娘与伴娘互动",
+      "title": "新娘伴娘晨袍摆拍与互动",
       "action_level": "纪实优先",
-      "applicable_when": "伴娘到场、晨间合影、帮忙整理或接亲前准备时。",
+      "applicable_when": "晨袍造型完成、伴娘到场后。",
       "prompt": "记录真实说笑、整理礼服及姐妹互动，合影可简单引导靠拢。",
       "camera": "群体全景、双人或小组中景、自然笑容近景。",
       "delivery_check": "人物关系、完整互动和反应。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/Udd04836ac69240df2510290b.jpeg",
-        "assets/references/reviewed/U07ff7dcd009909dd5dc0a131.jpeg",
         "assets/references/reviewed/U9d1240d7d4fa21b7abacbc09.jpeg",
         "assets/references/reviewed/U775408724fd33add01b79669.jpeg",
         "assets/references/reviewed/U1c694b88e300f13168ee474e.jpeg",
@@ -5916,14 +5760,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U20bc9ad63aa7635205caaf80.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "Udd04836ac69240df2510290b",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 伴娘：早上为婚礼做准备」恢复至「新娘与伴娘互动」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U07ff7dcd009909dd5dc0a131",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 伴娘：早上为婚礼做准备」恢复至「新娘与伴娘互动」。保留原图及原始来源，不作二次筛除。"
-        },
         {
           "source": "U9d1240d7d4fa21b7abacbc09",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘伴娘晨袍摆拍」恢复至「新娘与伴娘互动」。保留原图及原始来源，不作二次筛除。"
@@ -5958,21 +5794,20 @@ window.ENWAN_DATA = {
     {
       "id": "A48",
       "category": "女方拍摄",
-      "title": "新娘与父母互动",
+      "title": "新娘与父母相见及亲情互动",
       "action_level": "纪实优先",
       "applicable_when": "父母准备婚礼、为新娘整理衣装、交谈或陪伴时。",
-      "prompt": "记录真实亲情，不要求父母重复哭泣；必要时预留安静空间。",
+      "prompt": "记录父母与新娘相见、整理衣装、交谈、依偎与拥抱等真实互动；不要求重复哭泣。",
       "camera": "中景交代双方，细节抓手、拥抱、表情与反打。",
       "delivery_check": "实际发生的亲子互动、双方反应及准备过程。",
-      "is_core": false,
+      "is_core": true,
       "images": [
-        "assets/references/reviewed/U565e2abcb17c4fd3c73fb85d.jpeg",
-        "assets/references/reviewed/Uf23e3e430dff96c9d1ed4017.jpeg",
-        "assets/references/reviewed/Ua3f19fa8a09c324b98488680.jpeg",
-        "assets/references/reviewed/Uef4992cfc83f5dc9c25f8922.jpeg",
-        "assets/references/reviewed/Uf2e9e3230df0e69c1b062cb2.jpeg",
-        "assets/references/reviewed/U58649af58de0ac6c5f0351f5.jpeg",
-        "assets/references/reviewed/U6a94fdc7d0a50f3a3b3d4282.jpeg",
+        "assets/references/reviewed/W380.jpeg",
+        "assets/references/reviewed/W444.jpeg",
+        "assets/references/reviewed/W445.jpeg",
+        "assets/references/reviewed/W452.jpeg",
+        "assets/references/reviewed/U20fb4e90c239973bc9780869.jpeg",
+        "assets/references/reviewed/U513d0cb6e3ae77c642f2e1c1.jpeg",
         "assets/references/reviewed/W443.jpeg",
         "assets/references/reviewed/W450.jpeg",
         "assets/references/reviewed/W451.jpeg",
@@ -5985,32 +5820,28 @@ window.ENWAN_DATA = {
       ],
       "image_notes": [
         {
-          "source": "U565e2abcb17c4fd3c73fb85d",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+          "source": "W380",
+          "reason": "目录校订：从「新人与父母相见」归并至「新娘与父母相见及亲情互动」；保留原参考说明：A03：长辈与新人同框，手部接触和视线明确，适合见父母调度；非婚礼实拍"
         },
         {
-          "source": "Uf23e3e430dff96c9d1ed4017",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+          "source": "W444",
+          "reason": "目录校订：从「新人与父母相见」归并至「新娘与父母相见及亲情互动」；保留原参考说明：A03：新娘与长辈对视互动，婚礼环境与情绪关系清楚；不视作拥抱"
         },
         {
-          "source": "Ua3f19fa8a09c324b98488680",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+          "source": "W445",
+          "reason": "目录校订：从「与父母依偎或拥抱」归并至「新娘与父母相见及亲情互动」；保留原参考说明：A04：亲子拥抱手臂与情绪细节完整，具备纪实抓拍参考价值"
         },
         {
-          "source": "Uef4992cfc83f5dc9c25f8922",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+          "source": "W452",
+          "reason": "目录校订：从「与父母依偎或拥抱」归并至「新娘与父母相见及亲情互动」；保留原参考说明：A04：与W445正面抱不同的背后亲昵姿势，父女关系和肢体接触明确"
         },
         {
-          "source": "Uf2e9e3230df0e69c1b062cb2",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+          "source": "U20fb4e90c239973bc9780869",
+          "reason": "目录校订：从「与父母依偎或拥抱」归并至「新娘与父母相见及亲情互动」；保留原参考说明：采用（影视/广告调度类比）：家人与新人拥抱的侧面中景，具有送别/祝福类情绪参考。"
         },
         {
-          "source": "U58649af58de0ac6c5f0351f5",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U6a94fdc7d0a50f3a3b3d4282",
-          "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+          "source": "U513d0cb6e3ae77c642f2e1c1",
+          "reason": "目录校订：从「与父母依偎或拥抱」归并至「新娘与父母相见及亲情互动」；保留原参考说明：采用（影视/广告调度类比）：补足女性与长辈并肩依偎的家庭关系，不同于原有父女拥抱。"
         },
         {
           "source": "W443",
@@ -6054,14 +5885,16 @@ window.ENWAN_DATA = {
     {
       "id": "A49",
       "category": "女方拍摄",
-      "title": "新娘出门与告别",
+      "title": "新娘出门、告别与上车",
       "action_level": "纪实优先",
       "applicable_when": "女方家出发仪式、盖盖头、穿鞋、告别和登车时。",
-      "prompt": "按当地实际礼俗跟拍，优先保证告别与离家完整，不补演。",
+      "prompt": "按实际礼俗记录告别、出门、上车及车窗内外的亲友互动，不要求重复。",
       "camera": "主机位连续记录、侧机位抓家人反应和服饰手部细节。",
       "delivery_check": "告别、出门及上车过程；有礼俗则完整记录。",
       "is_core": false,
       "images": [
+        "assets/references/reviewed/W504.jpeg",
+        "assets/references/reviewed/W506.jpeg",
         "assets/references/reviewed/U162396ba89c1f145f3fa6fdf.jpeg",
         "assets/references/reviewed/U7cd01f564a50e86bbc2760f7.jpeg",
         "assets/references/reviewed/Ufb7d21dcd03558f4c28cd5f0.jpeg",
@@ -6072,6 +5905,14 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W505.jpeg"
       ],
       "image_notes": [
+        {
+          "source": "W504",
+          "reason": "目录校订：从「离家上婚车」归并至「新娘出门、告别与上车」；保留原参考说明：上车动作和车门框景明确，提供车内向外的调度参考"
+        },
+        {
+          "source": "W506",
+          "reason": "目录校订：从「离家上婚车」归并至「新娘出门、告别与上车」；保留原参考说明：离家转场中具有明确告别互动，与W504登车全景形成不同动作及景别"
+        },
         {
           "source": "U162396ba89c1f145f3fa6fdf",
           "reason": "采用：女方出发礼俗的完整人物关系及盖头动作。"
@@ -6529,10 +6370,10 @@ window.ENWAN_DATA = {
     {
       "id": "A54",
       "category": "接亲与转场",
-      "title": "婚车车队与抵达",
+      "title": "婚车车队与行进",
       "action_level": "纪实优先",
       "applicable_when": "车队出发、返程、抵达酒店时。",
-      "prompt": "记录车辆启动、行进、到达和人物下车；只在安全位置拍摄。",
+      "prompt": "记录车队出发、行进、返程及抵达过程，注意方向连续和交通安全。",
       "camera": "远景交代车队、侧面及车饰细节、到达后的连续跟拍。",
       "delivery_check": "出发、行进、抵达关系完整；不为拍摄阻碍交通。",
       "is_core": false,
@@ -6545,8 +6386,7 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U8536155c7d7d0108e46e3c89.jpeg",
         "assets/references/reviewed/Ubde2038113d09599d3eb427b.jpeg",
         "assets/references/reviewed/Uabe814d4e24bff0699107291.jpeg",
-        "assets/references/reviewed/U1a47c77dc8298d881957fec9.jpeg",
-        "assets/references/reviewed/Ua3c81f2dd523388f216bac79.jpeg"
+        "assets/references/reviewed/U1a47c77dc8298d881957fec9.jpeg"
       ],
       "image_notes": [
         {
@@ -6584,10 +6424,6 @@ window.ENWAN_DATA = {
         {
           "source": "U1a47c77dc8298d881957fec9",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 车队镜头 / 车队镜头（返程） / 去酒店车队 / 酒店下车、入门镜头」恢复至「婚车车队与抵达」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "Ua3c81f2dd523388f216bac79",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店下车、入门镜头」恢复至「婚车车队与抵达」。保留原图及原始来源，不作二次筛除。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6702,13 +6538,13 @@ window.ENWAN_DATA = {
     {
       "id": "A57",
       "category": "接亲与转场",
-      "title": "接亲家庭礼俗",
+      "title": "接亲家庭礼俗与敬茶",
       "action_level": "纪实优先",
       "applicable_when": "男方或女方家安排接亲礼俗时。",
-      "prompt": "按当地实际习俗记录吃饭、奉茶、整理衣物及长辈祝福，不自行添加仪式。",
+      "prompt": "按双方实际习俗记录改口、敬茶、递杯、长辈祝福、红包及其他礼俗，不自行添加仪式。",
       "camera": "主机位交代流程，侧机位抓手部和家人反应。",
       "delivery_check": "真实礼俗全过程、参与者关系和关键动作。",
-      "is_core": false,
+      "is_core": true,
       "images": [
         "assets/references/reviewed/U5f8624d7db97abb655e65cee.jpeg",
         "assets/references/reviewed/U1f3c4160609dd909e9d8d149.jpeg",
@@ -6861,10 +6697,10 @@ window.ENWAN_DATA = {
     {
       "id": "A61",
       "category": "新人双人互动",
-      "title": "新人唯美摆拍",
+      "title": "新人环境造型与唯美摆拍",
       "action_level": "轻引导",
       "applicable_when": "新人在婚房或酒店有补拍空档时。",
-      "prompt": "利用现有场景与窗光，轻引导并肩、牵手、对视与自然行走。",
+      "prompt": "以场景、人物尺度和光影关系为主，组织环境大景与双人造型；具体牵手、拥抱等动作可另参照对应动作卡。",
       "camera": "全身交代空间、半身关系、表情及手部细节。",
       "delivery_check": "两至三组不同景别与姿态，动作自然。",
       "is_core": false,
@@ -7312,12 +7148,202 @@ window.ENWAN_DATA = {
         }
       ],
       "reference_note": "拍摄方法参考；广告或影视场景仅借鉴机位、构图、光影与动作。"
+    },
+    {
+      "id": "A66",
+      "category": "女方拍摄",
+      "title": "新娘变装转场",
+      "action_level": "条件选拍",
+      "applicable_when": "新娘换装前后。",
+      "prompt": "保持构图、机位和动作衔接，可用手、门或衣物遮挡进行转场。",
+      "camera": "固定机位、匹配景别，记录前后完整造型。",
+      "delivery_check": "前后造型清楚、动作可匹配。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A67",
+      "category": "女方拍摄",
+      "title": "秀禾服换妆造",
+      "action_level": "纪实优先",
+      "applicable_when": "实际更换秀禾服与补妆时。",
+      "prompt": "记录更衣后的整理、补妆、换发型和佩戴头饰，不拍更衣隐私。",
+      "camera": "镜前中景、侧脸、头饰与手部细节。",
+      "delivery_check": "换妆造过程及完成效果。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A68",
+      "category": "女方拍摄",
+      "title": "新娘伴娘秀禾服摆拍",
+      "action_level": "轻引导",
+      "applicable_when": "新娘与伴娘中式服饰造型完成时。",
+      "prompt": "记录姐妹整理衣装、说笑、合影与自然互动。",
+      "camera": "群体全景、双人或小组中景、饰物及表情近景。",
+      "delivery_check": "人物关系、服装造型与自然反应。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A69",
+      "category": "女方拍摄",
+      "title": "伴娘晨间准备",
+      "action_level": "纪实优先",
+      "applicable_when": "伴娘到场、化妆换装及准备道具时。",
+      "prompt": "记录真实化妆、整理衣装、红包与堵门道具准备。",
+      "camera": "环境中景、动作细节及小组反应。",
+      "delivery_check": "准备过程及环境关系。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/Udd04836ac69240df2510290b.jpeg",
+        "assets/references/reviewed/U07ff7dcd009909dd5dc0a131.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "Udd04836ac69240df2510290b",
+          "reason": "目录校订：从「新娘与伴娘互动」归并至「伴娘晨间准备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 伴娘：早上为婚礼做准备」恢复至「新娘与伴娘互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U07ff7dcd009909dd5dc0a131",
+          "reason": "目录校订：从「新娘与伴娘互动」归并至「伴娘晨间准备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 伴娘：早上为婚礼做准备」恢复至「新娘与伴娘互动」。保留原图及原始来源，不作二次筛除。"
+        }
+      ],
+      "reference_note": "拍摄方法参考；影视或广告场景仅借鉴机位、构图、光影及动作。"
+    },
+    {
+      "id": "A70",
+      "category": "女方拍摄",
+      "title": "新娘父母晨间筹备",
+      "action_level": "纪实优先",
+      "applicable_when": "家长在婚房准备婚礼、招呼宾客时。",
+      "prompt": "拍摄布置、茶点、招待、整理物品及自然表情。",
+      "camera": "环境全景、操作中景及手部近景。",
+      "delivery_check": "真实筹备过程、家长状态与现场关系。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/U565e2abcb17c4fd3c73fb85d.jpeg",
+        "assets/references/reviewed/Uf23e3e430dff96c9d1ed4017.jpeg",
+        "assets/references/reviewed/Ua3f19fa8a09c324b98488680.jpeg",
+        "assets/references/reviewed/Uef4992cfc83f5dc9c25f8922.jpeg",
+        "assets/references/reviewed/Uf2e9e3230df0e69c1b062cb2.jpeg",
+        "assets/references/reviewed/U58649af58de0ac6c5f0351f5.jpeg",
+        "assets/references/reviewed/U6a94fdc7d0a50f3a3b3d4282.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "U565e2abcb17c4fd3c73fb85d",
+          "reason": "目录校订：从「新娘与父母互动」归并至「新娘父母晨间筹备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "Uf23e3e430dff96c9d1ed4017",
+          "reason": "目录校订：从「新娘与父母互动」归并至「新娘父母晨间筹备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "Ua3f19fa8a09c324b98488680",
+          "reason": "目录校订：从「新娘与父母互动」归并至「新娘父母晨间筹备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "Uef4992cfc83f5dc9c25f8922",
+          "reason": "目录校订：从「新娘与父母互动」归并至「新娘父母晨间筹备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "Uf2e9e3230df0e69c1b062cb2",
+          "reason": "目录校订：从「新娘与父母互动」归并至「新娘父母晨间筹备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U58649af58de0ac6c5f0351f5",
+          "reason": "目录校订：从「新娘与父母互动」归并至「新娘父母晨间筹备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U6a94fdc7d0a50f3a3b3d4282",
+          "reason": "目录校订：从「新娘与父母互动」归并至「新娘父母晨间筹备」；保留原参考说明：恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        }
+      ],
+      "reference_note": "拍摄方法参考；影视或广告场景仅借鉴机位、构图、光影及动作。"
+    },
+    {
+      "id": "A71",
+      "category": "女方拍摄",
+      "title": "新娘晨袍单人摆拍",
+      "action_level": "轻引导",
+      "applicable_when": "晨袍造型完成时。",
+      "prompt": "镜前、窗边或床边自然坐姿、站姿、侧脸及回眸。",
+      "camera": "环境全景、半身及手部细节，利用窗光。",
+      "delivery_check": "晨袍造型完整、表情自然、景别有区别。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A72",
+      "category": "男方拍摄",
+      "title": "新郎上车镜头",
+      "action_level": "纪实优先",
+      "applicable_when": "出发迎亲、走向婚车时。",
+      "prompt": "记录走向车辆、开门、上车与亲友送行，不阻碍车辆。",
+      "camera": "车外全景、侧面跟拍、车门与车内视角。",
+      "delivery_check": "连续上车过程及实际送行反应。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/U473b82df0721966fd1d160cf.jpeg",
+        "assets/references/reviewed/U85792775b8a1296750e2d372.jpeg",
+        "assets/references/reviewed/U6aa39f0e20e6d9b3f90dc829.jpeg",
+        "assets/references/reviewed/Uce1a8e6c6071e40370e431cb.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "U473b82df0721966fd1d160cf",
+          "reason": "目录校订：从「新郎出门与上车」归并至「新郎上车镜头」；保留原参考说明：恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U85792775b8a1296750e2d372",
+          "reason": "目录校订：从「新郎出门与上车」归并至「新郎上车镜头」；保留原参考说明：恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U6aa39f0e20e6d9b3f90dc829",
+          "reason": "目录校订：从「新郎出门与上车」归并至「新郎上车镜头」；保留原参考说明：恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "Uce1a8e6c6071e40370e431cb",
+          "reason": "目录校订：从「新郎出门与上车」归并至「新郎上车镜头」；保留原参考说明：恢复初版已使用参考图：按原始分组「男方 · 上车镜头」恢复至「新郎出门与上车」。保留原图及原始来源，不作二次筛除。"
+        }
+      ],
+      "reference_note": "拍摄方法参考；影视或广告场景仅借鉴机位、构图、光影及动作。"
+    },
+    {
+      "id": "A73",
+      "category": "接亲与转场",
+      "title": "酒店下车与入门",
+      "action_level": "纪实优先",
+      "applicable_when": "新人抵达酒店或仪式场地时。",
+      "prompt": "记录车辆停靠、新人下车、迎接、进入酒店的连续动作。",
+      "camera": "环境全景、车门侧面、跟拍进入建筑。",
+      "delivery_check": "抵达、下车和入门过程完整。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/Ua3c81f2dd523388f216bac79.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "Ua3c81f2dd523388f216bac79",
+          "reason": "目录校订：从「婚车车队与抵达」归并至「酒店下车与入门」；保留原参考说明：恢复初版已使用参考图：按原始分组「男方 · 酒店下车、入门镜头」恢复至「婚车车队与抵达」。保留原图及原始来源，不作二次筛除。"
+        }
+      ],
+      "reference_note": "拍摄方法参考；影视或广告场景仅借鉴机位、构图、光影及动作。"
     }
   ],
   "reviewed_release": {
     "images": 541,
-    "core_cards": 26,
-    "additional_cards": 39
+    "core_cards": 25,
+    "additional_cards": 42
   },
   "reference_categories": [
     "环境与场布",
@@ -7886,5 +7912,664 @@ window.ENWAN_DATA = {
     "previous_removed": 176,
     "images": 150,
     "audit": "reviews/supplemental/life-growth-complete-review.json"
+  },
+  "reference_directory": [
+    {
+      "id": "groom",
+      "title": "男方",
+      "stages": [
+        {
+          "id": "groom-P1",
+          "title": "开场空镜",
+          "groups": [
+            {
+              "id": "G-L-groom-1",
+              "title": "小区空镜",
+              "cards": [
+                "A50",
+                "A63"
+              ]
+            },
+            {
+              "id": "G-L-groom-2",
+              "title": "主家房子空镜",
+              "cards": [
+                "A50"
+              ]
+            },
+            {
+              "id": "G-L-groom-3",
+              "title": "屋里空镜",
+              "cards": [
+                "A51",
+                "A65"
+              ]
+            },
+            {
+              "id": "G-L-groom-4",
+              "title": "细节空镜：戒指、手捧花、秀禾",
+              "cards": [
+                "A52",
+                "A30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P2",
+          "title": "新郎准备",
+          "groups": [
+            {
+              "id": "G-L-groom-5",
+              "title": "新郎 化妆",
+              "cards": [
+                "A36"
+              ]
+            },
+            {
+              "id": "G-L-groom-6",
+              "title": "穿衣",
+              "cards": [
+                "A37",
+                "A02"
+              ]
+            },
+            {
+              "id": "G-L-groom-7",
+              "title": "新郎酷炫造型镜头",
+              "cards": [
+                "A38",
+                "A34"
+              ]
+            },
+            {
+              "id": "G-L-groom-8",
+              "title": "新郎变装（转场镜头）",
+              "cards": [
+                "A53"
+              ]
+            },
+            {
+              "id": "G-L-groom-9",
+              "title": "新郎情感镜头",
+              "cards": [
+                "A39",
+                "A26"
+              ]
+            },
+            {
+              "id": "G-L-groom-10",
+              "title": "伴郎",
+              "cards": [
+                "A40"
+              ]
+            },
+            {
+              "id": "G-L-groom-11",
+              "title": "新郎父母",
+              "cards": [
+                "A41",
+                "A02"
+              ]
+            },
+            {
+              "id": "G-L-groom-12",
+              "title": "新郎亲友",
+              "cards": [
+                "A24"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P3",
+          "title": "出发迎亲",
+          "groups": [
+            {
+              "id": "G-L-groom-13",
+              "title": "出发仪式",
+              "cards": [
+                "A42"
+              ]
+            },
+            {
+              "id": "G-L-groom-14",
+              "title": "上车镜头",
+              "cards": [
+                "A72"
+              ]
+            },
+            {
+              "id": "G-L-groom-15",
+              "title": "车内镜头",
+              "cards": [
+                "A08"
+              ]
+            },
+            {
+              "id": "G-L-groom-16",
+              "title": "车队镜头",
+              "cards": [
+                "A54"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P4",
+          "title": "接亲·女方家",
+          "groups": [
+            {
+              "id": "G-L-groom-17",
+              "title": "挤门镜头",
+              "cards": [
+                "A55"
+              ]
+            },
+            {
+              "id": "G-L-groom-18",
+              "title": "新郎伴郎挤门进门热闹的镜头",
+              "cards": [
+                "A55"
+              ]
+            },
+            {
+              "id": "G-L-groom-19",
+              "title": "游戏镜头",
+              "cards": [
+                "A06"
+              ]
+            },
+            {
+              "id": "G-L-groom-20",
+              "title": "献花、亲吻",
+              "cards": [
+                "A56",
+                "A05"
+              ]
+            },
+            {
+              "id": "G-L-groom-21",
+              "title": "女方家接亲仪式",
+              "cards": [
+                "A57"
+              ]
+            },
+            {
+              "id": "G-L-groom-22",
+              "title": "女方出发仪式",
+              "cards": [
+                "A49"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P5",
+          "title": "返程·男方家",
+          "groups": [
+            {
+              "id": "G-L-groom-23",
+              "title": "车队镜头（返程）",
+              "cards": [
+                "A54"
+              ]
+            },
+            {
+              "id": "G-L-groom-24",
+              "title": "车内镜头（返程）",
+              "cards": [
+                "A08"
+              ]
+            },
+            {
+              "id": "G-L-groom-25",
+              "title": "男方家挤门镜头",
+              "cards": [
+                "A55"
+              ]
+            },
+            {
+              "id": "G-L-groom-26",
+              "title": "男方家接亲仪式",
+              "cards": [
+                "A57"
+              ]
+            },
+            {
+              "id": "G-L-groom-27",
+              "title": "男方家唯美镜头",
+              "cards": [
+                "A61"
+              ]
+            },
+            {
+              "id": "G-L-groom-28",
+              "title": "有无 first look",
+              "cards": [
+                "A58"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groom-P6",
+          "title": "酒店典礼",
+          "groups": [
+            {
+              "id": "G-L-groom-29",
+              "title": "去酒店车队",
+              "cards": [
+                "A54"
+              ]
+            },
+            {
+              "id": "G-L-groom-30",
+              "title": "酒店下车、入门镜头",
+              "cards": [
+                "A73",
+                "A54"
+              ]
+            },
+            {
+              "id": "G-L-groom-31",
+              "title": "酒店的空镜",
+              "cards": [
+                "A31"
+              ]
+            },
+            {
+              "id": "G-L-groom-32",
+              "title": "酒店场布空镜",
+              "cards": [
+                "A31",
+                "A64"
+              ]
+            },
+            {
+              "id": "G-L-groom-33",
+              "title": "酒店典礼",
+              "cards": [
+                "A59",
+                "A18",
+                "A19",
+                "A20",
+                "A21",
+                "A22",
+                "A23"
+              ]
+            },
+            {
+              "id": "G-L-groom-34",
+              "title": "大合影",
+              "cards": [
+                "A27"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bride",
+      "title": "女方",
+      "stages": [
+        {
+          "id": "bride-Q1",
+          "title": "开场空镜",
+          "groups": [
+            {
+              "id": "G-L-bride-1",
+              "title": "小区空镜",
+              "cards": [
+                "A50",
+                "A63"
+              ]
+            },
+            {
+              "id": "G-L-bride-2",
+              "title": "主家房子布置空镜",
+              "cards": [
+                "A50"
+              ]
+            },
+            {
+              "id": "G-L-bride-3",
+              "title": "屋里布置空镜",
+              "cards": [
+                "A51",
+                "A65"
+              ]
+            },
+            {
+              "id": "G-L-bride-4",
+              "title": "细节空镜",
+              "cards": [
+                "A52",
+                "A30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bride-Q2",
+          "title": "新娘准备",
+          "groups": [
+            {
+              "id": "G-L-bride-5",
+              "title": "化妆：镜前化妆",
+              "cards": [
+                "A43"
+              ]
+            },
+            {
+              "id": "G-L-bride-6",
+              "title": "新娘晨袍单人摆拍",
+              "cards": [
+                "A71"
+              ]
+            },
+            {
+              "id": "G-L-bride-7",
+              "title": "屋里布景场景摆拍",
+              "cards": [
+                "A44",
+                "A45",
+                "A34"
+              ]
+            },
+            {
+              "id": "G-L-bride-8",
+              "title": "新娘伴娘晨袍摆拍",
+              "cards": [
+                "A47"
+              ]
+            },
+            {
+              "id": "G-L-bride-9",
+              "title": "新娘变装（转场镜头）",
+              "cards": [
+                "A66"
+              ]
+            },
+            {
+              "id": "G-L-bride-10",
+              "title": "秀禾服换妆造",
+              "cards": [
+                "A67",
+                "A30"
+              ]
+            },
+            {
+              "id": "G-L-bride-11",
+              "title": "秀禾服单人摆拍",
+              "cards": [
+                "A46"
+              ]
+            },
+            {
+              "id": "G-L-bride-12",
+              "title": "新娘伴娘秀禾服摆拍",
+              "cards": [
+                "A68"
+              ]
+            },
+            {
+              "id": "G-L-bride-13",
+              "title": "新娘情感镜头",
+              "cards": [
+                "A60",
+                "A26"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bride-Q3",
+          "title": "伴娘·家人",
+          "groups": [
+            {
+              "id": "G-L-bride-14",
+              "title": "伴娘：早上为婚礼做准备",
+              "cards": [
+                "A69"
+              ]
+            },
+            {
+              "id": "G-L-bride-15",
+              "title": "新娘父母：早上筹备婚礼",
+              "cards": [
+                "A70"
+              ]
+            },
+            {
+              "id": "G-L-bride-16",
+              "title": "新娘父母与新娘互动",
+              "cards": [
+                "A48",
+                "A02"
+              ]
+            },
+            {
+              "id": "G-L-bride-17",
+              "title": "新娘亲友：早上筹备婚礼",
+              "cards": [
+                "A24"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bride-Q4",
+          "title": "接亲现场",
+          "groups": [
+            {
+              "id": "G-L-bride-18",
+              "title": "挤门镜头",
+              "cards": [
+                "A55"
+              ]
+            },
+            {
+              "id": "G-L-bride-19",
+              "title": "游戏镜头",
+              "cards": [
+                "A06"
+              ]
+            },
+            {
+              "id": "G-L-bride-20",
+              "title": "献花、亲吻",
+              "cards": [
+                "A56",
+                "A05"
+              ]
+            },
+            {
+              "id": "G-L-bride-21",
+              "title": "女方家改口仪式",
+              "cards": [
+                "A57"
+              ]
+            },
+            {
+              "id": "G-L-bride-22",
+              "title": "女方出发仪式",
+              "cards": [
+                "A49"
+              ]
+            },
+            {
+              "id": "G-L-bride-23",
+              "title": "有无 first look",
+              "cards": [
+                "A58"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bride-Q5",
+          "title": "酒店典礼",
+          "groups": [
+            {
+              "id": "G-L-bride-24",
+              "title": "酒店的空镜",
+              "cards": [
+                "A31"
+              ]
+            },
+            {
+              "id": "G-L-bride-25",
+              "title": "酒店场布空镜",
+              "cards": [
+                "A31",
+                "A64"
+              ]
+            },
+            {
+              "id": "G-L-bride-26",
+              "title": "酒店典礼",
+              "cards": [
+                "A59",
+                "A18",
+                "A19",
+                "A20",
+                "A21",
+                "A22",
+                "A23"
+              ]
+            },
+            {
+              "id": "G-L-bride-27",
+              "title": "大合影",
+              "cards": [
+                "A27"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creative",
+      "title": "创意拍摄补充",
+      "stages": [
+        {
+          "id": "creative-motion",
+          "title": "双人动作与互动",
+          "groups": [
+            {
+              "id": "cr-walk",
+              "title": "行走、牵手与回眸",
+              "cards": [
+                "A09",
+                "A10",
+                "A14"
+              ]
+            },
+            {
+              "id": "cr-close",
+              "title": "对视、依靠与拥抱",
+              "cards": [
+                "A11",
+                "A12",
+                "A13"
+              ]
+            },
+            {
+              "id": "cr-play",
+              "title": "拍照、自拍与道具",
+              "cards": [
+                "A15",
+                "A16",
+                "A32"
+              ]
+            },
+            {
+              "id": "cr-dance",
+              "title": "舞动、求婚与惊喜",
+              "cards": [
+                "A17",
+                "A28"
+              ]
+            },
+            {
+              "id": "cr-space",
+              "title": "环境造型与人物肖像",
+              "cards": [
+                "A61",
+                "A34"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "creative-empty",
+          "title": "空镜、构图与光影",
+          "groups": [
+            {
+              "id": "cr-light",
+              "title": "光影与抽象转场",
+              "cards": [
+                "A62"
+              ]
+            },
+            {
+              "id": "cr-city",
+              "title": "建筑与街景",
+              "cards": [
+                "A63"
+              ]
+            },
+            {
+              "id": "cr-sign",
+              "title": "导视与展陈",
+              "cards": [
+                "A64"
+              ]
+            },
+            {
+              "id": "cr-hand",
+              "title": "物件与手部细节",
+              "cards": [
+                "A52",
+                "A65",
+                "A30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "creative-event",
+          "title": "亲友与宴会创意",
+          "groups": [
+            {
+              "id": "cr-gifts",
+              "title": "礼物、相册及回忆",
+              "cards": [
+                "A25",
+                "A26"
+              ]
+            },
+            {
+              "id": "cr-party",
+              "title": "夜间庆祝",
+              "cards": [
+                "A35"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "card_aliases": {
+    "A01": "A45",
+    "A29": "A45",
+    "A07": "A49",
+    "A03": "A48",
+    "A04": "A48",
+    "A33": "A57"
   }
 };

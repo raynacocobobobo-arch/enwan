@@ -42,7 +42,7 @@ function buildRelease(data, groups, index) {
   async function loginComplete(){await load();if(pendingDelete){const target=pendingDelete;pendingDelete=null;await deletePhoto(target)}}
   function locked(on){busy=on;$("publish").disabled=on||!dirty;$("reload").disabled=on;$("logout").disabled=on;$("login").disabled=on;$("connect-retry").disabled=on;$("editor").inert=on;$("visual").inert=on&&!!data&&!uploading;$("task-admin").inert=on;syncUndo();syncBulk()}
   async function run(fn){if(busy)return;locked(true);try{await fn()}catch(e){status((dirty?"尚未保存：":"")+(e.message||"操作失败"));if(dirty)$("publish").hidden=false}finally{locked(false)}}
-  function cardOptions(select, includeBlank=false){let prev=select.value;select.replaceChildren();if(includeBlank)select.append(opt("","请选择动作卡"));for(const c of data.cards)select.append(opt(c.id,c.category+" · "+c.title+" ("+c.id+")"));if([...select.options].some(o=>o.value===prev))select.value=prev;}
+  function cardOptions(select, includeBlank=false){fillDirectoryTargets(select,includeBlank?"请选择动作卡":null)}
   function mark(){dirty=true;published=buildRelease(data,groups,index);render();status("正在自动保存到 GitHub…");if(busy)return publishChanges();return run(publishChanges)}
   function render(){
     const c=index.counts;$("counts").textContent=`原稿已审 ${c.reviewed}/1482 · 已发布 ${published.length} · 原稿排除 ${c.excluded} · 待发布 ${c.pending} · 补充及新增 ${c.user_uploads||0} · 动作卡 ${data.cards.length}`;
@@ -58,7 +58,7 @@ function buildRelease(data, groups, index) {
     input.onchange=()=>{if(!token||!data){input.checked=false;canEdit(record.card);return}if(busy||dirty){input.checked=map.has(record.source);return}if(input.checked)map.set(record.source,record);else map.delete(record.source);tile.classList.toggle("selected-photo",input.checked);syncBulk()};
     return input;
   }
-  function updateTargetOptions(){const s=$("bulk-target"),prev=s.value;s.replaceChildren(opt("",libraryMode==="trash"?"选择恢复目标动作卡":"选择目标动作卡"));if(data)for(const cat of CATS){const group=node("optgroup");group.label=cat;for(const c of data.cards.filter(c=>c.category===cat))group.append(opt(c.id,c.title));if(group.children.length)s.append(group)}if([...s.options].some(x=>x.value===prev))s.value=prev}
+  function updateTargetOptions(){fillDirectoryTargets($("bulk-target"),libraryMode==="trash"?"选择恢复目标动作卡":"选择目标动作卡")}
   function syncBulk(){
     const map=selectedMap(),n=map.size,trash=libraryMode==="trash",unavailable=busy||dirty||!data||!token;$("trash-import").disabled=unavailable;
     $("bulk-bar").hidden=!n;$("bulk-count").textContent="已选 "+n+" 张";$("bulk-move").hidden=trash;$("bulk-delete").hidden=trash;$("bulk-restore").hidden=!trash;$("bulk-purge").hidden=!trash;
@@ -154,11 +154,12 @@ function buildRelease(data, groups, index) {
     }
     syncBulk();
   }
+  function fillCardDirectories(id='',chosen=''){const s=$("cdirs");s.replaceChildren();for(const r of data.reference_directory||[])for(const st of r.stages){const group=node("optgroup");group.label=r.title+" / "+st.title;for(const g of st.groups){const o=opt(g.id,g.title);o.selected=id?g.cards.includes(id):g.id===chosen;group.append(o)}s.append(group)}}
   function renderCard(){if(draftNew)return;
     const c=data.cards.find(x=>x.id===selectedCard);$("card-form").hidden=!c;if(!c)return;
     $("card-id").textContent=c.id+(c.is_core?" · 核心动作卡":" · 补充动作卡");
     $("ctitle").value=c.title;$("ccat").value=c.category;$("clevel").value=c.action_level||LEVELS[1];$("cwhen").value=c.applicable_when||"";$("cprompt").value=c.prompt||"";$("ccamera").value=c.camera||"";$("ccheck").value=c.delivery_check||"";
-    $("card-images").textContent="已采用 "+c.images.length+" 张图片";
+    $("card-images").textContent="已采用 "+c.images.length+" 张图片";fillCardDirectories(c.id);
   }
   $("login").onclick=()=>run(async()=>{const credential=$("admin-password").value.trim(),remember=$("remember-device").checked;$("admin-password").value="";clearAccess();setConnection(credential);try{await loginComplete()}catch(e){if(!direct)clearAccess();throw e}if(remember){try{localStorage.setItem(DEVICE_KEY,credential);if(storedCredential()!==credential)throw Error("local storage");status("已连接 GitHub · 已记住此设备 · 下次自动进入")}catch{status("已连接 GitHub，但浏览器禁止保存令牌，刷新后需重新输入。")}}});
 
@@ -172,7 +173,7 @@ function buildRelease(data, groups, index) {
   }
   function openNew(){
     if(!canEdit())return;draftNew=true;const chosen=$("visual-cat").value;
-    $("card-form").hidden=false;$("card-id").textContent="新建动作卡";$("card-images").textContent="保存后可直接添加照片";$("ctitle").value="";$("ccat").value=chosen||CATS[0];$("clevel").value=LEVELS[2];for(const id of ["cwhen","cprompt","ccamera","ccheck"])$(id).value="";$("delete-card").hidden=true;$("card-dialog").showModal();$("ctitle").focus();
+    $("card-form").hidden=false;$("card-id").textContent="新建动作卡";$("card-images").textContent="保存后可直接添加照片";$("ctitle").value="";fillCardDirectories("",$("visual-group").value);$("ccat").value=chosen||CATS[0];$("clevel").value=LEVELS[2];for(const id of ["cwhen","cprompt","ccamera","ccheck"])$(id).value="";$("delete-card").hidden=true;$("card-dialog").showModal();$("ctitle").focus();
   }
   $("close-card").onclick=()=>{$("card-dialog").close();draftNew=false};
   $("card-dialog").addEventListener("close",()=>{draftNew=false});
@@ -180,11 +181,11 @@ function buildRelease(data, groups, index) {
     const title=$("ctitle").value.trim(),promptText=$("cprompt").value.trim(),camera=$("ccamera").value.trim();
     if(!title||!promptText||!camera){alert("名称、现场口令、摄影机位必填");return}
     let c=data.cards.find(x=>x.id===selectedCard);
-    if(draftNew){const used=new Set([...data.cards.map(x=>x.id),...rows().map(r=>r.last_card_id)]);let i=34;while(used.has("A"+String(i).padStart(2,"0")))i++;c={id:"A"+String(i).padStart(2,"0"),is_core:false,images:[],image_notes:[]};data.cards.push(c);selectedCard=c.id}
-    if(!c)return;Object.assign(c,{title,category:$("ccat").value,action_level:$("clevel").value,applicable_when:$("cwhen").value.trim(),prompt:promptText,camera,delivery_check:$("ccheck").value.trim()});draftNew=false;$("card-dialog").close();mark();requestedCard=c.id;focusRequested();
+    if(draftNew){const used=new Set([...data.cards.map(x=>x.id),...Object.keys(data.card_aliases||{}),...rows().map(r=>r.last_card_id)]);let i=34;while(used.has("A"+String(i).padStart(2,"0")))i++;c={id:"A"+String(i).padStart(2,"0"),is_core:false,images:[],image_notes:[]};data.cards.push(c);selectedCard=c.id}
+    if(!c)return;const folderIds=new Set([...$("cdirs").selectedOptions].map(o=>o.value));for(const r of data.reference_directory||[])for(const s of r.stages)for(const g of s.groups){g.cards=g.cards.filter(id=>id!==c.id);if(folderIds.has(g.id))g.cards.push(c.id)}Object.assign(c,{title,category:$("ccat").value,action_level:$("clevel").value,applicable_when:$("cwhen").value.trim(),prompt:promptText,camera,delivery_check:$("ccheck").value.trim()});draftNew=false;$("card-dialog").close();mark();requestedCard=c.id;focusRequested();
   };
   $("new-card").onclick=openNew;
-  $("delete-card").onclick=()=>{const c=data.cards.find(x=>x.id===selectedCard);if(!c)return;if(busy||uploading||dirty){status("请先完成当前保存");return}const photos=rows().filter(r=>r.assigned_card_id===c.id);if(!confirm("删除「"+c.title+"」？"+(photos.length?"其中 "+photos.length+" 张照片将移入回收站，原图保留。":"")))return;for(const r of photos)exclude(r,"用户删除动作卡 "+c.title);for(const t of data.stages.flatMap(s=>s.items))t.reference_ids=[];data.cards=data.cards.filter(x=>x.id!==c.id);selectedCard=data.cards[0]?.id||"";$("card-dialog").close();mark()};
+  $("delete-card").onclick=()=>{const c=data.cards.find(x=>x.id===selectedCard);if(!c)return;if(busy||uploading||dirty){status("请先完成当前保存");return}const photos=rows().filter(r=>r.assigned_card_id===c.id);if(!confirm("删除「"+c.title+"」？"+(photos.length?"其中 "+photos.length+" 张照片将移入回收站，原图保留。":"")))return;for(const r of photos)exclude(r,"用户删除动作卡 "+c.title);for(const t of data.stages.flatMap(s=>s.items))t.reference_ids=[];data.cards=data.cards.filter(x=>x.id!==c.id);for(const r of data.reference_directory||[])for(const s of r.stages)for(const g of s.groups)g.cards=g.cards.filter(id=>id!==c.id);selectedCard=data.cards[0]?.id||"";$("card-dialog").close();mark()};
   async function stageImage(f,card,desc,reason){
     const exts={"image/jpeg":"jpeg","image/png":"png","image/webp":"webp","image/gif":"gif"};
     if(!exts[f.type]||f.size>15*1024*1024||!f.size)throw Error("仅支持不超过15MB的 JPG、PNG、WebP、GIF");
@@ -201,7 +202,7 @@ function buildRelease(data, groups, index) {
   function canEdit(card){
     if(uploading){status("照片正在保存，可以继续添加照片或浏览，其他编辑请在保存结束后操作。");return false}if(token&&data)return true;requestedCard=card||requestedCard;$("auth").open=true;$("auth").scrollIntoView({behavior:"smooth",block:"start"});$("admin-password").focus();status("请输入仅授权 enwan 仓库的 GitHub Token。");return false;
   }
-  function focusRequested(){if(!requestedCard)return;const id=requestedCard;requestedCard="";const c=document.getElementById("card-"+id);if(c)c.scrollIntoView({behavior:"smooth",block:"start"})}
+  function focusRequested(){if(!requestedCard)return;const id=(data||window.ENWAN_DATA)?.card_aliases?.[requestedCard]||requestedCard;requestedCard="";const c=document.getElementById("card-"+id);if(c)c.scrollIntoView({behavior:"smooth",block:"start"})}
   function exclude(r,why){r.last_card_id=r.assigned_card_id;r.assigned_card_id=null;r.review_status="excluded";r.review_notes=(r.review_notes||"")+"；原采用依据："+r.match_reason+"；用户移除 "+new Date().toISOString();r.match_reason=why;}
   function requestDelete(target){if(busy){if(!data){pendingDelete=target;status("正在读取照片，读取成功后将删除 "+target.source)}else status("正在保存，请稍后再操作");return}if(dirty){status("上一项修改尚未保存，请先重试保存或重新读取");return}if(!token||!data){pendingDelete=target;canEdit(target.card);status("登录管理员后继续删除 "+target.source);return}run(()=>deletePhoto(target))}
   async function deletePhoto(target){if(dirty)throw Error("上一项修改尚未保存");const r=rows().find(r=>r.source_key===target.source&&r.path===target.path&&r.assigned_card_id===target.card&&r.review_status==="approved");if(!r){status("这张照片已移除或归属变化，请重新读取确认");return}status("正在删除 "+target.source+" · 保存至正式仓库…");const v=await server("delete_photo",{source:target.source,card:target.card,path:target.path});if(v.published?.some(x=>x.source_key===target.source))throw Error("删除尚未生效，请重新读取核对");applySnapshot(v);lastRemoved={source:target.source,card:target.card,path:target.path};$("actions").hidden=false;status("已删除 "+target.source+" · "+head.slice(0,8)+" · 可撤销；公开网站部署后生效");syncUndo()}
@@ -254,14 +255,16 @@ function buildRelease(data, groups, index) {
     if(!token||!data){canEdit(card);return}if((busy&&!uploading)||dirty){status("请先处理当前修改，再添加照片");return}
     const inp=node("input");inp.type="file";inp.accept="image/jpeg,image/png,image/webp,image/gif";inp.multiple=true;inp.onchange=()=>{const files=[...inp.files];if(files.length)queuePhotos(card,files)};inp.click()
   }
+  function fillDirectoryTargets(select,placeholder){const prev=select.value;select.replaceChildren();if(placeholder!==null)select.append(opt("",placeholder));if(data){const dirs=window.ENWAN_DIRECTORY.directory(data),buckets=new Map();for(const c of data.cards){const locs=window.ENWAN_DIRECTORY.locations(dirs,c.id),rootNames=[...new Set(locs.map(x=>x.root.id))],first=locs[0],label=rootNames.length>1?"多目录共用 · "+(first?.stage.title||c.category):(first?first.root.title+" / "+first.stage.title:"创意拍摄补充 / 待归目录");if(!buckets.has(label)){const g=node("optgroup");g.label=label;buckets.set(label,g);select.append(g)}buckets.get(label).append(opt(c.id,c.title+" ("+c.id+")"))}}if([...select.options].some(o=>o.value===prev))select.value=prev}
+  function refreshDirectoryFilters(view){const dirs=window.ENWAN_DIRECTORY.directory(view),root=$("visual-root"),stage=$("visual-stage"),group=$("visual-group");function fill(s,blank,options){const prev=s.value;s.replaceChildren(opt("",blank));for(const x of options)s.append(opt(x.id,x.title));if([...s.options].some(o=>o.value===prev))s.value=prev}fill(root,"全部一级目录",dirs);const r=dirs.find(r=>r.id===root.value);fill(stage,"全部阶段",r?.stages||[]);const st=r?.stages.find(s=>s.id===stage.value);fill(group,"全部拍摄项目",st?.groups||[]);stage.disabled=!r;group.disabled=!st;return {dirs,ids:window.ENWAN_DIRECTORY.ids(dirs,root.value,stage.value,group.value),root:r,stage:st,group:st?.groups.find(g=>g.id===group.value)}}
   function renderVisual(){
     const view=data||window.ENWAN_DATA;if(!view){$("visual-summary").textContent="未能读取网站数据，请刷新。";return}
-    const editable=!!(token&&data),cat=$("visual-cat").value,q=$("visual-search").value.trim().toLowerCase(),only=$("visual-filled").checked;
-    const visible=view.cards.filter(c=>(!cat||c.category===cat)&&(!only||c.images.length||uploadQueue.some(x=>x.card===c.id))&&(!q||[c.id,c.title,c.category,...(c.image_notes||[]).map(n=>n.source)].join(" ").toLowerCase().includes(q)));
+    const directory=refreshDirectoryFilters(view),editable=!!(token&&data),cat=$("visual-cat").value,q=$("visual-search").value.trim().toLowerCase(),only=$("visual-filled").checked;
+    const visible=[...directory.ids].map(id=>view.cards.find(c=>c.id===id)).filter(c=>c&&(!cat||c.category===cat)&&(!only||c.images.length||uploadQueue.some(x=>x.card===c.id))&&(!q||[c.id,c.title,c.category,...(c.image_notes||[]).map(n=>n.source)].join(" ").toLowerCase().includes(q)));
     $("visual-summary").textContent=(editable?"已登录 · 操作后自动保存":"预览模式 · 请连接 GitHub")+" · "+view.cards.length+" 张动作卡 / "+view.cards.reduce((n,c)=>n+c.images.length,0)+" 张照片";
     const g=$("visual-cards");g.replaceChildren();liveVisible=[];let last="";
     for(const c of visible){
-      if(c.category!==last){g.append(node("h3",c.category,"category-heading"));last=c.category}
+      const loc=window.ENWAN_DIRECTORY.locations(directory.dirs,c.id).find(x=>(!directory.root||x.root.id===directory.root.id)&&(!directory.stage||x.stage.id===directory.stage.id)&&(!directory.group||x.group.id===directory.group.id));const heading=loc?loc.root.title+" / "+loc.stage.title+(directory.group?" / "+loc.group.title:""):c.category;if(heading!==last){g.append(node("h3",heading,"category-heading"));last=heading}
       const card=node("article",undefined,"visual-card");card.id="card-"+c.id;
       const h=node("div",undefined,"visual-head"),label=node("div");label.append(node("small",c.id+" · "+c.images.length+" 张照片"),node("h3",c.title));const controls=node("div",undefined,"row");controls.append(button("编辑卡片",()=>openCard(c.id)),button("＋ 添加照片",()=>pickFiles(c.id)));if(c.images.length&&editable){const select=button("全选本组",()=>selectRecords(rows().filter(r=>r.assigned_card_id===c.id&&r.review_status==="approved").map(r=>selectionRecord(r)),liveSelected));select.className="group-select";controls.append(select)}h.append(label,controls);card.append(h);
       if(c.prompt)card.append(node("p",c.prompt,"card-prompt"));
@@ -280,7 +283,7 @@ function buildRelease(data, groups, index) {
     if(!visible.length)g.append(node("p","没有匹配的动作卡"));syncBulk();
   }
   for(const cat of CATS)$("visual-cat").append(opt(cat,cat));
-  $("visual-cat").onchange=renderVisual;$("visual-search").oninput=renderVisual;$("visual-filled").onchange=renderVisual;$("visual-new").onclick=openNew;
+  $("visual-root").onchange=()=>{$("visual-stage").value="";$("visual-group").value="";renderVisual()};$("visual-stage").onchange=()=>{$("visual-group").value="";renderVisual()};$("visual-group").onchange=renderVisual;$("visual-cat").onchange=renderVisual;$("visual-search").oninput=renderVisual;$("visual-filled").onchange=renderVisual;$("visual-new").onclick=openNew;
   $("add-image").onclick=()=>run(async()=>{const f=$("upload").files[0],card=$("upload-card").value;if(!f||!card)throw Error("请选择图片和动作卡");await stageImage(f,card,$("description").value.trim(),$("reason").value.trim());$("upload").value="";await mark()});
   async function publishChanges(){if(!dirty)return;for(const t of data.stages.flatMap(s=>s.items))t.reference_ids=[];validateTasks(data);if(data.cards.some(c=>!c.title?.trim()||!c.prompt?.trim()||!c.camera?.trim()||!CATS.includes(c.category)))throw Error("请填写完整的动作卡");const v=await server("save",{head,data,groups});head=v.head;baseTree=v.baseTree;for(const x of staged.values())URL.revokeObjectURL(x.url);staged.clear();dirty=false;render();status("已自动保存 · "+head.slice(0,8)+" · 网站部署后生效。");$("actions").hidden=false;syncUndo();}
   $("publish").onclick=()=>run(publishChanges);

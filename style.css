@@ -11,3 +11,6 @@
 
 /* V7.5: one level of headings, readable notes without repeated preview */
 .shoot-notes li{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:7px;row-gap:2px;padding:5px 0}.shoot-notes .source-tip{grid-column:2;margin:0;line-height:1.55}.shot-note-text{line-height:1.5;overflow-wrap:anywhere}.group-details{margin-top:3px}.group-details>summary{padding:5px 0}.group-spec{line-height:1.45}.note-priority{align-self:start}
+
+/* Original directory hierarchy */
+.directory-path{margin:8px 0 2px;font-size:13px;font-weight:600}.directory-stage,.directory-group{padding:7px 0;border-top:1px solid var(--line)}.directory-group button{font-size:12px}#card-scope button{font-weight:700;min-height:42px}#card-scope{margin:12px 0 4px}.directory-group{margin-bottom:12px}

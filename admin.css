@@ -87,3 +87,8 @@ main{max-width:1480px;padding:12px 20px 130px}
 /* Trash cards toggle selection; thumbnails are not links. */
 #trash-panel .trash-selectable{cursor:pointer;touch-action:manipulation}
 #trash-panel .trash-selectable img{display:block;cursor:pointer}
+
+/* Directory filters */
+.visual .filters select{max-width:min(100%,260px)}.category-heading{text-align:center}
+
+#cdirs{width:100%;min-height:160px}#cdirs option{padding:5px}
