@@ -1,0 +1,44 @@
+name: Restore original ENWAN content and QA
+on:
+  push:
+    branches: ['qa/legacy-restoration']
+    paths: ['.github/workflows/restore-legacy.yml']
+permissions:
+  contents: write
+jobs:
+  restore-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: qa/legacy-restoration
+      - name: Fetch verified original legacy assets
+        run: |
+          git init source
+          git -C source remote add origin https://github.com/raynacocobobobo-arch/DND.git
+          git -C source fetch --depth=1 --filter=blob:none origin 64b247a380eb9bf9857b66ea7fd44b8466f0cb0b
+          git -C source sparse-checkout init --cone
+          git -C source sparse-checkout set wedding/shotlist/assets/references/legacy
+          git -C source checkout --detach FETCH_HEAD
+          python -m pip install --quiet pillow
+          python restore-legacy.py
+          rm -rf source
+          node --check app.js
+          node --check admin-v73.js
+          node --check github-direct-v73.js
+      - name: Commit validated data to QA branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.js reviews/index.json reviews/uploads.json assets/references/reviewed legacy-restoration-report.json
+          git commit -m "Restore verified original ENWAN metadata and independent legacy images"
+          git push origin HEAD:qa/legacy-restoration
+      - name: Browser acceptance tests
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/enwan-qa-server.log 2>&1 &
+          node qa-legacy.mjs

@@ -14,3 +14,6 @@ Settings → Pages → Deploy from a branch → main / (root)。新站及授权�
 V7.2：新版入口 admin-v72.html，独立版本脚本文件名以规避旧页面缓存；原 admin.html 保持相同功能。保存授权后回读确认，并显示已记住设备状态。仍不开放匿名写入权限。
 
 V7.3：移除错误的 Token 前缀限制，以 GitHub API 实际授权结果为准。增加独立 QA 分支端到端测试，覆盖真实接口、浏览器连接与刷新、测试图片上传、回收、恢复及永久删除；不操作正式图片。
+
+## V7.4 原版补齐
+恢复组标题、规格、注意事项及摄影指导原则。旧版参考图按原始SHA-256排除现有及已彻底删除记录，以独立U编号补入回收站，原始分组关系保留在台账 source_refs/source_group 字段；不自动分配动作卡，不增加正式发布图片。详见 legacy-restoration-report.json。
