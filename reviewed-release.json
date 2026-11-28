@@ -11,6 +11,28 @@
     "git_blob": "c9c50d28c170aa7071455ff91f8631abfdd6de6a"
   },
   {
+    "source_key": "R022",
+    "sha256": "3f7590801b971e444e644fe2549e751eafea7bf5d9fcf2895e69c8af7454739e",
+    "file_size": 228056,
+    "assigned_card_id": "A45",
+    "visual_description": "绿植中女子回头微笑，角落水印",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R022.jpeg",
+    "git_blob": "c7707475a618b235853d46e9597f1c7ebc1624e1"
+  },
+  {
+    "source_key": "R023",
+    "sha256": "eadc6461a9273d2c933ac45021464eaadc94cd7a57be8a2e19c13dbd72d972eb",
+    "file_size": 184119,
+    "assigned_card_id": "A45",
+    "visual_description": "绿植中女子背影",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R023.jpeg",
+    "git_blob": "77afa0f22344278e4d074dee3f99d31c3edddeb5"
+  },
+  {
     "source_key": "R025",
     "sha256": "eb218e04961041f08951a294d77b6129edbeb95def9c28969e3f400a376ab0e2",
     "file_size": 126402,
@@ -22,6 +44,72 @@
     "git_blob": "f270284b16eedd6da5a9f97e176486589f777e39"
   },
   {
+    "source_key": "R029",
+    "sha256": "66b86e9c59872a4872a5c9accab04d9f5c4d59e62a70fc9a5fd04811d1ddb722",
+    "file_size": 165862,
+    "assigned_card_id": "A45",
+    "visual_description": "女子后脑与头发大特写",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R029.jpeg",
+    "git_blob": "1649bab7a67486f4c42e1f9c875e3e3707455f74"
+  },
+  {
+    "source_key": "R030",
+    "sha256": "0e80ffb43557600499e72cec6051f610d6cd270a4d51692b1c230fe144653cc8",
+    "file_size": 237394,
+    "assigned_card_id": "A45",
+    "visual_description": "女子回头，竖幅广告字幕",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R030.jpeg",
+    "git_blob": "1924396bc3ec53a6b2440a0c888c2188f859ea75"
+  },
+  {
+    "source_key": "R031",
+    "sha256": "5fa8c619ac0ceb9f6670ac1aebe0fef376eba8cdd97f64b22642a0a46fde6ab4",
+    "file_size": 108961,
+    "assigned_card_id": "A45",
+    "visual_description": "女子背影抬手整理头发，字幕",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R031.jpeg",
+    "git_blob": "794844d97c0384149ddf965b42a798d83b953068"
+  },
+  {
+    "source_key": "R032",
+    "sha256": "0a9971e7778c21ead43c7caa1daa6499d83f30d7db4e7bcac8c7106085cac428",
+    "file_size": 107055,
+    "assigned_card_id": "A45",
+    "visual_description": "女子侧身回头，抬手整理头发",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R032.jpeg",
+    "git_blob": "b866dddcb522bdfef4cda36cb7572e7d3a2873a8"
+  },
+  {
+    "source_key": "R037",
+    "sha256": "03b3797863bead8653af8628df967304ca0a729d2630084ad24e4b0be05a284c",
+    "file_size": 204083,
+    "assigned_card_id": "A45",
+    "visual_description": "城市街边女子全身行走，品牌水印",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R037.jpeg",
+    "git_blob": "4d0105a9bc0831290475985da230a9bf85b9743a"
+  },
+  {
+    "source_key": "R038",
+    "sha256": "79bf05ebe2f8541a685b02eb95abb87e3f73007f8e74d9b317aaa62cbceb5620",
+    "file_size": 183883,
+    "assigned_card_id": "A45",
+    "visual_description": "女子在同一街道走近，品牌水印",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R038.jpeg",
+    "git_blob": "e98a72bec97ff79f073fdc0fc565226016e55214"
+  },
+  {
     "source_key": "R052",
     "sha256": "10611db5c4e304820cc7c18e86d02e0aa07555c1fdac3844651e6fe107538e27",
     "file_size": 102723,
@@ -31,6 +119,72 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R052.jpeg",
     "git_blob": "12609a1bccda9a22d8befffe43d0bcd0e4ba4a55"
+  },
+  {
+    "source_key": "R058",
+    "sha256": "55481c9c487113f224769ca754638662d2b9567c2bd08b4f48f5fede4e610be8",
+    "file_size": 49471,
+    "assigned_card_id": "A45",
+    "visual_description": "夕阳逆光女子回望半身",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R058.jpeg",
+    "git_blob": "5ef37e5638ef64b36d227281a78dffca44915d04"
+  },
+  {
+    "source_key": "R060",
+    "sha256": "3797f8628f43eb172ca1dbb5455e655c6f5a46b3493bbdf75a14453b337e9367",
+    "file_size": 75425,
+    "assigned_card_id": "A45",
+    "visual_description": "夕阳草地女子转身近景",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R060.jpeg",
+    "git_blob": "a65075e87b0a22e074a6be287d9b47ccd544be07"
+  },
+  {
+    "source_key": "R063",
+    "sha256": "c8818cf89b543c88052084f18f0cabd6588094cbed2686867c59c778d5f2d80d",
+    "file_size": 56632,
+    "assigned_card_id": "A45",
+    "visual_description": "海岸女性侧脸",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R063.jpeg",
+    "git_blob": "85fba0e252704084fbd236abaf234192a94e0302"
+  },
+  {
+    "source_key": "R064",
+    "sha256": "0b656447651082353db0bd4343959ec1718d4287f4c8aef4048f894d188b6641",
+    "file_size": 64106,
+    "assigned_card_id": "A45",
+    "visual_description": "海岸女性回望近景",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R064.jpeg",
+    "git_blob": "d63df7f373834bb73d048c6effffc3d6fa255ce1"
+  },
+  {
+    "source_key": "R071",
+    "sha256": "c80fbce3f96ab35d80e47eeef96ea3bd9f5d40d9f282addf2a55d8fc600889f8",
+    "file_size": 81976,
+    "assigned_card_id": "A45",
+    "visual_description": "白衣女子侧身望古城墙",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R071.jpeg",
+    "git_blob": "15e42e1279d47391b816334a774c6ae661890536"
+  },
+  {
+    "source_key": "R072",
+    "sha256": "42eab0de7632a032a551875b09adb336be390b98e5f664306df5f24dcb7574af",
+    "file_size": 99599,
+    "assigned_card_id": "A45",
+    "visual_description": "白衣女子古城墙前回头",
+    "match_reason": "用户批量恢复至 新娘婚纱单人摆拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R072.jpeg",
+    "git_blob": "03cf11d2cdc2a6d33ad153251b41a57ffce7c463"
   },
   {
     "source_key": "R077",
