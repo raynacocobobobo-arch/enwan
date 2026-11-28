@@ -275,17 +275,6 @@
     "git_blob": "f11cc5567138e79027356ddaabb4fa4bb74cfb15"
   },
   {
-    "source_key": "R088",
-    "sha256": "2dbb017367eb8cda4fc30ba116f74b3b612bb66267f4dc58aec39d2b1ab61485",
-    "file_size": 105773,
-    "assigned_card_id": "A34",
-    "visual_description": "灰蓝背景西装男子正视镜头",
-    "match_reason": "采用：正面近景、克制表情与柔和侧光，适合新郎单人肖像",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/R088.jpeg",
-    "git_blob": "e2e55d05045cc322239a06f2106d1cfb151bf4d3"
-  },
-  {
     "source_key": "R101",
     "sha256": "4d910d678d702794e14f660446d8c47d7179773845323e4a0d573ec807a25486",
     "file_size": 74548,

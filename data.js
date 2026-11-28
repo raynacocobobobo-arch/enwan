@@ -4799,7 +4799,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R020.jpeg",
         "assets/references/reviewed/R025.jpeg",
         "assets/references/reviewed/R077.jpeg",
-        "assets/references/reviewed/R088.jpeg",
         "assets/references/reviewed/R129.jpeg",
         "assets/references/reviewed/R136.jpeg",
         "assets/references/reviewed/R156.jpeg",
@@ -4867,10 +4866,6 @@ window.ENWAN_DATA = {
         {
           "source": "R077",
           "reason": "采用：黑背景单侧柔光、红色礼服与上扬视线，补充中式礼服独立肖像"
-        },
-        {
-          "source": "R088",
-          "reason": "采用：正面近景、克制表情与柔和侧光，适合新郎单人肖像"
         },
         {
           "source": "R129",
@@ -7626,7 +7621,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 529,
+    "images": 528,
     "core_cards": 25,
     "additional_cards": 42
   },
