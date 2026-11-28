@@ -24,6 +24,9 @@ try{
  await p.getByRole('button',{name:'02 · 镜头参考'}).click();
  await p.waitForSelector('.reference-tile');
  assert.equal(await p.locator('.reference-tile').count(),data.cards.length);
+ assert.deepEqual(data.reference_directory.map(r=>r.id),['groom','bride']);
+ assert.equal(data.reference_directory.flatMap(r=>r.stages.flatMap(s=>s.groups)).length,61);
+ assert.equal(await p.locator('#card-scope button').count(),3);
  await p.locator('#card-scope button').filter({hasText:/^男方 /}).click();
  await p.locator('#categories button').filter({hasText:/^开场空镜$/}).click();
  await p.locator('#card-groups button').filter({hasText:/^小区空镜$/}).click();
@@ -39,6 +42,8 @@ try{
  await q.goto('http://127.0.0.1:8765/admin-v72.html');
  await q.waitForSelector('#task-select option',{state:'attached'});
  assert.equal(await q.locator('#task-select option').count(),375);
+ assert.equal(await q.locator('#dir-stage option').count(),11);
+ assert.equal(await q.locator('#dir-cards option').count(),data.cards.length);
  assert.equal(await q.locator('#task-select optgroup').count(),71);
  await q.locator('#task-admin > summary').click();
  await q.locator('#task-select').selectOption('L-groom-4-1');

@@ -7890,7 +7890,8 @@ window.ENWAN_DATA = {
               "title": "屋里空镜",
               "cards": [
                 "A51",
-                "A65"
+                "A65",
+                "A62"
               ]
             },
             {
@@ -7934,7 +7935,8 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-8",
               "title": "新郎变装（转场镜头）",
               "cards": [
-                "A53"
+                "A53",
+                "A62"
               ]
             },
             {
@@ -7942,7 +7944,8 @@ window.ENWAN_DATA = {
               "title": "新郎情感镜头",
               "cards": [
                 "A39",
-                "A26"
+                "A26",
+                "A25"
               ]
             },
             {
@@ -7998,7 +8001,8 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-16",
               "title": "车队镜头",
               "cards": [
-                "A54"
+                "A54",
+                "A63"
               ]
             }
           ]
@@ -8060,7 +8064,8 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-23",
               "title": "车队镜头（返程）",
               "cards": [
-                "A54"
+                "A54",
+                "A63"
               ]
             },
             {
@@ -8088,7 +8093,19 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-27",
               "title": "男方家唯美镜头",
               "cards": [
-                "A61"
+                "A61",
+                "A09",
+                "A10",
+                "A11",
+                "A12",
+                "A13",
+                "A14",
+                "A15",
+                "A16",
+                "A17",
+                "A28",
+                "A32",
+                "A62"
               ]
             },
             {
@@ -8108,7 +8125,8 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-29",
               "title": "去酒店车队",
               "cards": [
-                "A54"
+                "A54",
+                "A63"
               ]
             },
             {
@@ -8123,7 +8141,8 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-31",
               "title": "酒店的空镜",
               "cards": [
-                "A31"
+                "A31",
+                "A64"
               ]
             },
             {
@@ -8144,7 +8163,8 @@ window.ENWAN_DATA = {
                 "A20",
                 "A21",
                 "A22",
-                "A23"
+                "A23",
+                "A35"
               ]
             },
             {
@@ -8186,7 +8206,8 @@ window.ENWAN_DATA = {
               "title": "屋里布置空镜",
               "cards": [
                 "A51",
-                "A65"
+                "A65",
+                "A62"
               ]
             },
             {
@@ -8237,7 +8258,8 @@ window.ENWAN_DATA = {
               "id": "G-L-bride-9",
               "title": "新娘变装（转场镜头）",
               "cards": [
-                "A66"
+                "A66",
+                "A62"
               ]
             },
             {
@@ -8267,7 +8289,8 @@ window.ENWAN_DATA = {
               "title": "新娘情感镜头",
               "cards": [
                 "A60",
-                "A26"
+                "A26",
+                "A25"
               ]
             }
           ]
@@ -8364,7 +8387,8 @@ window.ENWAN_DATA = {
               "id": "G-L-bride-24",
               "title": "酒店的空镜",
               "cards": [
-                "A31"
+                "A31",
+                "A64"
               ]
             },
             {
@@ -8385,7 +8409,8 @@ window.ENWAN_DATA = {
                 "A20",
                 "A21",
                 "A22",
-                "A23"
+                "A23",
+                "A35"
               ]
             },
             {
@@ -8393,118 +8418,6 @@ window.ENWAN_DATA = {
               "title": "大合影",
               "cards": [
                 "A27"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "creative",
-      "title": "创意拍摄补充",
-      "stages": [
-        {
-          "id": "creative-motion",
-          "title": "双人动作与互动",
-          "groups": [
-            {
-              "id": "cr-walk",
-              "title": "行走、牵手与回眸",
-              "cards": [
-                "A09",
-                "A10",
-                "A14"
-              ]
-            },
-            {
-              "id": "cr-close",
-              "title": "对视、依靠与拥抱",
-              "cards": [
-                "A11",
-                "A12",
-                "A13"
-              ]
-            },
-            {
-              "id": "cr-play",
-              "title": "拍照、自拍与道具",
-              "cards": [
-                "A15",
-                "A16",
-                "A32"
-              ]
-            },
-            {
-              "id": "cr-dance",
-              "title": "舞动、求婚与惊喜",
-              "cards": [
-                "A17",
-                "A28"
-              ]
-            },
-            {
-              "id": "cr-space",
-              "title": "环境造型与人物肖像",
-              "cards": [
-                "A61",
-                "A34"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "creative-empty",
-          "title": "空镜、构图与光影",
-          "groups": [
-            {
-              "id": "cr-light",
-              "title": "光影与抽象转场",
-              "cards": [
-                "A62"
-              ]
-            },
-            {
-              "id": "cr-city",
-              "title": "建筑与街景",
-              "cards": [
-                "A63"
-              ]
-            },
-            {
-              "id": "cr-sign",
-              "title": "导视与展陈",
-              "cards": [
-                "A64"
-              ]
-            },
-            {
-              "id": "cr-hand",
-              "title": "物件与手部细节",
-              "cards": [
-                "A52",
-                "A65",
-                "A30"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "creative-event",
-          "title": "亲友与宴会创意",
-          "groups": [
-            {
-              "id": "cr-gifts",
-              "title": "礼物、相册及回忆",
-              "cards": [
-                "A25",
-                "A26"
-              ]
-            },
-            {
-              "id": "cr-party",
-              "title": "夜间庆祝",
-              "cards": [
-                "A35"
               ]
             }
           ]
