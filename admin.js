@@ -159,7 +159,7 @@ function buildRelease(data, groups, index) {
     $("ctitle").value=c.title;$("ccat").value=c.category;$("clevel").value=c.action_level||LEVELS[1];$("cwhen").value=c.applicable_when||"";$("cprompt").value=c.prompt||"";$("ccamera").value=c.camera||"";$("ccheck").value=c.delivery_check||"";
     $("card-images").textContent="已采用 "+c.images.length+" 张图片";
   }
-  $("login").onclick=()=>run(async()=>{const credential=$("admin-password").value.trim(),remember=$("remember-device").checked;$("admin-password").value="";clearAccess();setConnection(credential);try{await loginComplete()}catch(e){clearAccess();throw e}if(remember){try{localStorage.setItem(DEVICE_KEY,credential)}catch{status("已连接 GitHub，但浏览器禁止保存令牌，刷新后需重新输入。")}}});
+  $("login").onclick=()=>run(async()=>{const credential=$("admin-password").value.trim(),remember=$("remember-device").checked;$("admin-password").value="";clearAccess();setConnection(credential);try{await loginComplete()}catch(e){clearAccess();throw e}if(remember){try{localStorage.setItem(DEVICE_KEY,credential);if(storedCredential()!==credential)throw Error("local storage");status("已连接 GitHub · 已记住此设备 · 下次自动进入")}catch{status("已连接 GitHub，但浏览器禁止保存令牌，刷新后需重新输入。")}}});
 
   $("reload").onclick=()=>{if(dirty&&!confirm("放弃未提交修改并重新读取 GitHub？"))return;lastRemoved=null;lastBatch=null;liveSelected.clear();trashSelected.clear();run(load)};
   $("logout").onclick=()=>{if(dirty&&!confirm("放弃未提交修改并退出？"))return;clearAccess();location.reload()};
@@ -299,6 +299,6 @@ function buildRelease(data, groups, index) {
   $("auth").hidden=false;$("auth").open=true;
   async function connect(){try{await loginComplete()}catch(e){if(!data){$("auth").hidden=false;$("connect-retry").hidden=false;$("auth").open=true;}throw e}}
   $("connect-retry").onclick=()=>run(connect);
-  const remembered=storedCredential();if(remembered){try{setConnection(remembered);$("auth").hidden=true;run(connect)}catch{clearAccess();$("auth").hidden=false;$("auth").open=true}}
+  const remembered=storedCredential();if(remembered){try{setConnection(remembered);$("auth").hidden=true;run(async()=>{await connect();status("已自动连接 GitHub · 本机授权已记住")})}catch{clearAccess();$("auth").hidden=false;$("auth").open=true}}
   window.addEventListener("beforeunload",e=>{if(dirty||uploadQueue.length){e.preventDefault();e.returnValue=""}});
 })();
