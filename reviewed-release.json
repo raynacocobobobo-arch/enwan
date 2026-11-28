@@ -4458,9 +4458,9 @@
     "source_key": "W462",
     "sha256": "518d579a776575285ea8ec970b57d73511d33f4c2eb2fe60c896c79cc2a84af4",
     "file_size": 102092,
-    "assigned_card_id": "A30",
+    "assigned_card_id": "A43",
     "visual_description": "父亲俯身替中式新娘调整头饰，镜面映出新娘面部",
-    "match_reason": "用户批量恢复至 妆造与服饰细节",
+    "match_reason": "用户批量调整至 新娘化妆",
     "match_type": "reference",
     "path": "assets/references/reviewed/W462.jpeg",
     "git_blob": "ae3e7f6cc19931516ed289257278a4d41dc83e5d"

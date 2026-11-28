@@ -3956,8 +3956,7 @@ window.ENWAN_DATA = {
       "images": [
         "assets/references/reviewed/W481.jpeg",
         "assets/references/reviewed/U40c9a8da502b501ff1d2929e.jpeg",
-        "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg",
-        "assets/references/reviewed/W462.jpeg"
+        "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg"
       ],
       "image_notes": [
         {
@@ -3971,10 +3970,6 @@ window.ENWAN_DATA = {
         {
           "source": "U437cfd52ad4d8d24424b0dc9",
           "reason": "采用（影视/广告调度类比）：新郎镜前整理仪容，正面反射机位明确。"
-        },
-        {
-          "source": "W462",
-          "reason": "用户批量恢复至 妆造与服饰细节"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5801,7 +5796,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ue9e42612cc5690c3497c20c8.jpeg",
         "assets/references/reviewed/U090da790a4f9589d19c2be2f.jpeg",
         "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
-        "assets/references/reviewed/W472.jpeg"
+        "assets/references/reviewed/W472.jpeg",
+        "assets/references/reviewed/W462.jpeg"
       ],
       "image_notes": [
         {
@@ -5842,6 +5838,10 @@ window.ENWAN_DATA = {
         },
         {
           "source": "W472",
+          "reason": "用户批量调整至 新娘化妆"
+        },
+        {
+          "source": "W462",
           "reason": "用户批量调整至 新娘化妆"
         }
       ],
