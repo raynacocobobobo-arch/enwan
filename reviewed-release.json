@@ -198,6 +198,17 @@
     "git_blob": "42573f4cc6bb70f39a2778330c6a3a5035d6fb02"
   },
   {
+    "source_key": "U3a9c94700a8da4e24694368a",
+    "sha256": "3a9c94700a8da4e24694368a15db64c9266e778d510da5c8fe6ba1585e68df6d",
+    "file_size": 31349,
+    "assigned_card_id": "A42",
+    "visual_description": "中式礼服新郎站在人群中央，亲友鼓掌",
+    "match_reason": "采用：男方出发仪式的群体关系与送行全景。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/U3a9c94700a8da4e24694368a.jpeg",
+    "git_blob": "3d0d05b31ff54ddbb5fd0f7e678fd3052bfd2539"
+  },
+  {
     "source_key": "U16e33b218d9a23c5fda2593e",
     "sha256": "16e33b218d9a23c5fda2593e77ba95b6d7d2a5ee3c1c13630011d1c4cc4352b8",
     "file_size": 172707,
@@ -264,6 +275,17 @@
     "git_blob": "a171fa0ddff0edc560cf848a370b11e35c317704"
   },
   {
+    "source_key": "U162396ba89c1f145f3fa6fdf",
+    "sha256": "162396ba89c1f145f3fa6fdfe7a31ed76dcd1131625356a49f45c2ec0798290b",
+    "file_size": 56985,
+    "assigned_card_id": "A49",
+    "visual_description": "两位长辈举红色盖头为中式礼服新娘覆盖，亲友在周围见证",
+    "match_reason": "采用：女方出发礼俗的完整人物关系及盖头动作。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/U162396ba89c1f145f3fa6fdf.jpeg",
+    "git_blob": "275da020b0477f54403944f15080a20501bac589"
+  },
+  {
     "source_key": "U7216217e0e35e49269fe0a87",
     "sha256": "7216217e0e35e49269fe0a87442ad18d5d5bc7f07e6126562f6956366e005a32",
     "file_size": 80354,
@@ -273,6 +295,61 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
     "git_blob": "45d1df86d178d52cb71c1eded63a728d9a32fdf8"
+  },
+  {
+    "source_key": "Uac4052df1adb8ae3e7a5f97d",
+    "sha256": "ac4052df1adb8ae3e7a5f97d3afba22d0756e640fc95490417c072fc617c6749",
+    "file_size": 18742,
+    "assigned_card_id": "A40",
+    "visual_description": "中式礼服男子与多位同伴并肩前倾、做手势并笑",
+    "match_reason": "采用：伴郎团集体互动与群体中景站位。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/Uac4052df1adb8ae3e7a5f97d.jpeg",
+    "git_blob": "119fa127043fab0acf99d734270cb39105bf278c"
+  },
+  {
+    "source_key": "Ub7c18bfa86d4792dff6391d1",
+    "sha256": "b7c18bfa86d4792dff6391d1895b98ad055d1f19e68c1da4de6628c5b40a169f",
+    "file_size": 32943,
+    "assigned_card_id": "A44",
+    "visual_description": "穿白色晨间服饰的女子抱宠物，低头微笑，婚房喜字背景",
+    "match_reason": "采用：女方晨间室内自然互动与半身构图；服装不限定为正式婚纱。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/Ub7c18bfa86d4792dff6391d1.jpeg",
+    "git_blob": "aea3efbbc1afab09ffd1a5f02c2e2e9a5a46c2c2"
+  },
+  {
+    "source_key": "Udfe2ce2832bf229c877a7cc8",
+    "sha256": "dfe2ce2832bf229c877a7cc8e5ff8f393db078d80fca18c9e775067a69c0cffb",
+    "file_size": 23967,
+    "assigned_card_id": "A41",
+    "visual_description": "婚房内两位长辈坐在茶几前整理果盘",
+    "match_reason": "采用：男方父母筹备婚礼的环境纪实；不作为直接亲子互动。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/Udfe2ce2832bf229c877a7cc8.jpeg",
+    "git_blob": "0d57c946ab93f69f40e9a65a11c84ea39224c73e"
+  },
+  {
+    "source_key": "Uf4cf777250678f85a741d8ae",
+    "sha256": "f4cf777250678f85a741d8ae42b24c3436f180be11e2fac40da4d3bf73ce6243",
+    "file_size": 9092,
+    "assigned_card_id": "A37",
+    "visual_description": "白衬衫男子整理袖口，暖色窗光近景",
+    "match_reason": "采用：真实整理袖口动作，适合新郎穿衣细节；不改变原图。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/Uf4cf777250678f85a741d8ae.jpeg",
+    "git_blob": "e4aba86564505ed2cd6ffb455b06b125bd9b4575"
+  },
+  {
+    "source_key": "Uf3225145bc2c883c7be94c6b",
+    "sha256": "f3225145bc2c883c7be94c6b60bd3e23d17a0fc2ab70d79b0e1caea606effc0e",
+    "file_size": 12103,
+    "assigned_card_id": "A38",
+    "visual_description": "西装领结男子坐在窗边，低机位仰拍侧望",
+    "match_reason": "采用：新郎单人造型的低角度坐姿、侧望与窗框构图。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/Uf3225145bc2c883c7be94c6b.jpeg",
+    "git_blob": "97bd77f460a7b87d388e9093628c330df125d472"
   },
   {
     "source_key": "W002",

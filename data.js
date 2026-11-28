@@ -4845,12 +4845,257 @@ window.ENWAN_DATA = {
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A36",
+      "category": "男方拍摄",
+      "title": "新郎化妆与发型",
+      "action_level": "纪实优先",
+      "applicable_when": "新郎早晨开始造型、化妆师实际工作时。",
+      "prompt": "记录修眉、底妆、整理发型及完成后照镜；不要求反复补妆。",
+      "camera": "镜前中景、侧面近景、手与面部细节，保留真实工作过程。",
+      "delivery_check": "环境、操作过程、妆发完成三个景别。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A37",
+      "category": "男方拍摄",
+      "title": "新郎穿衣与整理西装",
+      "action_level": "纪实优先",
+      "applicable_when": "更换衬衫、西装、秀禾或整理领结、袖口时。",
+      "prompt": "按真实穿衣顺序记录，先拍全身，再补袖口、纽扣、领带和整理动作。",
+      "camera": "侧面中景、镜面反射、手部特写；注意服饰连续性。",
+      "delivery_check": "完整穿衣动作及两种以上细节。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/Uf4cf777250678f85a741d8ae.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "Uf4cf777250678f85a741d8ae",
+          "reason": "采用：真实整理袖口动作，适合新郎穿衣细节；不改变原图。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；以现场实际流程为准。"
+    },
+    {
+      "id": "A38",
+      "category": "男方拍摄",
+      "title": "新郎单人造型",
+      "action_level": "轻引导",
+      "applicable_when": "造型完成、出发前有可用窗光或干净环境时。",
+      "prompt": "站定、坐姿、侧望、整理衣角或自然转身；不强迫夸张表演。",
+      "camera": "低机位或平视全身、半身与面部近景，结合建筑线条。",
+      "delivery_check": "全身交代服装、半身姿态、自然表情。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/Uf3225145bc2c883c7be94c6b.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "Uf3225145bc2c883c7be94c6b",
+          "reason": "采用：新郎单人造型的低角度坐姿、侧望与窗框构图。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；以现场实际流程为准。"
+    },
+    {
+      "id": "A39",
+      "category": "男方拍摄",
+      "title": "新郎情绪与独白",
+      "action_level": "纪实优先",
+      "applicable_when": "晨间采访、与新娘通话、等待或独处时。",
+      "prompt": "按真实情绪进行简单提问，留出停顿，不要求重复流泪。",
+      "camera": "眼平中近景、侧脸、手部及环境反应，录清同期声。",
+      "delivery_check": "完整可用回答、自然停顿及反应镜头。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A40",
+      "category": "男方拍摄",
+      "title": "新郎与伴郎互动",
+      "action_level": "纪实优先",
+      "applicable_when": "伴郎到场、帮忙整理衣服、准备红包或合影时。",
+      "prompt": "优先记录真实玩笑、帮忙、招呼及集体反应，必要时轻引导站位。",
+      "camera": "全景交代人数关系，中景追踪互动，近景抓笑容。",
+      "delivery_check": "群体关系、一次完整互动、表情反应。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/Uac4052df1adb8ae3e7a5f97d.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "Uac4052df1adb8ae3e7a5f97d",
+          "reason": "采用：伴郎团集体互动与群体中景站位。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；以现场实际流程为准。"
+    },
+    {
+      "id": "A41",
+      "category": "男方拍摄",
+      "title": "新郎与父母互动",
+      "action_level": "纪实优先",
+      "applicable_when": "父母筹备婚礼、迎宾或与新郎整理服装、叮嘱时。",
+      "prompt": "先记录家人准备，再抓整理衣装、交谈、拥抱等真实互动。",
+      "camera": "环境中景、手部动作、双方反应；避免要求长辈重复情绪。",
+      "delivery_check": "父母准备过程与实际发生的亲子互动。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/Udfe2ce2832bf229c877a7cc8.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "Udfe2ce2832bf229c877a7cc8",
+          "reason": "采用：男方父母筹备婚礼的环境纪实；不作为直接亲子互动。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；以现场实际流程为准。"
+    },
+    {
+      "id": "A42",
+      "category": "男方拍摄",
+      "title": "新郎出门与上车",
+      "action_level": "纪实优先",
+      "applicable_when": "出发迎亲、家人送行、走向婚车时。",
+      "prompt": "跟拍实际出发仪式、出门及上车连续动作，不阻断流程。",
+      "camera": "广角交代送行关系，侧面跟拍和车门近景；主机位不断机。",
+      "delivery_check": "出发、走向婚车、上车及家人反应。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/U3a9c94700a8da4e24694368a.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "U3a9c94700a8da4e24694368a",
+          "reason": "采用：男方出发仪式的群体关系与送行全景。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；以现场实际流程为准。"
+    },
+    {
+      "id": "A43",
+      "category": "女方拍摄",
+      "title": "新娘化妆",
+      "action_level": "纪实优先",
+      "applicable_when": "新娘晨间妆发、盘发、佩戴饰品时。",
+      "prompt": "记录化妆师实际操作，先拍过程，再补眼妆、唇妆、头饰及镜中表情。",
+      "camera": "镜前中景、侧逆光近景、手部特写；避免挡住化妆师。",
+      "delivery_check": "环境、实际操作和完成效果。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A44",
+      "category": "女方拍摄",
+      "title": "新娘晨袍与室内单人摆拍",
+      "action_level": "轻引导",
+      "applicable_when": "晨袍或晨间服装造型完成，室内自然光充足时。",
+      "prompt": "窗边坐姿、整理晨袍、自然回望；有宠物或熟悉道具可自然互动。",
+      "camera": "全身与半身、侧脸和手部，结合婚房环境。",
+      "delivery_check": "服装姿态、自然表情、空间关系。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/Ub7c18bfa86d4792dff6391d1.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "Ub7c18bfa86d4792dff6391d1",
+          "reason": "采用：女方晨间室内自然互动与半身构图；服装不限定为正式婚纱。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；以现场实际流程为准。"
+    },
+    {
+      "id": "A45",
+      "category": "女方拍摄",
+      "title": "新娘婚纱单人摆拍",
+      "action_level": "轻引导",
+      "applicable_when": "白纱穿戴完成、造型稳定且流程有空档时。",
+      "prompt": "理裙摆、看镜、自然站定或缓慢行走；注意礼服舒适和安全。",
+      "camera": "全身交代裙型、半身表情、头纱及手部近景。",
+      "delivery_check": "裙型完整、面部清楚、两种以上景别。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A46",
+      "category": "女方拍摄",
+      "title": "新娘秀禾服摆拍",
+      "action_level": "轻引导",
+      "applicable_when": "中式礼服和头饰穿戴完成、接亲前有时间时。",
+      "prompt": "自然坐姿、站姿、整理团扇或头饰，不要求复杂动作。",
+      "camera": "对称或平衡构图、全身、刺绣头饰及手部细节。",
+      "delivery_check": "服装整体、细节与自然表情。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A47",
+      "category": "女方拍摄",
+      "title": "新娘与伴娘互动",
+      "action_level": "纪实优先",
+      "applicable_when": "伴娘到场、晨间合影、帮忙整理或接亲前准备时。",
+      "prompt": "记录真实说笑、整理礼服及姐妹互动，合影可简单引导靠拢。",
+      "camera": "群体全景、双人或小组中景、自然笑容近景。",
+      "delivery_check": "人物关系、完整互动和反应。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A48",
+      "category": "女方拍摄",
+      "title": "新娘与父母互动",
+      "action_level": "纪实优先",
+      "applicable_when": "父母准备婚礼、为新娘整理衣装、交谈或陪伴时。",
+      "prompt": "记录真实亲情，不要求父母重复哭泣；必要时预留安静空间。",
+      "camera": "中景交代双方，细节抓手、拥抱、表情与反打。",
+      "delivery_check": "实际发生的亲子互动、双方反应及准备过程。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A49",
+      "category": "女方拍摄",
+      "title": "新娘出门与告别",
+      "action_level": "纪实优先",
+      "applicable_when": "女方家出发仪式、盖盖头、穿鞋、告别和登车时。",
+      "prompt": "按当地实际礼俗跟拍，优先保证告别与离家完整，不补演。",
+      "camera": "主机位连续记录、侧机位抓家人反应和服饰手部细节。",
+      "delivery_check": "告别、出门及上车过程；有礼俗则完整记录。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/U162396ba89c1f145f3fa6fdf.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "U162396ba89c1f145f3fa6fdf",
+          "reason": "采用：女方出发礼俗的完整人物关系及盖头动作。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；以现场实际流程为准。"
     }
   ],
   "reviewed_release": {
-    "images": 144,
+    "images": 151,
     "core_cards": 26,
-    "additional_cards": 9
+    "additional_cards": 23
   },
   "reference_categories": [
     "环境与场布",
@@ -4860,7 +5105,9 @@ window.ENWAN_DATA = {
     "家庭与亲友",
     "接亲与转场",
     "婚礼仪式",
-    "宴会与庆祝"
+    "宴会与庆祝",
+    "男方拍摄",
+    "女方拍摄"
   ],
   "flow_layout": {
     "mode": "original-groups",
