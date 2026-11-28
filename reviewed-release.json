@@ -4546,9 +4546,9 @@
     "source_key": "W472",
     "sha256": "b038291aa38e4fb8fe1f5f5742d21301d2bfd607539faf01db4801ad12ec8c23",
     "file_size": 89953,
-    "assigned_card_id": "A30",
+    "assigned_card_id": "A43",
     "visual_description": "红金婚服人物的手搭在车内扶手，特写",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「妆造与服饰细节」，借鉴拍摄方式，非限定真实婚礼场景。红金婚服人物的手搭在车内扶手，特写",
+    "match_reason": "用户批量调整至 新娘化妆",
     "match_type": "none",
     "path": "assets/references/reviewed/W472.jpeg",
     "git_blob": "46cf3b18dec1d8c7c7006ca593e3a60f7a8d83c5"

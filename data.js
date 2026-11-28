@@ -3957,8 +3957,7 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W481.jpeg",
         "assets/references/reviewed/U40c9a8da502b501ff1d2929e.jpeg",
         "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg",
-        "assets/references/reviewed/W462.jpeg",
-        "assets/references/reviewed/W472.jpeg"
+        "assets/references/reviewed/W462.jpeg"
       ],
       "image_notes": [
         {
@@ -3976,10 +3975,6 @@ window.ENWAN_DATA = {
         {
           "source": "W462",
           "reason": "用户批量恢复至 妆造与服饰细节"
-        },
-        {
-          "source": "W472",
-          "reason": "用户保留图恢复：按现有画面描述归入「妆造与服饰细节」，借鉴拍摄方式，非限定真实婚礼场景。红金婚服人物的手搭在车内扶手，特写"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5805,7 +5800,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U65614287f93a6b481f07e3e7.jpeg",
         "assets/references/reviewed/Ue9e42612cc5690c3497c20c8.jpeg",
         "assets/references/reviewed/U090da790a4f9589d19c2be2f.jpeg",
-        "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg"
+        "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
+        "assets/references/reviewed/W472.jpeg"
       ],
       "image_notes": [
         {
@@ -5842,6 +5838,10 @@ window.ENWAN_DATA = {
         },
         {
           "source": "U7216217e0e35e49269fe0a87",
+          "reason": "用户批量调整至 新娘化妆"
+        },
+        {
+          "source": "W472",
           "reason": "用户批量调整至 新娘化妆"
         }
       ],
