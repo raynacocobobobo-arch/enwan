@@ -45,8 +45,8 @@ function buildRelease(data, groups, index) {
   function cardOptions(select, includeBlank=false){fillDirectoryTargets(select,includeBlank?"请选择动作卡":null)}
   function mark(){dirty=true;published=buildRelease(data,groups,index);render();status("正在自动保存到 GitHub…");if(busy)return publishChanges();return run(publishChanges)}
   function render(){
-    const c=index.counts;$("counts").textContent=`原稿已审 ${c.reviewed}/1482 · 已发布 ${published.length} · 原稿排除 ${c.excluded} · 待发布 ${c.pending} · 补充及新增 ${c.user_uploads||0} · 动作卡 ${data.cards.length}`;
-    $("publish").hidden=!dirty;$("publish").disabled=busy||!dirty;$("dirty").textContent=dirty?"有未保存的修改 · 自动保存失败时可重试":"已与 GitHub 同步";cardOptions($("upload-card"),true);cardOptions($("card-select"));
+    const c=index.counts,original=published.filter(r=>/^[WR]\d+$/.test(r.source_key)).length,extra=published.length-original;$("counts").textContent=`${dirty?"待保存":"当前仓库"}：${published.length} 张参考图 · ${data.cards.length} 组拍摄内容`;$("audit-counts").textContent=`当前采用：原稿 ${original} 张，补充及新增 ${extra} 张。历史审查：原稿 ${c.reviewed}/1482 张，未采用 ${c.excluded} 张（含已删除），待审核 ${c.pending} 张；补充及新增记录共 ${c.user_uploads||0} 条（含未采用及已删除记录）。`;
+    $("publish").hidden=!dirty;$("publish").disabled=busy||!dirty;$("dirty").textContent=dirty?"有未保存的修改 · 保存失败时可重试":"本地无待保存修改 · 前台发布状态未核验";$("actions").hidden=false;cardOptions($("upload-card"),true);cardOptions($("card-select"));
     $("card-select").value=selectedCard;renderCard();renderImages();renderVisual();renderTasks();renderDirectoryEditor();syncBulk()
   }
   function imageUrl(r){if(localPreviews.has(r.source_key))return localPreviews.get(r.source_key);if(staged.has(r.source_key))return staged.get(r.source_key).url;if(r.path&&new RegExp("^assets/references/reviewed/"+r.source_key+"\\.(jpeg|png|webp|gif)$").test(r.path))return new URL(r.path,location.href).href;return null}
@@ -287,7 +287,7 @@ function buildRelease(data, groups, index) {
   for(const cat of CATS)$("visual-cat").append(opt(cat,cat));
   $("visual-root").onchange=()=>{$("visual-stage").value="";$("visual-group").value="";renderVisual()};$("visual-stage").onchange=()=>{$("visual-group").value="";renderVisual()};$("visual-group").onchange=renderVisual;$("visual-cat").onchange=renderVisual;$("visual-search").oninput=renderVisual;$("visual-filled").onchange=renderVisual;$("visual-new").onclick=openNew;$("show-all-photos").onclick=()=>{showWholeLibrary=true;renderVisual()};
   $("add-image").onclick=()=>run(async()=>{const f=$("upload").files[0],card=$("upload-card").value;if(!f||!card)throw Error("请选择图片和动作卡");await stageImage(f,card,$("description").value.trim(),$("reason").value.trim());$("upload").value="";await mark()});
-  async function publishChanges(){if(!dirty)return;for(const t of data.stages.flatMap(s=>s.items))t.reference_ids=[];validateTasks(data);if(data.cards.some(c=>!c.title?.trim()||!c.prompt?.trim()||!c.camera?.trim()||!CATS.includes(c.category)))throw Error("请填写完整的动作卡");const v=await server("save",{head,data,groups});head=v.head;baseTree=v.baseTree;for(const x of staged.values())URL.revokeObjectURL(x.url);staged.clear();dirty=false;render();status("已自动保存 · "+head.slice(0,8)+" · 网站部署后生效。");$("actions").hidden=false;syncUndo();}
+  async function publishChanges(){if(!dirty)return;for(const t of data.stages.flatMap(s=>s.items))t.reference_ids=[];validateTasks(data);if(data.cards.some(c=>!c.title?.trim()||!c.prompt?.trim()||!c.camera?.trim()||!CATS.includes(c.category)))throw Error("请填写完整的动作卡");const v=await server("save",{head,data,groups});head=v.head;baseTree=v.baseTree;for(const x of staged.values())URL.revokeObjectURL(x.url);staged.clear();dirty=false;render();status("已保存至仓库 · 前台将在网站部署完成后更新。");$("actions").hidden=false;syncUndo();}
   $("publish").onclick=()=>run(publishChanges);
 
   let taskDraft=false,taskSelected="";
