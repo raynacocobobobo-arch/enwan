@@ -88,6 +88,17 @@
     "git_blob": "b866dddcb522bdfef4cda36cb7572e7d3a2873a8"
   },
   {
+    "source_key": "R033",
+    "sha256": "0457712caea21ec307fd2c9c32a6c9f672a49fdd90c45f2e0244b69fce41cf46",
+    "file_size": 154891,
+    "assigned_card_id": "A34",
+    "visual_description": "男子在窗前办公室内站立剪影，品牌字幕",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。男子在窗前办公室内站立剪影，品牌字幕",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R033.jpeg",
+    "git_blob": "2b68698cf61dad077889a15c9a8db9bda743a8a9"
+  },
+  {
     "source_key": "R037",
     "sha256": "03b3797863bead8653af8628df967304ca0a729d2630084ad24e4b0be05a284c",
     "file_size": 204083,
@@ -110,6 +121,17 @@
     "git_blob": "e98a72bec97ff79f073fdc0fc565226016e55214"
   },
   {
+    "source_key": "R047",
+    "sha256": "516f030b1b797ea47fd75204e8e2798a5d6c0e2d1d51349726860534af22ea0d",
+    "file_size": 81623,
+    "assigned_card_id": "A34",
+    "visual_description": "岩壁前戴帽人物仰望",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。岩壁前戴帽人物仰望",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R047.jpeg",
+    "git_blob": "1fefbaae0650a30ebe057df907c6f09d13f4c0e4"
+  },
+  {
     "source_key": "R052",
     "sha256": "10611db5c4e304820cc7c18e86d02e0aa07555c1fdac3844651e6fe107538e27",
     "file_size": 102723,
@@ -119,6 +141,17 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R052.jpeg",
     "git_blob": "12609a1bccda9a22d8befffe43d0bcd0e4ba4a55"
+  },
+  {
+    "source_key": "R057",
+    "sha256": "b2c871f595e6ff19b48e0c322cbae52cd7d0b716872e7527c8e283ec547fe7e0",
+    "file_size": 43406,
+    "assigned_card_id": "A34",
+    "visual_description": "夕阳逆光女子侧身",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。夕阳逆光女子侧身",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R057.jpeg",
+    "git_blob": "2e505c205c44824279f810e6a6e4ec3e0c691354"
   },
   {
     "source_key": "R058",
@@ -187,6 +220,28 @@
     "git_blob": "03cf11d2cdc2a6d33ad153251b41a57ffce7c463"
   },
   {
+    "source_key": "R075",
+    "sha256": "99163caa4aa9ae93f41379dccfaab1518ed08382b7c3c885ebfb388d6972ab98",
+    "file_size": 79807,
+    "assigned_card_id": "A38",
+    "visual_description": "暖色墙前西装男子侧向回头",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。暖色墙前西装男子侧向回头",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R075.jpeg",
+    "git_blob": "25419fe1122933a67b52c55a585975754d8645c3"
+  },
+  {
+    "source_key": "R076",
+    "sha256": "10498992cccfa3c2dea60b1f4477730b922b543a5a7aad467933eb47d23789e1",
+    "file_size": 81151,
+    "assigned_card_id": "A38",
+    "visual_description": "暖色墙前西装男子看镜头",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。暖色墙前西装男子看镜头",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R076.jpeg",
+    "git_blob": "b32f1b354c1d645373d50d99c1baf442f814dce9"
+  },
+  {
     "source_key": "R077",
     "sha256": "f75d63f6c44835c21c98d71da57a88cc54fbd8c69700e4331a21d9a77f2385fd",
     "file_size": 118200,
@@ -196,6 +251,28 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R077.jpeg",
     "git_blob": "18ed9520231bfbd2b2d4aa7c9f6ec1af08c114a7"
+  },
+  {
+    "source_key": "R085",
+    "sha256": "0b8e2174b61cedf348234eaed403785ae7fe03435f45c7fe7bd808fa6dcb9cb4",
+    "file_size": 119034,
+    "assigned_card_id": "A46",
+    "visual_description": "黑背景红衣女子低头半身",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘秀禾服摆拍」，借鉴拍摄方式，非限定真实婚礼场景。黑背景红衣女子低头半身",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R085.jpeg",
+    "git_blob": "fe62bd719d9c2abfc65366f08d74c240a006ac29"
+  },
+  {
+    "source_key": "R086",
+    "sha256": "9b55d89397cf0ac9c07b796bc85bd9f19cedafeb2c1307cc379682304b3f8dec",
+    "file_size": 108362,
+    "assigned_card_id": "A46",
+    "visual_description": "黑背景红衣女子转身看镜头",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘秀禾服摆拍」，借鉴拍摄方式，非限定真实婚礼场景。黑背景红衣女子转身看镜头",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R086.jpeg",
+    "git_blob": "f11cc5567138e79027356ddaabb4fa4bb74cfb15"
   },
   {
     "source_key": "R088",
@@ -209,6 +286,72 @@
     "git_blob": "e2e55d05045cc322239a06f2106d1cfb151bf4d3"
   },
   {
+    "source_key": "R101",
+    "sha256": "4d910d678d702794e14f660446d8c47d7179773845323e4a0d573ec807a25486",
+    "file_size": 74548,
+    "assigned_card_id": "A38",
+    "visual_description": "岩石前男子低头侧身",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。岩石前男子低头侧身",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R101.jpeg",
+    "git_blob": "38cdd4edf9a4cb03bf2bc2ba0ad0439215069aa2"
+  },
+  {
+    "source_key": "R102",
+    "sha256": "a6088fd035414328e441fed954b27a597d0a253702439b69c0cc44a7415b2677",
+    "file_size": 86430,
+    "assigned_card_id": "A38",
+    "visual_description": "岩石前男子抬头侧身",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。岩石前男子抬头侧身",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R102.jpeg",
+    "git_blob": "435abe696abf1e459ae677036c8ff8f95be733dd"
+  },
+  {
+    "source_key": "R103",
+    "sha256": "305fd826cd1dbb95dae1caed4acacdce7dc3ff94a89dd8f8aec81aab890be512",
+    "file_size": 56718,
+    "assigned_card_id": "A38",
+    "visual_description": "高架前男子逆光正面",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。高架前男子逆光正面",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R103.jpeg",
+    "git_blob": "54492466ead7594eaf2ee3f1bb41dc81037268d6"
+  },
+  {
+    "source_key": "R104",
+    "sha256": "2c67a606304cb6ae18322ce5e4fa90ab23231a00a5b367256db0acdbba167248",
+    "file_size": 57926,
+    "assigned_card_id": "A38",
+    "visual_description": "高架前男子逆光及字幕",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。高架前男子逆光及字幕",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R104.jpeg",
+    "git_blob": "e2029a3afe3cd5a755ca39125a7d3721b7c9fd02"
+  },
+  {
+    "source_key": "R126",
+    "sha256": "18ae7a3712d6785bed63a58e3b0777572da494bf42cb605d496171e326f3b2f5",
+    "file_size": 210936,
+    "assigned_card_id": "A34",
+    "visual_description": "绿树与石桥中男子站立远景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。绿树与石桥中男子站立远景",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/R126.jpeg",
+    "git_blob": "6ff80f1face6a9ee2525cbd26e98764dd0f3a95a"
+  },
+  {
+    "source_key": "R127",
+    "sha256": "065bbb04957e4f31f4d6ccec14d36704eb59ea9189be7eec5ec62206700179e3",
+    "file_size": 74646,
+    "assigned_card_id": "A34",
+    "visual_description": "湖边戴眼镜男子侧脸",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。湖边戴眼镜男子侧脸",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R127.jpeg",
+    "git_blob": "a526ab302ae4fc45a1bde48daf8561df905ca4e1"
+  },
+  {
     "source_key": "R129",
     "sha256": "ba756fef298bbb3bb1e95dc1070924703c201463e79b09c34e8c2dfa58722e61",
     "file_size": 99695,
@@ -218,6 +361,17 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R129.jpeg",
     "git_blob": "7dd36c931e1eeec6024be9ae0228c7a719208d3c"
+  },
+  {
+    "source_key": "R135",
+    "sha256": "ec33b8fd60f6d6c57284e081ddaa8bf40ee3763c8e5405a54b50e04da6d72380",
+    "file_size": 138420,
+    "assigned_card_id": "A34",
+    "visual_description": "树下男子扶石栏",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。树下男子扶石栏",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R135.jpeg",
+    "git_blob": "775fc9a160fb2adcea694c7691b2c52b0f81c7db"
   },
   {
     "source_key": "R136",
@@ -242,6 +396,39 @@
     "git_blob": "b7d6f2b4c04df0b6d5c5d440a51e4dcaf41c9c05"
   },
   {
+    "source_key": "R168",
+    "sha256": "d1ca470c64341483d549f0d8c013d6994c6084695361d3ff5c355164bf538860",
+    "file_size": 229627,
+    "assigned_card_id": "A34",
+    "visual_description": "林中男子低头",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子低头",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R168.jpeg",
+    "git_blob": "46680e2a0e3f7acafd150449f85a429b101f9514"
+  },
+  {
+    "source_key": "R169",
+    "sha256": "3739204e94d6119dd181c703eeff2a34d56ccf5ecb920f9780a1894e84895f15",
+    "file_size": 233520,
+    "assigned_card_id": "A34",
+    "visual_description": "林中男子仰头",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子仰头",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R169.jpeg",
+    "git_blob": "edf1fcd14a72de73a77e4169fc443896685f90a7"
+  },
+  {
+    "source_key": "R171",
+    "sha256": "c436a7372257757a009c3010b7aabaa9ece84bb66a9061c50b49799e592b4e5e",
+    "file_size": 261179,
+    "assigned_card_id": "A34",
+    "visual_description": "男子背影带专业字样",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。男子背影带专业字样",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R171.png",
+    "git_blob": "d32d5c7cedc870152f4ddcd144f31cf170d16943"
+  },
+  {
     "source_key": "R178",
     "sha256": "b43a89e4b28b6aef54a9e115095d6e17fb66e77bc226c460371306494d1b7747",
     "file_size": 89646,
@@ -251,6 +438,50 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R178.jpeg",
     "git_blob": "481393cdf8464652370e553633e4afa7ac2bed31"
+  },
+  {
+    "source_key": "R184",
+    "sha256": "75f219965c4af5d92e695d9329db4efd51727b9c5d59234b0cda90872e8d9277",
+    "file_size": 89639,
+    "assigned_card_id": "A34",
+    "visual_description": "树前长辈正面半身",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。树前长辈正面半身",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R184.jpeg",
+    "git_blob": "3f756059e0b6b78263338d740395691ee649590b"
+  },
+  {
+    "source_key": "R185",
+    "sha256": "87e4fca15a115e3f965bb312fa5208644ee5845f3412c4dd580e5311b7c3037b",
+    "file_size": 75445,
+    "assigned_card_id": "A62",
+    "visual_description": "绿色散景与衣服边缘",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。绿色散景与衣服边缘",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R185.jpeg",
+    "git_blob": "abc4b53afeefbb3f04011069aa06ebba4189f53e"
+  },
+  {
+    "source_key": "R225",
+    "sha256": "0a7653554edaa9e9ad3b0a7d78d63b8e09b528ce134af9dc6f99a60a76af03dc",
+    "file_size": 88757,
+    "assigned_card_id": "A34",
+    "visual_description": "仰拍红柱与男子举手",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。仰拍红柱与男子举手",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R225.jpeg",
+    "git_blob": "e0c39ef718097260dd148ee67a772f9a70eca1b7"
+  },
+  {
+    "source_key": "R226",
+    "sha256": "029a3026995a2da4f07a24070a7a3a6c056c4f2228304b63a5edbe734f447e09",
+    "file_size": 27089,
+    "assigned_card_id": "A62",
+    "visual_description": "暗场狭窄亮缝",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。暗场狭窄亮缝",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R226.jpeg",
+    "git_blob": "9975803045331b061750c68910d62265ee3380a0"
   },
   {
     "source_key": "R245",
@@ -286,6 +517,17 @@
     "git_blob": "9c05ea25b9632b6586dd78a2323018a2c5579a88"
   },
   {
+    "source_key": "R309",
+    "sha256": "43894ac2b34a321ee61f90254f908144c3149b9c45209afd4b5792cc119c6fba",
+    "file_size": 128376,
+    "assigned_card_id": "A34",
+    "visual_description": "草地前景虚实与远处人影",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。草地前景虚实与远处人影",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R309.jpeg",
+    "git_blob": "1021ed07d134fcdf4d95024d904a220e71f4e29b"
+  },
+  {
     "source_key": "R311",
     "sha256": "30dc1c4f22046ae75559bd4bade670ea4ece03c9fc1bd4ccda7294f5980a885b",
     "file_size": 110368,
@@ -295,6 +537,28 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R311.jpeg",
     "git_blob": "a4276a2a2ee07343220ee214c4953b60f7b81137"
+  },
+  {
+    "source_key": "R320",
+    "sha256": "3d86422b2237e4d636c1f1736d5dc5bfd9ad0773c2a5fb6d17135f6bd242fb16",
+    "file_size": 65013,
+    "assigned_card_id": "A34",
+    "visual_description": "暗色建筑孔洞远处人物",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。暗色建筑孔洞远处人物",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R320.jpeg",
+    "git_blob": "080189243f581c09417d731239ac9c33a21e6a0b"
+  },
+  {
+    "source_key": "R321",
+    "sha256": "f02628ec5453324bb69233edda2d1cf639bd37291c4da971ba0c51abdbc0dc2c",
+    "file_size": 102779,
+    "assigned_card_id": "A34",
+    "visual_description": "斜俯拍弧形台阶上人物",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。斜俯拍弧形台阶上人物",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R321.jpeg",
+    "git_blob": "04b6c4422e79e377e0c77ea3b10bb279e9030d22"
   },
   {
     "source_key": "R322",
@@ -319,6 +583,50 @@
     "git_blob": "3412677ffb31a10058eae6b5717b0a8c16baa16a"
   },
   {
+    "source_key": "R349",
+    "sha256": "e49a9b21d6b7f5708c328c261e79c10cf4e89de7ddc23d5b558b372b160448c4",
+    "file_size": 212243,
+    "assigned_card_id": "A34",
+    "visual_description": "长衣男子仰视树与屋檐",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。长衣男子仰视树与屋檐",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R349.jpeg",
+    "git_blob": "04e66696240c1c4a829ce5f700869da976616f05"
+  },
+  {
+    "source_key": "R350",
+    "sha256": "ad25c48fb3fc53fc7e267fbc8afd52525ee78b00e6b73838489007168721abc6",
+    "file_size": 132283,
+    "assigned_card_id": "A34",
+    "visual_description": "戴眼镜男性眼部超近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性眼部超近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R350.jpeg",
+    "git_blob": "55433a2507d897ba0aa95110c43f37655ca1abcf"
+  },
+  {
+    "source_key": "R351",
+    "sha256": "f6f5727f2b4bd151fc07bc0431ab621c5f637f6d54375a18f8ffcc31e24a8ac8",
+    "file_size": 137871,
+    "assigned_card_id": "A34",
+    "visual_description": "戴眼镜男性抬眼",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性抬眼",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R351.jpeg",
+    "git_blob": "894b1e6f1592530d22098dadaf9a982646bda425"
+  },
+  {
+    "source_key": "R352",
+    "sha256": "8826472a8b1d3e8d61bf8e5b34243ec6fc0ed2ce81c7a1c58b4292f985a3fc40",
+    "file_size": 144300,
+    "assigned_card_id": "A65",
+    "visual_description": "手触摸旧木门",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。手触摸旧木门",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R352.jpeg",
+    "git_blob": "b1b4e4c429908667e8243e480fa7703335eb7d50"
+  },
+  {
     "source_key": "R353",
     "sha256": "e0cea4b84a9a289a9e5a12926fa3276427655c0874e693a068de1169a871f979",
     "file_size": 266643,
@@ -328,6 +636,50 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R353.jpeg",
     "git_blob": "bf94c384db22e8fe31119abd8b0670dcb8f2d67f"
+  },
+  {
+    "source_key": "R373",
+    "sha256": "aba3011723a13f8c1a7a7f294ceeb341596234f142fa9c4ebad36878df1f0298",
+    "file_size": 200578,
+    "assigned_card_id": "A64",
+    "visual_description": "绿色手机广告文字",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。绿色手机广告文字",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R373.jpeg",
+    "git_blob": "09edf0e1a78def42b50f3996b714255486c94042"
+  },
+  {
+    "source_key": "R374",
+    "sha256": "df7a91bb6200c3e94314a0a679671c43e39d65d33b986bbf7784e75d92c76487",
+    "file_size": 196906,
+    "assigned_card_id": "A52",
+    "visual_description": "手机镜头及机身",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。手机镜头及机身",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R374.jpeg",
+    "git_blob": "54de7dda43e8b9e549d2a3da0d8f73eb77c4e61b"
+  },
+  {
+    "source_key": "R375",
+    "sha256": "e9b2c484b78b1f6e07a9eb774f85836846f9087c6e52c08d7b1f9ff32f16c7cd",
+    "file_size": 152331,
+    "assigned_card_id": "A52",
+    "visual_description": "白色厨电及绿植前景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。白色厨电及绿植前景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R375.jpeg",
+    "git_blob": "3d192c156b8035a62236ada2784bf22700ff148c"
+  },
+  {
+    "source_key": "R376",
+    "sha256": "233a6c5b77b806a08fddaccecd136dea398bc4d949169b74bb5b78158942ce20",
+    "file_size": 117293,
+    "assigned_card_id": "A26",
+    "visual_description": "摄影展转角及墙面照片",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。摄影展转角及墙面照片",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R376.jpeg",
+    "git_blob": "c72ffdadf8448c5594da3ec60cd56bfc21728eed"
   },
   {
     "source_key": "R377",
@@ -341,6 +693,149 @@
     "git_blob": "0641087d58937364fb440dee1a09ef54be27596b"
   },
   {
+    "source_key": "R378",
+    "sha256": "70aed006fa35f9a85b9e8ff7ea0af8d841a99fada2919e1ff2bf7780b462bf99",
+    "file_size": 116288,
+    "assigned_card_id": "A26",
+    "visual_description": "狭长摄影展廊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。狭长摄影展廊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R378.jpeg",
+    "git_blob": "e2535ac92c34dd7402e00bf7eaa810b6ca127112"
+  },
+  {
+    "source_key": "R379",
+    "sha256": "5ad5a809c71cf957187f26d79d82509cd9c705e33dc894f7d06dbef3302e0513",
+    "file_size": 186580,
+    "assigned_card_id": "A64",
+    "visual_description": "户外手机人物广告屏",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。户外手机人物广告屏",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R379.jpeg",
+    "git_blob": "2226674ed564cb915f254a075796f26616ccb1de"
+  },
+  {
+    "source_key": "R380",
+    "sha256": "46a724eab2109d752b73cd47abad23c9170cbcf785bda09d05a1b3b8d6ee62bb",
+    "file_size": 196272,
+    "assigned_card_id": "A64",
+    "visual_description": "广告屏人物及前景虚物",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。广告屏人物及前景虚物",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R380.jpeg",
+    "git_blob": "d65c8a5e20a0c550f9d2c9182c75b877595451f0"
+  },
+  {
+    "source_key": "R381",
+    "sha256": "274de118461de45e9155152bada583df8d5e511285f623d167179c20e6e12c00",
+    "file_size": 144943,
+    "assigned_card_id": "A64",
+    "visual_description": "手机型号户外广告屏",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。手机型号户外广告屏",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R381.jpeg",
+    "git_blob": "72d46f4cd4655313ea5cb14a015ad1c6c1da1d01"
+  },
+  {
+    "source_key": "R382",
+    "sha256": "c51a8836d45caf823af41473f5d55c0e826a8cad03a9bd74a32fcecdeeb85b08",
+    "file_size": 177709,
+    "assigned_card_id": "A64",
+    "visual_description": "横向手机广告屏",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。横向手机广告屏",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R382.jpeg",
+    "git_blob": "31341b9c4b1e458654b007c3b1ac522b24d044d7"
+  },
+  {
+    "source_key": "R383",
+    "sha256": "d57959c09a64b01ccc3deac7b0802118256c57273bd5bb00f48956c4901fc6a3",
+    "file_size": 161805,
+    "assigned_card_id": "A63",
+    "visual_description": "传统楼阁与红灯笼框景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。传统楼阁与红灯笼框景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R383.jpeg",
+    "git_blob": "1ac84aac503124494eec6d6ea07139225c1694cf"
+  },
+  {
+    "source_key": "R384",
+    "sha256": "8681a645f4c76a3a288ddcd1062f383987d0434f3a522f197de4cef7e6646ffe",
+    "file_size": 156600,
+    "assigned_card_id": "A63",
+    "visual_description": "楼阁与红灯笼相邻帧",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。楼阁与红灯笼相邻帧",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R384.jpeg",
+    "git_blob": "f41faeba82c57e14123bccba5e5a23eda4e008a3"
+  },
+  {
+    "source_key": "R385",
+    "sha256": "4e8fadf7f8aeef1a23f37f756c23b1e86803171e0dfc4c08ae605424636a5881",
+    "file_size": 116152,
+    "assigned_card_id": "A64",
+    "visual_description": "电吹风广告牌与绿植",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电吹风广告牌与绿植",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R385.jpeg",
+    "git_blob": "442c71fae2993905d7ff09ec8ad001a729b6c7c1"
+  },
+  {
+    "source_key": "R386",
+    "sha256": "36ae2d897b7d422965ed4c9d041f26d020bc190b5b370e008a348f3b5f7ebd5a",
+    "file_size": 113438,
+    "assigned_card_id": "A64",
+    "visual_description": "电吹风广告牌近似构图",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电吹风广告牌近似构图",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R386.jpeg",
+    "git_blob": "0cb3d662492792235e90ebc6541b0d653cf9e5bb"
+  },
+  {
+    "source_key": "R387",
+    "sha256": "d84ffa85f3ec39a7808d8aa9eb157697857ce1acaa829d19e1ad4f84202f9962",
+    "file_size": 55493,
+    "assigned_card_id": "A63",
+    "visual_description": "建筑檐口三角形天空",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。建筑檐口三角形天空",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R387.jpeg",
+    "git_blob": "a09e4fe98572d1a1f7d5e1e0365849b864153247"
+  },
+  {
+    "source_key": "R388",
+    "sha256": "7ba118802dcc4e2f3a7e03bb004cb66b4b092a114b7ec27ab3a30f23ca762968",
+    "file_size": 45985,
+    "assigned_card_id": "A62",
+    "visual_description": "太阳与建筑屋檐",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。太阳与建筑屋檐",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R388.jpeg",
+    "git_blob": "a6b00ca408aa8d0e3e5710ffb295cf3b04ab5dcb"
+  },
+  {
+    "source_key": "R389",
+    "sha256": "3c59b5f5fe0ec3e17d08db7e5dca9118ebba306f2b166e262503d36360c6c89d",
+    "file_size": 257655,
+    "assigned_card_id": "A63",
+    "visual_description": "玻璃建筑仰视",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。玻璃建筑仰视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R389.jpeg",
+    "git_blob": "d2fde346aaf684b5a5d3215e1c9921198552d3fe"
+  },
+  {
+    "source_key": "R390",
+    "sha256": "ed9ba73612d1f1618bf22d5ff365fd70faa2f4a2244d3ad5abf8d9d489ae172e",
+    "file_size": 332765,
+    "assigned_card_id": "A63",
+    "visual_description": "两座玻璃建筑仰视",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。两座玻璃建筑仰视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R390.jpeg",
+    "git_blob": "3dbed61b850255ff40c7baed8dcefb6484ef1d1a"
+  },
+  {
     "source_key": "R391",
     "sha256": "3a8a25d0eea54df5e9dc2b496e29586ad9a005b2c094562c39fc7983d6d48b1e",
     "file_size": 148553,
@@ -350,6 +845,622 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/R391.jpeg",
     "git_blob": "42573f4cc6bb70f39a2778330c6a3a5035d6fb02"
+  },
+  {
+    "source_key": "R392",
+    "sha256": "d219d3409b2f27469682dab65b28f1441dded130ae1d042fe888142770f72848",
+    "file_size": 169173,
+    "assigned_card_id": "A63",
+    "visual_description": "拱门内白塔较近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。拱门内白塔较近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R392.jpeg",
+    "git_blob": "2672499cea5cebec6ae1cd1d68e8721a578e71b6"
+  },
+  {
+    "source_key": "R393",
+    "sha256": "a008d54c6c657046c09b5a6ebd71e188c8f19db960fc4be33f38cf4a7097e5b5",
+    "file_size": 192522,
+    "assigned_card_id": "A63",
+    "visual_description": "地铁车厢中轴运动模糊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢中轴运动模糊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R393.jpeg",
+    "git_blob": "cb78d150c3a59524c3dd1cac800e9f55517a323e"
+  },
+  {
+    "source_key": "R394",
+    "sha256": "76e42024fd74960283e7a12e9d3997eeb357c5ab536469c2b19346362b33cb92",
+    "file_size": 208200,
+    "assigned_card_id": "A63",
+    "visual_description": "地铁车厢内乘客",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢内乘客",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R394.jpeg",
+    "git_blob": "db1f25528087e9fca48336c7f748a6a06338793e"
+  },
+  {
+    "source_key": "R395",
+    "sha256": "b7a12e65435fe7b5d31b1740dfd563ad516276d85fa000ce116774153a75d95a",
+    "file_size": 173611,
+    "assigned_card_id": "A63",
+    "visual_description": "车厢中轴快速模糊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。车厢中轴快速模糊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R395.jpeg",
+    "git_blob": "dee5cdda0ec4823ed4428eccf8f12451fc7173c1"
+  },
+  {
+    "source_key": "R396",
+    "sha256": "4c9b5ff4665f7ec1a4b4ea0a856e9a5d3250976066f90a1187940ec6439a2ecb",
+    "file_size": 565726,
+    "assigned_card_id": "A63",
+    "visual_description": "商业街道纵深与行人",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。商业街道纵深与行人",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R396.png",
+    "git_blob": "15b187cde97ceaa902eeb35d0695354b0b99fd9f"
+  },
+  {
+    "source_key": "R397",
+    "sha256": "462670383b12c0cb44536034aa6a0c4522e589095a14637bc7b86370bd9d704e",
+    "file_size": 581033,
+    "assigned_card_id": "A63",
+    "visual_description": "街道同机位行人",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。街道同机位行人",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R397.png",
+    "git_blob": "785a9b4054b95e4e6540ad3af39e068283d46a70"
+  },
+  {
+    "source_key": "R398",
+    "sha256": "94c6752134adc3a506235a4a15cd2515b388b7ce2e9d3845e4949195c928168d",
+    "file_size": 173690,
+    "assigned_card_id": "A62",
+    "visual_description": "窄巷快速前进模糊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。窄巷快速前进模糊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R398.jpeg",
+    "git_blob": "718d6e3c7cde04612602b3b7623d8f7472ca47a7"
+  },
+  {
+    "source_key": "R399",
+    "sha256": "5767ba4acab0411e4edd02659b93a3829dff61ad05204a3a146dcca0b4a1bb25",
+    "file_size": 134217,
+    "assigned_card_id": "A62",
+    "visual_description": "门洞前进模糊画面",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。门洞前进模糊画面",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R399.jpeg",
+    "git_blob": "bf86a43b7f7e27b736c461865846beecab1c27f0"
+  },
+  {
+    "source_key": "R402",
+    "sha256": "78cff4b90c97f9b1fdb33e7c3cd5a62a7b4072ebd2400e81a18e73fe3f8443b8",
+    "file_size": 306555,
+    "assigned_card_id": "A64",
+    "visual_description": "蓝色体育品牌展厅",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。蓝色体育品牌展厅",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R402.jpeg",
+    "git_blob": "08a18f138c091d1d3b4b1821ca17bd296aaa029c"
+  },
+  {
+    "source_key": "R403",
+    "sha256": "9eb8a09f105ee5c3e34f44acfd6db2fa30086dbda13cd9d0e77b911523578cde",
+    "file_size": 297575,
+    "assigned_card_id": "A64",
+    "visual_description": "蓝色展厅拐角",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。蓝色展厅拐角",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R403.jpeg",
+    "git_blob": "24346f69a65fd9c56a93d945b619b5b33fe81997"
+  },
+  {
+    "source_key": "R404",
+    "sha256": "7e0e678b2df5d3dbe5e0a410e630876b059b919c8573907ef79acbbc1a5bb9ae",
+    "file_size": 69499,
+    "assigned_card_id": "A64",
+    "visual_description": "红底汽车发布会标题",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。红底汽车发布会标题",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R404.jpeg",
+    "git_blob": "4eeedf2c99b1c7c1bc1714c7e3cd2f1ac04ddc38"
+  },
+  {
+    "source_key": "R405",
+    "sha256": "ed027593b3a1d6fae10779838b22fef15fcc3475aaa440e38678273db9a52fa3",
+    "file_size": 51415,
+    "assigned_card_id": "A64",
+    "visual_description": "红底汽车品牌标识",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。红底汽车品牌标识",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R405.jpeg",
+    "git_blob": "56ee115353a0cbf38ef7cb6c52af678f8aa400a7"
+  },
+  {
+    "source_key": "R406",
+    "sha256": "494d2bb74b1d8826f99765043099d8f13faf0b5ba04e9d7085aa001fb8e88605",
+    "file_size": 354004,
+    "assigned_card_id": "A64",
+    "visual_description": "电竞队员群像广告墙",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电竞队员群像广告墙",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R406.jpeg",
+    "git_blob": "4aaa798f7c135760e8968d723fcab1fba4e00503"
+  },
+  {
+    "source_key": "R407",
+    "sha256": "3336173d8310234a29b85f609de8b91faa62048d08c9ddb089aa41f724c129a8",
+    "file_size": 324670,
+    "assigned_card_id": "A64",
+    "visual_description": "电竞队员广告墙近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电竞队员广告墙近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R407.jpeg",
+    "git_blob": "263b3a1bf09d2499e26151d42a1572e1bd1e41b0"
+  },
+  {
+    "source_key": "R408",
+    "sha256": "2d437f9f32022eab8c1286449440bd6034f089095e1bbe33238bc4bc5bea895d",
+    "file_size": 504031,
+    "assigned_card_id": "A52",
+    "visual_description": "电动车与品牌展板",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车与品牌展板",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R408.jpeg",
+    "git_blob": "310f502e55bb50c6c818b1a1813387a801abca35"
+  },
+  {
+    "source_key": "R409",
+    "sha256": "ffe75bce7b68f2b2e573294daac761995a1f696a73fc6b72afef66c17d78138d",
+    "file_size": 484713,
+    "assigned_card_id": "A52",
+    "visual_description": "电动车正侧面展板",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车正侧面展板",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R409.jpeg",
+    "git_blob": "33cbc9a4e2b3a0bbe6c3a35cf0ca62c5108ca40b"
+  },
+  {
+    "source_key": "R410",
+    "sha256": "ecd22ab1c50e72fff2ae7a1ea772bb88a108db91784bd08e6a50a6a17026d0a0",
+    "file_size": 118947,
+    "assigned_card_id": "A64",
+    "visual_description": "蓝天下品牌方向路牌",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。蓝天下品牌方向路牌",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R410.jpeg",
+    "git_blob": "29125b9a576b93321e539b007665053ac26766d6"
+  },
+  {
+    "source_key": "R411",
+    "sha256": "f45b6396cec8dd488675576e46478b6b928ab804873a361f0eb7d835d6b1ba6c",
+    "file_size": 182634,
+    "assigned_card_id": "A64",
+    "visual_description": "品牌户外活动场地全景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。品牌户外活动场地全景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R411.jpeg",
+    "git_blob": "3a56f37df03dcf642b2e85fcc7a86399e4fdc77c"
+  },
+  {
+    "source_key": "R412",
+    "sha256": "ecc6aa364152dd0d4dc55c0e6a2a19263d6de161b1f1ebcc9584b668d689bb83",
+    "file_size": 193035,
+    "assigned_card_id": "A63",
+    "visual_description": "城市高层楼群仰拍",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。城市高层楼群仰拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R412.jpeg",
+    "git_blob": "6679d33cf24546c26d487ebb919b0d77c0ed072e"
+  },
+  {
+    "source_key": "R413",
+    "sha256": "1cef583f1bc215916cdb5a2de0fb57d092917cb3f075c4dd15a885cbae0d1364",
+    "file_size": 200807,
+    "assigned_card_id": "A63",
+    "visual_description": "高层楼群相邻帧",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高层楼群相邻帧",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R413.jpeg",
+    "git_blob": "fcbefa9e56405d775c882ae72e3b576df8678540"
+  },
+  {
+    "source_key": "R414",
+    "sha256": "5f81d82f9e9807d163e79e0084bfc718d97f04316a65eb5a51fcc7ad4b0419b9",
+    "file_size": 226650,
+    "assigned_card_id": "A63",
+    "visual_description": "超广角仰拍商务高楼",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。超广角仰拍商务高楼",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R414.jpeg",
+    "git_blob": "8a6bb20fe92db51106f2b3d9272c9fc7a3ff85e2"
+  },
+  {
+    "source_key": "R415",
+    "sha256": "efb32313bf6c59cee0387b19758e7c4ef39e1d43156477ac269e95db22196354",
+    "file_size": 232268,
+    "assigned_card_id": "A63",
+    "visual_description": "高楼仰角同构图",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高楼仰角同构图",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R415.jpeg",
+    "git_blob": "e8ce08d22f8a7399dbb81df287436a34c8a2c1f2"
+  },
+  {
+    "source_key": "R416",
+    "sha256": "3814aa62db718c6eb02d0bc77a3650c4cd0cf7963750a9f1676c9ccad631a823",
+    "file_size": 166124,
+    "assigned_card_id": "A64",
+    "visual_description": "商场中式品牌门头",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。商场中式品牌门头",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R416.jpeg",
+    "git_blob": "9ecc34c5a12e9465717a86f07f962812009c5973"
+  },
+  {
+    "source_key": "R417",
+    "sha256": "a271e780d993a96a76cf2a1fc9d0594fce213e1d431cba6ff2bd0d1efdb4fa1b",
+    "file_size": 171498,
+    "assigned_card_id": "A64",
+    "visual_description": "商场品牌装置完整远景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。商场品牌装置完整远景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R417.jpeg",
+    "git_blob": "bc49050084b9266e2ea7e1adc7c9491dda3306a8"
+  },
+  {
+    "source_key": "R418",
+    "sha256": "487bf8fd7b6b5597b0a1b9a6387555aa9ee3046944c8941a5770a63a509767d0",
+    "file_size": 187830,
+    "assigned_card_id": "A63",
+    "visual_description": "工业建筑与阳光",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑与阳光",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R418.jpeg",
+    "git_blob": "e73a4d2ca5594bcee8485d1ff6b4dd1f79ee5ab2"
+  },
+  {
+    "source_key": "R419",
+    "sha256": "790264e37079e7ba9c85a21ab9c82fc0719dcb6675e1a547f550f3df8f398d46",
+    "file_size": 186806,
+    "assigned_card_id": "A63",
+    "visual_description": "工业建筑同一逆光帧",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑同一逆光帧",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R419.jpeg",
+    "git_blob": "233393b6e08149727e24d7ab4d2166bcfee6d841"
+  },
+  {
+    "source_key": "R420",
+    "sha256": "ca372c67cd0f8a97b472f0a09d37c094f8b50b024f77a88347fb1f2d5ae2c4b3",
+    "file_size": 239516,
+    "assigned_card_id": "A64",
+    "visual_description": "街道路牌低角度",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。街道路牌低角度",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R420.jpeg",
+    "git_blob": "041b55f75b6e8249c8e75d9350927bf5b4d378a4"
+  },
+  {
+    "source_key": "R421",
+    "sha256": "8821c9b6c1123dcc4b595a47ba30ba6edc4e8ec44b8bed58f1a44e4d11861e4a",
+    "file_size": 234056,
+    "assigned_card_id": "A64",
+    "visual_description": "街道路牌相邻帧",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。街道路牌相邻帧",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R421.jpeg",
+    "git_blob": "b3aacd38ee916514f34e7e425f30f922be22ac99"
+  },
+  {
+    "source_key": "R422",
+    "sha256": "29a1ff1d9509c57d4eb6473838fb07132f209a03668c355e0b945883c24255f3",
+    "file_size": 86069,
+    "assigned_card_id": "A64",
+    "visual_description": "品牌路牌与天空",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。品牌路牌与天空",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R422.jpeg",
+    "git_blob": "3dcfd8e8d3b6b22d7ec5f53c9fff5cb951d4546c"
+  },
+  {
+    "source_key": "R423",
+    "sha256": "cf9af41a9f4660ce24a6e00fbb8829cb4b8a992d399e35512df57cbd66d8924e",
+    "file_size": 105726,
+    "assigned_card_id": "A64",
+    "visual_description": "品牌路牌另一个角度",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。品牌路牌另一个角度",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R423.jpeg",
+    "git_blob": "0723a57cf6f7fb2174861fb4966cf1c88e9857b4"
+  },
+  {
+    "source_key": "R424",
+    "sha256": "9a94e7b73c4540948bac7285c1afea45b5c0a06afa4d6762f821b3776a674d95",
+    "file_size": 268236,
+    "assigned_card_id": "A65",
+    "visual_description": "木雕工具与木屑俯拍",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具与木屑俯拍",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R424.jpeg",
+    "git_blob": "e0d0f89bbcadbe3ebfa8f83246c26b18200d0d3b"
+  },
+  {
+    "source_key": "R425",
+    "sha256": "140833f6c18265825e183d241ba18353b2e39d7ab3f4c2bc6b58a8bad51eaf5b",
+    "file_size": 261381,
+    "assigned_card_id": "A65",
+    "visual_description": "木雕工具同构图",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具同构图",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R425.jpeg",
+    "git_blob": "63286f21fe7219cd60b32381220f1053f448ebd3"
+  },
+  {
+    "source_key": "R426",
+    "sha256": "17e843afc08761b41617b226b02599f10719f28ddc36409eac573c2710abe05b",
+    "file_size": 230163,
+    "assigned_card_id": "A65",
+    "visual_description": "工匠侧脸与鸟形装饰",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠侧脸与鸟形装饰",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R426.jpeg",
+    "git_blob": "1a4dadbdcc714eef23d97f0cd39ee130642c19e9"
+  },
+  {
+    "source_key": "R427",
+    "sha256": "7e5a70829c0c0cfd136079774ffb0ed0b16f53bbae9da08d88686389384a959a",
+    "file_size": 240464,
+    "assigned_card_id": "A65",
+    "visual_description": "工匠举手触摸鸟形装饰",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠举手触摸鸟形装饰",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R427.jpeg",
+    "git_blob": "e7bcedf29b690399092021db6cf5b9522276b1a4"
+  },
+  {
+    "source_key": "R428",
+    "sha256": "9f45dda6bdd746a3d24b2acb65715061fd087cecbbb380fe4e9a2fa6bd4e6192",
+    "file_size": 272071,
+    "assigned_card_id": "A52",
+    "visual_description": "鸟形木质装饰近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。鸟形木质装饰近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R428.jpeg",
+    "git_blob": "3c8afdfd1eab089ace96eba83d390a4bdf9c1c05"
+  },
+  {
+    "source_key": "R429",
+    "sha256": "bc383d01b2b74b5f7360c0541fc1841221fc8aca1ca5c82b70278532a18ca7f6",
+    "file_size": 272357,
+    "assigned_card_id": "A52",
+    "visual_description": "鸟形装饰相邻帧",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。鸟形装饰相邻帧",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R429.jpeg",
+    "git_blob": "aee0a0732a66bfb5ce4b7b030ea1f17691d5b592"
+  },
+  {
+    "source_key": "R430",
+    "sha256": "8a528052e0c4199a2aeb15971e78c10ae063d34adce55c4a3ea495f8e134bd9a",
+    "file_size": 275145,
+    "assigned_card_id": "A65",
+    "visual_description": "工匠站在庭院装饰树旁",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠站在庭院装饰树旁",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R430.jpeg",
+    "git_blob": "58ef506c420d46c52bd9fb807e3dcfa70c5c4620"
+  },
+  {
+    "source_key": "R431",
+    "sha256": "6ba2890d2c974fd427688e1ae5fec7932c5ad7365d76d3957f01b9753a570e57",
+    "file_size": 224171,
+    "assigned_card_id": "A65",
+    "visual_description": "工匠背影及装饰树",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背影及装饰树",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R431.jpeg",
+    "git_blob": "1682d3df6227f7464f86475bd186d5d68a601907"
+  },
+  {
+    "source_key": "R432",
+    "sha256": "ab30e75fe5934d7577d99b2709cfc436a0bb1da40068b57807d569eb2d7cc6d8",
+    "file_size": 409038,
+    "assigned_card_id": "A64",
+    "visual_description": "科技品牌展台全景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。科技品牌展台全景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R432.jpeg",
+    "git_blob": "7f8d402cf8d1332741ef177bc40de9fe50b85cba"
+  },
+  {
+    "source_key": "R433",
+    "sha256": "1eb58e97c3443544d8ea2d14c017b00ec6bc058c4d5ece74090de067151cde1c",
+    "file_size": 287389,
+    "assigned_card_id": "A64",
+    "visual_description": "科技展台相邻全景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。科技展台相邻全景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R433.jpeg",
+    "git_blob": "cf7978ae480d4a7fe08c83d3a44445a88620d6c9"
+  },
+  {
+    "source_key": "R434",
+    "sha256": "62e01596996c0b14dd5b4c0640e9438ed74169e42ba437944e4943c4c77597cd",
+    "file_size": 339387,
+    "assigned_card_id": "A64",
+    "visual_description": "倾斜品牌户外展牌",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。倾斜品牌户外展牌",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R434.jpeg",
+    "git_blob": "e567614617735f91fc8bf38df5f1d1744986a752"
+  },
+  {
+    "source_key": "R435",
+    "sha256": "f2fa2ea7044e08fc1ef158320a68ca8a10b8bb083cfc3d814683b99531cf2408",
+    "file_size": 354159,
+    "assigned_card_id": "A52",
+    "visual_description": "电动车陈列和字母展板",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车陈列和字母展板",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R435.jpeg",
+    "git_blob": "9d1d737f2811a0ed1f1b6c13b461b8d103da4c94"
+  },
+  {
+    "source_key": "R436",
+    "sha256": "58e534dd663ee2dbac36999b602343eec1bd2125cb7c04a17a92fecfddda2202",
+    "file_size": 346500,
+    "assigned_card_id": "A52",
+    "visual_description": "电动车陈列相邻帧",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车陈列相邻帧",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R436.jpeg",
+    "git_blob": "2f21f4a6690e4f3ee1719f22be7935e7f0d3bff9"
+  },
+  {
+    "source_key": "R437",
+    "sha256": "a6efbdc500c8b620a23d285d4c3a2b275a2353a860566e6a2f4e162f701781f2",
+    "file_size": 218196,
+    "assigned_card_id": "A51",
+    "visual_description": "厨电样板间斜角",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。厨电样板间斜角",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R437.jpeg",
+    "git_blob": "4d1354eda04aa7e84ce15b80f73b300e65309979"
+  },
+  {
+    "source_key": "R438",
+    "sha256": "2723fa99ff506304d0ccc5c78d8c43f8f7f447809775fc8dde1ea0b174fcd4a1",
+    "file_size": 184293,
+    "assigned_card_id": "A51",
+    "visual_description": "厨电样板间正面",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。厨电样板间正面",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R438.jpeg",
+    "git_blob": "55074c236d2b93b7a9ed5de79f3a0181d1957d65"
+  },
+  {
+    "source_key": "R439",
+    "sha256": "9e603cc0d699e193017018b9030367760bd546748f3defac4147dd5d0c87ba1b",
+    "file_size": 289581,
+    "assigned_card_id": "A51",
+    "visual_description": "家电展陈阳台绿植及座椅",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。家电展陈阳台绿植及座椅",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R439.jpeg",
+    "git_blob": "21706949862da8ba14e093246488f68aff6003f0"
+  },
+  {
+    "source_key": "R440",
+    "sha256": "800887e1357221a0ea5dd37e7c81c55dc29cb0b1fa68672b7d5892bf24df23a6",
+    "file_size": 294879,
+    "assigned_card_id": "A51",
+    "visual_description": "阳台样板间平视",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。阳台样板间平视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R440.jpeg",
+    "git_blob": "c933af220257b56aeb7a9587560e8982b62c65b2"
+  },
+  {
+    "source_key": "R441",
+    "sha256": "1e198a0e94c083de6c7e48a30714f55697a1a44e8d232fbf03f56eece255ed07",
+    "file_size": 128162,
+    "assigned_card_id": "A64",
+    "visual_description": "展台墙面企业标语",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。展台墙面企业标语",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R441.jpeg",
+    "git_blob": "3de76673f36dfcd0791ef256f32ad7d5e37fcd70"
+  },
+  {
+    "source_key": "R442",
+    "sha256": "d8c26208603e61e390d1e60d61ab90e5304e34d126ae455be65f65d79711c118",
+    "file_size": 130342,
+    "assigned_card_id": "A64",
+    "visual_description": "木质展台和展会通道",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。木质展台和展会通道",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R442.jpeg",
+    "git_blob": "6ab99adba22d6fe260ff53c4dbd68ecbc27ce57c"
+  },
+  {
+    "source_key": "R443",
+    "sha256": "60f2e1ebfe77d4902492bb884dc6519290427e29b6b480641c638906fafcd55f",
+    "file_size": 234475,
+    "assigned_card_id": "A65",
+    "visual_description": "工匠在工作室俯身雕刻",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠在工作室俯身雕刻",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R443.jpeg",
+    "git_blob": "13e70ebff874693de164adc3574e018db2b2bd29"
+  },
+  {
+    "source_key": "R444",
+    "sha256": "05541d391feb00db89ba71e7a65af0fd72841a795b023d033a40d542e91bbd90",
+    "file_size": 248188,
+    "assigned_card_id": "A65",
+    "visual_description": "工匠背面雕刻",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背面雕刻",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R444.jpeg",
+    "git_blob": "2846b7e8a79221887b3e00e55d4ccc8bad3eba63"
+  },
+  {
+    "source_key": "R445",
+    "sha256": "f487b071bd642c0538ed2fdcc9286ecef1058e980c9dde3e83d6159b6474e631",
+    "file_size": 265133,
+    "assigned_card_id": "A64",
+    "visual_description": "商业街大型手机广告屏",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。商业街大型手机广告屏",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R445.jpeg",
+    "git_blob": "2b5baa4d430c98fe36d0c5743cbed5da137901c8"
+  },
+  {
+    "source_key": "R446",
+    "sha256": "9005b1721ee23aab0ac8f977a6f3a2cfadfc56b1c0d659febd3bdda3624feed0",
+    "file_size": 143973,
+    "assigned_card_id": "A64",
+    "visual_description": "广场远景与大型手机广告墙",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。广场远景与大型手机广告墙",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R446.jpeg",
+    "git_blob": "7247f7cf48f8b478f04ec2d42c185788a5c028f1"
+  },
+  {
+    "source_key": "R447",
+    "sha256": "87afa539e0e0e8be4a7f13f15ae0af677042329eea56d6e8dce884ca3dc759c2",
+    "file_size": 162650,
+    "assigned_card_id": "A64",
+    "visual_description": "贴近手机广告墙的斜侧机位，行人经过",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。贴近手机广告墙的斜侧机位，行人经过",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R447.jpeg",
+    "git_blob": "26a81ba9669b21e8e62672a2fde611405a8f4cac"
+  },
+  {
+    "source_key": "R452",
+    "sha256": "24975f1599abf87692bb42fbaae4bd422446ab104263a2c8785c38e399c0baaf",
+    "file_size": 357408,
+    "assigned_card_id": "A65",
+    "visual_description": "工人在路边白色广告墙上登梯作业",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在路边白色广告墙上登梯作业",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R452.jpeg",
+    "git_blob": "c2715dbf8256e8eb2854ddc38fb8aa14bc365498"
+  },
+  {
+    "source_key": "R453",
+    "sha256": "f9e472379a2b701049362ef523a2261986ea9136fb082dad96b1d4568bc01629",
+    "file_size": 336752,
+    "assigned_card_id": "A65",
+    "visual_description": "工人在同一广告墙旁移动，梯子与叠加文字",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在同一广告墙旁移动，梯子与叠加文字",
+    "match_type": "none",
+    "path": "assets/references/reviewed/R453.jpeg",
+    "git_blob": "b0d7a14b6e8dec86fed076e3f4e6ff6ac0f151db"
   },
   {
     "source_key": "U0ac3598f78c6c3af32bd1729",
@@ -2816,6 +3927,17 @@
     "git_blob": "175f23931cf778bcf7a1964b27f8c70394cc3cba"
   },
   {
+    "source_key": "W170",
+    "sha256": "39a72550f23b9715d2441ac6ec5b7abe59ae01446dc53e1ba6572ceef8fec694",
+    "file_size": 136038,
+    "assigned_card_id": "A12",
+    "visual_description": "机场两人拥抱的面部近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。机场两人拥抱的面部近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W170.jpeg",
+    "git_blob": "eb5472860163b9d4717129fe8e1ad6ad207c2b31"
+  },
+  {
     "source_key": "W171",
     "sha256": "1c018fb427fde1ff308d7ef80416fe1e6e09e85f00e853d902e5965eb724f223",
     "file_size": 109440,
@@ -2847,6 +3969,28 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W240.jpeg",
     "git_blob": "85a436c2ce0a456b85783bb7298a0e4723772a57"
+  },
+  {
+    "source_key": "W263",
+    "sha256": "fc946fdd808d25736179ae4b47c48237bd2604e5ec1735c73ed68ea7f9db8810",
+    "file_size": 65573,
+    "assigned_card_id": "A13",
+    "visual_description": "女子靠近男子肩侧，男子低头笑看女子",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「并肩靠在一起」，借鉴拍摄方式，非限定真实婚礼场景。女子靠近男子肩侧，男子低头笑看女子",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W263.jpeg",
+    "git_blob": "d6aa03a6b09813afb2d649d1ae806847655cc190"
+  },
+  {
+    "source_key": "W264",
+    "sha256": "a3cf610e5e995aa9bb865dfb6e7737f055ffe80888fedca8b57517d6cdae4030",
+    "file_size": 65062,
+    "assigned_card_id": "A13",
+    "visual_description": "两人肩部靠近，男子抬头、女子微笑",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「并肩靠在一起」，借鉴拍摄方式，非限定真实婚礼场景。两人肩部靠近，男子抬头、女子微笑",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W264.jpeg",
+    "git_blob": "3f54504f634024ee86026eb817368019f3bc6b18"
   },
   {
     "source_key": "W265",
@@ -2904,6 +4048,17 @@
     "git_blob": "f449eadd86984009a37310ec762c7b2980ffa673"
   },
   {
+    "source_key": "W391",
+    "sha256": "33772762d5f92f3a51ca840211505b6145cb237322048d1bcacc727070b75cec",
+    "file_size": 138163,
+    "assigned_card_id": "A28",
+    "visual_description": "广告相片框中男方单膝跪地，女方持花",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「求婚与惊喜」，借鉴拍摄方式，非限定真实婚礼场景。广告相片框中男方单膝跪地，女方持花",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W391.jpeg",
+    "git_blob": "ad488eaaa86a4aeee3bf4d83acb02283af2f4689"
+  },
+  {
     "source_key": "W392",
     "sha256": "a5bddcdd2da81cad689a1943f9a24683093406af9d0f69249baf747d4951bf31",
     "file_size": 131158,
@@ -2913,6 +4068,28 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W392.jpeg",
     "git_blob": "b4ba902a8339b0e2df5987d93a5ea452a7219526"
+  },
+  {
+    "source_key": "W399",
+    "sha256": "ab1e32286bdac5001b1e0fcc13dd5581b537be537b28d47adf8eb69595df4a5b",
+    "file_size": 324305,
+    "assigned_card_id": "A28",
+    "visual_description": "草地俯拍一男一女坐躺，中央标题",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「求婚与惊喜」，借鉴拍摄方式，非限定真实婚礼场景。草地俯拍一男一女坐躺，中央标题",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W399.jpeg",
+    "git_blob": "0e2450a28f26cd76e2812606389c64d5dc682380"
+  },
+  {
+    "source_key": "W400",
+    "sha256": "ab94ddeaeb67b1f4bb3a97983b201f554a6553ebde58b3111f216186b4134acf",
+    "file_size": 68678,
+    "assigned_card_id": "A52",
+    "visual_description": "手打开黑色戒指盒特写",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。手打开黑色戒指盒特写",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W400.jpeg",
+    "git_blob": "d3eb78a8181b8e8e57e82a531c3f71a685e40e15"
   },
   {
     "source_key": "W401",
@@ -2926,6 +4103,83 @@
     "git_blob": "7053b2540eb849ed5e7c11016bf31ae4897b56ec"
   },
   {
+    "source_key": "W402",
+    "sha256": "c258d398a29020e055326163d2d6052e3f869b4bc5955fe143575c9e4c9fc668",
+    "file_size": 126965,
+    "assigned_card_id": "A28",
+    "visual_description": "女子躺在男子腿旁，手持戒指盒，仰头望",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「求婚与惊喜」，借鉴拍摄方式，非限定真实婚礼场景。女子躺在男子腿旁，手持戒指盒，仰头望",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W402.jpeg",
+    "git_blob": "0e8fac70a5da15067251ef82f8c61e22fcb66319"
+  },
+  {
+    "source_key": "W403",
+    "sha256": "74ce2edb4c17980b1e4abc8d057bb8ad22859aadbc83ff52297af438d963e0aa",
+    "file_size": 124790,
+    "assigned_card_id": "A52",
+    "visual_description": "钻戒戴在手指上，手部特写",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。钻戒戴在手指上，手部特写",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W403.jpeg",
+    "git_blob": "25a6fa71056c5d13723a4a6a37a6f48065de6431"
+  },
+  {
+    "source_key": "W405",
+    "sha256": "7158d9a9cc1bf072d756b5a400b1840dffcc2e44ce297cf11bd39f3fe5e45cdd",
+    "file_size": 72994,
+    "assigned_card_id": "A12",
+    "visual_description": "女子拥抱男方，面部及手运动模糊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。女子拥抱男方，面部及手运动模糊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W405.jpeg",
+    "git_blob": "6548935435a79e849ed61da7c0f4ac720d2ee665"
+  },
+  {
+    "source_key": "W406",
+    "sha256": "6a01a902e05258b0935230f9733c8a89836f48a06485dc0550f487fd31eac025",
+    "file_size": 91400,
+    "assigned_card_id": "A10",
+    "visual_description": "两人手部相握，女方戴蕾丝手套",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。两人手部相握，女方戴蕾丝手套",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W406.jpeg",
+    "git_blob": "0812c6aa2495de67986895a430c436ebee69b93f"
+  },
+  {
+    "source_key": "W407",
+    "sha256": "5e8688e2066fccafdb6d4c6be8f2b25cb53fe8c85246795a59039b52d800fd71",
+    "file_size": 94911,
+    "assigned_card_id": "A12",
+    "visual_description": "男子低头亲吻女子戴手套的手",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。男子低头亲吻女子戴手套的手",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W407.jpeg",
+    "git_blob": "7ce3b774a0e11a3b9d856bf52042a9f453b747a7"
+  },
+  {
+    "source_key": "W408",
+    "sha256": "02e1c6e93c52ff950616e471ad7ffcab2c557ffc9737b88030da10ce19222646",
+    "file_size": 77972,
+    "assigned_card_id": "A12",
+    "visual_description": "女子笑着拥抱男方，面部略糊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。女子笑着拥抱男方，面部略糊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W408.jpeg",
+    "git_blob": "c53c0134f36f227b6461032f843b71ac4945001e"
+  },
+  {
+    "source_key": "W409",
+    "sha256": "c0b324aa08166337178c97c58cec01a45b8ddc411c877edf71989c84084971d4",
+    "file_size": 59636,
+    "assigned_card_id": "A12",
+    "visual_description": "白衣人物拥抱运动虚焦",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。白衣人物拥抱运动虚焦",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W409.jpeg",
+    "git_blob": "5b28d310e76f9bd516ac83624b5f95a5c8ee8870"
+  },
+  {
     "source_key": "W426",
     "sha256": "b0093fa87884f3c05a02e7d9c118928c0509987af8091e3bd287018ab1797bf2",
     "file_size": 79708,
@@ -2937,6 +4191,17 @@
     "git_blob": "3ad008849dd7ff761bf1e4b9af45a04cfcd30051"
   },
   {
+    "source_key": "W427",
+    "sha256": "04d5dc0909cb0515da4654c50ccdd076728bb6fc7a726176e719db565f85ae7d",
+    "file_size": 75431,
+    "assigned_card_id": "A12",
+    "visual_description": "拥抱女子近景，手上戒指",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。拥抱女子近景，手上戒指",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W427.jpeg",
+    "git_blob": "fc612467b10c67e1da278bb416fa35e913a1862e"
+  },
+  {
     "source_key": "W430",
     "sha256": "5bea9462505467cf6d0f3843cbc4b725e49313fbafe653a8c4e3d11171a58a81",
     "file_size": 120198,
@@ -2946,6 +4211,72 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W430.jpeg",
     "git_blob": "583dcc7b0902fe45bce7255fb88986c1f14a28a4"
+  },
+  {
+    "source_key": "W431",
+    "sha256": "78377e59cdcb0342f2f8367b9935852b4f7f0895ace0044f3b7226880c6762fe",
+    "file_size": 206243,
+    "assigned_card_id": "A15",
+    "visual_description": "男子手持相机微笑",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「互相拍照与看照片」，借鉴拍摄方式，非限定真实婚礼场景。男子手持相机微笑",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W431.png",
+    "git_blob": "4764523d34cd8a5cb86f2c4c6779484558903b9a"
+  },
+  {
+    "source_key": "W432",
+    "sha256": "0511f7ff46a22a74e3dcbe067758d83d82b5f909f5b93ed76644fb8dcabf0ec0",
+    "file_size": 185292,
+    "assigned_card_id": "A45",
+    "visual_description": "白纱下女子看镜头，录制框叠加",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘婚纱单人摆拍」，借鉴拍摄方式，非限定真实婚礼场景。白纱下女子看镜头，录制框叠加",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W432.png",
+    "git_blob": "38c5fdff717d070b14a817292266610cefe976ba"
+  },
+  {
+    "source_key": "W440",
+    "sha256": "188472c18a3992c3d1659cc23cca896249f9893622e12bff7903b47c5c38467f",
+    "file_size": 171447,
+    "assigned_card_id": "A10",
+    "visual_description": "红袖与深色袖手部相握，婚纱后景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。红袖与深色袖手部相握，婚纱后景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W440.jpeg",
+    "git_blob": "5378f1c15ee269c531e18cca6cf713ec7fc6311c"
+  },
+  {
+    "source_key": "W441",
+    "sha256": "736a2ce0b0b6dd5ca972d00e7162996f467a9145c5963f464732a75497ac05e6",
+    "file_size": 214290,
+    "assigned_card_id": "A10",
+    "visual_description": "红袖与黑袖手部相握的较广近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。红袖与黑袖手部相握的较广近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W441.jpeg",
+    "git_blob": "85e74bf50542f3c6832c85f00689390293e42553"
+  },
+  {
+    "source_key": "W442",
+    "sha256": "53d2c65bc9fcdf42e9859404c60178f416008c0bfaee7b3bd915d41798e2fce1",
+    "file_size": 171359,
+    "assigned_card_id": "A60",
+    "visual_description": "头纱新娘侧头看向前景人物",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘情绪与独白」，借鉴拍摄方式，非限定真实婚礼场景。头纱新娘侧头看向前景人物",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W442.jpeg",
+    "git_blob": "7e63eb1213a4ab989b7f866a0181908ef13708b0"
+  },
+  {
+    "source_key": "W443",
+    "sha256": "7efaa2f2eeca2fb3c583206900af2618be5af36c5ea7307a376846cd6ca077fa",
+    "file_size": 209088,
+    "assigned_card_id": "A48",
+    "visual_description": "年轻女子手指轻托年长女子脸颊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。年轻女子手指轻托年长女子脸颊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W443.jpeg",
+    "git_blob": "00a7cfe2f0458e7c43ec331651c8af006f159f54"
   },
   {
     "source_key": "W444",
@@ -2970,6 +4301,72 @@
     "git_blob": "844ac0d2f11507fea563ed02aaf336ffe6f679cb"
   },
   {
+    "source_key": "W446",
+    "sha256": "0ae93abd4257c58e9fba63403bd64d3b6ed5d5a03ef1533f29e87fc51cca35cc",
+    "file_size": 249175,
+    "assigned_card_id": "A19",
+    "visual_description": "父亲与戴头纱女儿并肩，焦点在父亲",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「父母陪伴与交接」，借鉴拍摄方式，非限定真实婚礼场景。父亲与戴头纱女儿并肩，焦点在父亲",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W446.png",
+    "git_blob": "93ae197e1ce3a7c0da2a3164cc7ff2ec4b42d6d1"
+  },
+  {
+    "source_key": "W447",
+    "sha256": "488dd3622c2f3202b57e6dce1d6cfd219ee59b51bb0deef4092c0b3143c4f48f",
+    "file_size": 247940,
+    "assigned_card_id": "A19",
+    "visual_description": "父亲与头纱新娘并肩，新娘侧脸微笑",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「父母陪伴与交接」，借鉴拍摄方式，非限定真实婚礼场景。父亲与头纱新娘并肩，新娘侧脸微笑",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W447.png",
+    "git_blob": "4261e808af7eea01326fbc74ff1d71519b69b7f7"
+  },
+  {
+    "source_key": "W448",
+    "sha256": "074666eece15a30063e2bb9f53ab0b5025dc8732b8ff80acb634d2221ca7996d",
+    "file_size": 191376,
+    "assigned_card_id": "A59",
+    "visual_description": "仪式区宾客面向关闭的大门",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「酒店典礼纪实」，借鉴拍摄方式，非限定真实婚礼场景。仪式区宾客面向关闭的大门",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W448.png",
+    "git_blob": "13ecde8297f6f8430486c7e494f53a7c9e1e9cb1"
+  },
+  {
+    "source_key": "W449",
+    "sha256": "190bddd8b40c6fb1bb15eeb1489f8ea72ea208770f9e748af8a42da81f5313a7",
+    "file_size": 288823,
+    "assigned_card_id": "A60",
+    "visual_description": "头纱下新娘眼含泪水近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘情绪与独白」，借鉴拍摄方式，非限定真实婚礼场景。头纱下新娘眼含泪水近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W449.png",
+    "git_blob": "0a2a7608a251bb1fc4ef849a4598ab0c062f713a"
+  },
+  {
+    "source_key": "W450",
+    "sha256": "7e0df9bcf94e0a897c405934db77f381909819bb75bd3daab94988c5f38ba889",
+    "file_size": 158193,
+    "assigned_card_id": "A48",
+    "visual_description": "新娘前景虚化，父亲远处站立微笑",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。新娘前景虚化，父亲远处站立微笑",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W450.jpeg",
+    "git_blob": "23729e14c0109ec65e88fb432b649e47e6e6da53"
+  },
+  {
+    "source_key": "W451",
+    "sha256": "fe4f18ece1668b1c14dbea7a8193532b7aa6e4bfe57cbce94388e4bfa3844282",
+    "file_size": 176230,
+    "assigned_card_id": "A48",
+    "visual_description": "父亲微笑特写",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父亲微笑特写",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W451.jpeg",
+    "git_blob": "aa5928877123a15fae9803aaf04d8ddf2119442c"
+  },
+  {
     "source_key": "W452",
     "sha256": "a3b2492b7e6dbb17d8bd7910959c2777897ce6b270477bb73a10988be47b9511",
     "file_size": 193545,
@@ -2979,6 +4376,94 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W452.jpeg",
     "git_blob": "67d5911308df60b9c1910c30a95e3cbe1643a842"
+  },
+  {
+    "source_key": "W453",
+    "sha256": "ee7388dfa10cb7d389848aa9bea4458ab804daf25b313fdd3f8894197629c475",
+    "file_size": 146186,
+    "assigned_card_id": "A02",
+    "visual_description": "女儿站在穿礼服父亲面前，双手调整衣襟",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「家人帮忙整理衣服」，借鉴拍摄方式，非限定真实婚礼场景。女儿站在穿礼服父亲面前，双手调整衣襟",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/W453.jpeg",
+    "git_blob": "349743fa51d002cf70069f7a31f617b2eaff2bcd"
+  },
+  {
+    "source_key": "W454",
+    "sha256": "5e05ebb1d4df8c550a7746f0074258c41b9c7917b01657e54acf3c50ff89a479",
+    "file_size": 130625,
+    "assigned_card_id": "A48",
+    "visual_description": "父女并肩，新娘头部靠近父亲",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父女并肩，新娘头部靠近父亲",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W454.jpeg",
+    "git_blob": "f26b70dfec21086a23367e84c7f21a31ff271629"
+  },
+  {
+    "source_key": "W456",
+    "sha256": "42d7293e023df244191310f596057af164c5e43260cc134d54801727cc9c5773",
+    "file_size": 116814,
+    "assigned_card_id": "A48",
+    "visual_description": "父女肩部依偎中近景，新娘微笑",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父女肩部依偎中近景，新娘微笑",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W456.jpeg",
+    "git_blob": "4adf9316030b899c5e5b59da5c87a38467ab2590"
+  },
+  {
+    "source_key": "W457",
+    "sha256": "cd0bc9855eaa85bf4b140c44f0c33f0438551fceb6ae429f6382fa1142675ee4",
+    "file_size": 130740,
+    "assigned_card_id": "A48",
+    "visual_description": "父女侧脸依偎近景，父亲面部清楚",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父女侧脸依偎近景，父亲面部清楚",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W457.jpeg",
+    "git_blob": "dd3ed797447262cfd57170c9658b7d26ab86b19b"
+  },
+  {
+    "source_key": "W458",
+    "sha256": "c43040d24e452319de84a678ba29c08d56f38ddee286cc523ace8b7691557a83",
+    "file_size": 127185,
+    "assigned_card_id": "A52",
+    "visual_description": "新娘手搭父亲手臂，手表占据视觉中心",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。新娘手搭父亲手臂，手表占据视觉中心",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W458.jpeg",
+    "git_blob": "7bbf8e66fa15cd17a0cbb2f8d511317b0edd5611"
+  },
+  {
+    "source_key": "W459",
+    "sha256": "b6b5aadbf2a37f53325c30fa9b43839450d876b0b11826500942b3cc47e744c0",
+    "file_size": 113193,
+    "assigned_card_id": "A48",
+    "visual_description": "新娘侧脸望向父亲背影",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。新娘侧脸望向父亲背影",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W459.jpeg",
+    "git_blob": "dafd6b0c8145657bc2d2538869ccff646c4338c9"
+  },
+  {
+    "source_key": "W460",
+    "sha256": "eda31546b3974192131dc499e8328c3bd70e924c054e2b851bcc295fa862b6fb",
+    "file_size": 150967,
+    "assigned_card_id": "A48",
+    "visual_description": "父亲拥住新娘肩部，新娘闭眼依偎",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父亲拥住新娘肩部，新娘闭眼依偎",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W460.jpeg",
+    "git_blob": "f03feb3ad6e426b216ed9bfaca9f1cd70326de59"
+  },
+  {
+    "source_key": "W461",
+    "sha256": "94ef7a8b8babde81374b4fc0e7f2f887e16caadd70f7adc99d927aa2ed2ee9e9",
+    "file_size": 99508,
+    "assigned_card_id": "A48",
+    "visual_description": "中式新娘坐在镜前，父亲站在身后整理饰物",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。中式新娘坐在镜前，父亲站在身后整理饰物",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W461.jpeg",
+    "git_blob": "bfa556ca49a007bb16f7eae827e1bd16dcb84960"
   },
   {
     "source_key": "W462",
@@ -2992,6 +4477,72 @@
     "git_blob": "ae3e7f6cc19931516ed289257278a4d41dc83e5d"
   },
   {
+    "source_key": "W463",
+    "sha256": "bd47e60b851440ae64e99857b19b1a5c84f23047dedbda579718986b2576f349",
+    "file_size": 91767,
+    "assigned_card_id": "A60",
+    "visual_description": "中式新娘抬头望向画外",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘情绪与独白」，借鉴拍摄方式，非限定真实婚礼场景。中式新娘抬头望向画外",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W463.jpeg",
+    "git_blob": "529b54137ff74f5e1ca3d7e65240957ce65e463e"
+  },
+  {
+    "source_key": "W465",
+    "sha256": "e1647df76f0b18a7138d7e3c4380fcc6df086b080473c9d7af2e6f52b1d0cfc0",
+    "file_size": 119929,
+    "assigned_card_id": "A24",
+    "visual_description": "红色婚庆布置室内长者并坐沙发",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「与亲友同框交流」，借鉴拍摄方式，非限定真实婚礼场景。红色婚庆布置室内长者并坐沙发",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W465.jpeg",
+    "git_blob": "1bf1fdd0b110fef7f7930b626af7879807ee528e"
+  },
+  {
+    "source_key": "W466",
+    "sha256": "78f70462519baec2b40e695a59ce62679db531c64a6c260cc7d7b6259a2b8aa5",
+    "file_size": 63796,
+    "assigned_card_id": "A62",
+    "visual_description": "女子隔玻璃向外看，前景反射",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。女子隔玻璃向外看，前景反射",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W466.jpeg",
+    "git_blob": "3cfa684d0e0fbb67069cb2f6d6948d8ad588d844"
+  },
+  {
+    "source_key": "W468",
+    "sha256": "855e44866ce80223c94ea26a5667dc3e633f38d9b65ef0307b9a9897cf6d6fb7",
+    "file_size": 160951,
+    "assigned_card_id": "A52",
+    "visual_description": "手抚摸红色双喜刺绣织物",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。手抚摸红色双喜刺绣织物",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W468.jpeg",
+    "git_blob": "c1fe6a4d557a52cb8a9e21bb119a91e4b8d46f9c"
+  },
+  {
+    "source_key": "W469",
+    "sha256": "bba02fd30d1d52b710ec9cff72d2189fa7143c5ab07369ebd549dddbb0bddbd5",
+    "file_size": 100440,
+    "assigned_card_id": "A52",
+    "visual_description": "中年男子独坐桌边查看黑色皮鞋，旁有鞋盒",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。中年男子独坐桌边查看黑色皮鞋，旁有鞋盒",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W469.jpeg",
+    "git_blob": "ebee5553b052602d7f68b92c739893aec22f594b"
+  },
+  {
+    "source_key": "W470",
+    "sha256": "19c6519d2e13ba341da2b22d9459232bdae980e47b8c65506b2eb79d872c11e0",
+    "file_size": 81936,
+    "assigned_card_id": "A65",
+    "visual_description": "低机位拍中年男子拿鞋、穿西装青年站在其后",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。低机位拍中年男子拿鞋、穿西装青年站在其后",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W470.jpeg",
+    "git_blob": "0a1d86cd83e370129434fe9a6cb06e8503b433e6"
+  },
+  {
     "source_key": "W471",
     "sha256": "95ba6b8e57f20292550f617108ef2c1ea0c9bbfe3c71c8825ad14c5f1e2c350f",
     "file_size": 103518,
@@ -3003,6 +4554,17 @@
     "git_blob": "3a15aa795080c3fa08283227a99508f4fcf51743"
   },
   {
+    "source_key": "W472",
+    "sha256": "b038291aa38e4fb8fe1f5f5742d21301d2bfd607539faf01db4801ad12ec8c23",
+    "file_size": 89953,
+    "assigned_card_id": "A30",
+    "visual_description": "红金婚服人物的手搭在车内扶手，特写",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「妆造与服饰细节」，借鉴拍摄方式，非限定真实婚礼场景。红金婚服人物的手搭在车内扶手，特写",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W472.jpeg",
+    "git_blob": "46cf3b18dec1d8c7c7006ca593e3a60f7a8d83c5"
+  },
+  {
     "source_key": "W473",
     "sha256": "06e09fe6bd4196a6718e08d9c6c38057ef74e746ed761518fe9c14a798c23230",
     "file_size": 110679,
@@ -3012,6 +4574,39 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W473.jpeg",
     "git_blob": "93e08d74c515ad3cc0beb3e3935d3d4544b08088"
+  },
+  {
+    "source_key": "W477",
+    "sha256": "f3df9fa03a5cc2bc25f3db0220c5a08008282754ae42762cc3d9b0b660a4a0b1",
+    "file_size": 99653,
+    "assigned_card_id": "A62",
+    "visual_description": "建筑之间天空上方远处飞起一束花",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。建筑之间天空上方远处飞起一束花",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W477.jpeg",
+    "git_blob": "f535246aec19b9ffb1d634b326a100bf87acc93b"
+  },
+  {
+    "source_key": "W478",
+    "sha256": "cb9767df4682d9547f71559a8db0066c7026a0d04098bcbbc8e3f681a719ca93",
+    "file_size": 102675,
+    "assigned_card_id": "A62",
+    "visual_description": "仰拍天空中的旋转花束，背景楼宇及字幕",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍天空中的旋转花束，背景楼宇及字幕",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W478.jpeg",
+    "git_blob": "14e8b0d3312986ad28335ca58a17124d3e2cbffb"
+  },
+  {
+    "source_key": "W479",
+    "sha256": "f4f78dee19cde2eb3ee570b113c1caeedc40268f327f2131bbccfaaaf5a0f80a",
+    "file_size": 63679,
+    "assigned_card_id": "A65",
+    "visual_description": "人物双手在窗边按贴红色剪纸喜字，逆光近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。人物双手在窗边按贴红色剪纸喜字，逆光近景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W479.jpeg",
+    "git_blob": "a1a76591d514e1204842e008f203ebbb86bd3b3d"
   },
   {
     "source_key": "W480",
@@ -3036,6 +4631,28 @@
     "git_blob": "2e32487d41664d7be34f9dbe0b5c7b6ba0e5cef2"
   },
   {
+    "source_key": "W482",
+    "sha256": "4f0890b340ee2f4226a6d2058f3cc41a1cbd442d3af118583c55eb1aff74d856",
+    "file_size": 186057,
+    "assigned_card_id": "A62",
+    "visual_description": "贴地低机位拍西装裤及皮鞋沿酒店走廊迈步",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。贴地低机位拍西装裤及皮鞋沿酒店走廊迈步",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W482.jpeg",
+    "git_blob": "e5ffc46673fabc6e54b49c9fa32917f60a177e33"
+  },
+  {
+    "source_key": "W483",
+    "sha256": "9f685148dea50c7aea9ec2ae088ee7b86d0bb461a63743ba6c3c21f0709833ea",
+    "file_size": 92725,
+    "assigned_card_id": "A55",
+    "visual_description": "红喜字门口，门内外多人互相招呼，近处人物大幅遮挡",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「接亲挤门」，借鉴拍摄方式，非限定真实婚礼场景。红喜字门口，门内外多人互相招呼，近处人物大幅遮挡",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W483.jpeg",
+    "git_blob": "971a6ccee8ad32f60e4d0b4bf2e2b76bba14243f"
+  },
+  {
     "source_key": "W484",
     "sha256": "20f8f9917e0f4269f2976bfe3658fa9aa5fac7e5b704fc24db74d7cb5bc9361c",
     "file_size": 102457,
@@ -3045,6 +4662,17 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W484.jpeg",
     "git_blob": "a0a6147a05fcda97daa7717e05fc539de2d66223"
+  },
+  {
+    "source_key": "W485",
+    "sha256": "df63648e49b1d272484917faebfce0d8671e444be5b7a3715ce44610a5fdf59a",
+    "file_size": 130350,
+    "assigned_card_id": "A62",
+    "visual_description": "浅色天花板背景中黄色彩纸飘落，无人物",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。浅色天花板背景中黄色彩纸飘落，无人物",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W485.jpeg",
+    "git_blob": "2f01876e4371b10ae018147ab820724c26cc8d43"
   },
   {
     "source_key": "W486",
@@ -3069,6 +4697,17 @@
     "git_blob": "cf2f6c75e7f22fc4409cb179e262f1a204a80819"
   },
   {
+    "source_key": "W488",
+    "sha256": "62471ba5b2f811a04fccaff9b38ea5f5cd96c4a92c2b501d7ecdccd6a9bb95f4",
+    "file_size": 212942,
+    "assigned_card_id": "A59",
+    "visual_description": "宾客肩后拍新娘背影与对面微笑新郎，花艺背景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「酒店典礼纪实」，借鉴拍摄方式，非限定真实婚礼场景。宾客肩后拍新娘背影与对面微笑新郎，花艺背景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W488.jpeg",
+    "git_blob": "4ad0d29bf433c4671e8e596d36c77241cf4c8793"
+  },
+  {
     "source_key": "W489",
     "sha256": "fcba3dc7807002d77a97178dc99562f63fe68e9ebd4b3c18db3a460ce7b6af55",
     "file_size": 245716,
@@ -3091,6 +4730,17 @@
     "git_blob": "0022c80c4202e51338c559a3c0151887cd03b3d1"
   },
   {
+    "source_key": "W491",
+    "sha256": "15f14fd70c84246f414c6f4bcd4c4aa3d2bc7a65fd712686a07a8cb512ae417e",
+    "file_size": 460339,
+    "assigned_card_id": "A18",
+    "visual_description": "教堂花艺通道中新人背对镜头向前，前景虚化严重且字幕遮挡",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「入场与走向仪式区」，借鉴拍摄方式，非限定真实婚礼场景。教堂花艺通道中新人背对镜头向前，前景虚化严重且字幕遮挡",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W491.png",
+    "git_blob": "8423a486e66263ae3566548adc8de9b15037a3c2"
+  },
+  {
     "source_key": "W492",
     "sha256": "4da82f117461a2260ef7d95c71d5f048b407534eb7860a19e1e1e93d84624890",
     "file_size": 475884,
@@ -3100,6 +4750,61 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W492.png",
     "git_blob": "714e8cdcf9f9b32a10a9cd96cfb0a5c1a162d8d9"
+  },
+  {
+    "source_key": "W493",
+    "sha256": "ccc570631d37b845e4912149f32bee9cc582ba409b7fa824199f0ff5c249e5f9",
+    "file_size": 374939,
+    "assigned_card_id": "A21",
+    "visual_description": "手指为戴蕾丝手套的人戴钻戒，低清特写带字幕",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「交换戒指」，借鉴拍摄方式，非限定真实婚礼场景。手指为戴蕾丝手套的人戴钻戒，低清特写带字幕",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W493.png",
+    "git_blob": "87fca53b44d4d9b76899ae58dbdf6afe0c231824"
+  },
+  {
+    "source_key": "W494",
+    "sha256": "713bc1e275dbc3865e6ccfe458ea87c0dd9d35f7c51e0e0c6decff62c774b860",
+    "file_size": 230365,
+    "assigned_card_id": "A59",
+    "visual_description": "长廊拱门尽头新人站在花艺台前，宾客分列两侧，远景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「酒店典礼纪实」，借鉴拍摄方式，非限定真实婚礼场景。长廊拱门尽头新人站在花艺台前，宾客分列两侧，远景",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W494.jpeg",
+    "git_blob": "2a059103167d7d2b479ea3f71b399134fb4578cc"
+  },
+  {
+    "source_key": "W495",
+    "sha256": "5501b8c32d84652781ddf53c2a6e877fc06e545e2fc5f545377bfcff1f4e79b8",
+    "file_size": 56633,
+    "assigned_card_id": "A52",
+    "visual_description": "数个红色气球局部特写，带品牌水印",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。数个红色气球局部特写，带品牌水印",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W495.jpeg",
+    "git_blob": "b6c1f76c8951d595ad8b2e757983b581ce44b957"
+  },
+  {
+    "source_key": "W496",
+    "sha256": "05b6a1c49d64dfb8cd8195ca1a2423973b90920d160fcde39b3adb229ec26bc6",
+    "file_size": 192760,
+    "assigned_card_id": "A23",
+    "visual_description": "手捧花束的新娘张嘴惊喜，后方年长女子微笑、前景鼓掌手",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「抛捧花」，借鉴拍摄方式，非限定真实婚礼场景。手捧花束的新娘张嘴惊喜，后方年长女子微笑、前景鼓掌手",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W496.jpeg",
+    "git_blob": "d275c96a7879a8cd3357a0172c2e998e991b0418"
+  },
+  {
+    "source_key": "W497",
+    "sha256": "94940ab55fca558fb5ebbfc96e3e59e552e82f15794bfa916f2ccd07d2ec9d6b",
+    "file_size": 200965,
+    "assigned_card_id": "A23",
+    "visual_description": "从人群后方低机位看远处新人，近处宾客背影及手机遮挡",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「抛捧花」，借鉴拍摄方式，非限定真实婚礼场景。从人群后方低机位看远处新人，近处宾客背影及手机遮挡",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W497.jpeg",
+    "git_blob": "f6c2470c7a6571a3fd3144c4b2be00cc7ee8e310"
   },
   {
     "source_key": "W498",
@@ -3113,6 +4818,39 @@
     "git_blob": "72aa5f6ac67e10f0ff74ce4e1f29229d8c55911c"
   },
   {
+    "source_key": "W499",
+    "sha256": "b1ea177bb53bbf9feaa1396e0f5fca1243849bcfbed93b6651355cb714680db8",
+    "file_size": 213296,
+    "assigned_card_id": "A40",
+    "visual_description": "三名系领结背带的男士并排鼓掌起哄，后方为仪式宾客",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新郎与伴郎互动」，借鉴拍摄方式，非限定真实婚礼场景。三名系领结背带的男士并排鼓掌起哄，后方为仪式宾客",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W499.jpeg",
+    "git_blob": "ff2c5a44084190073d9d6b6948231c57890f16c8"
+  },
+  {
+    "source_key": "W502",
+    "sha256": "e39bcabd00de2bb8b256ba40681f982aebfe691e7eecad426f0655bb92856e58",
+    "file_size": 103221,
+    "assigned_card_id": "A49",
+    "visual_description": "透过车辆玻璃见红色中式礼服女子和陪伴者，在红伞下移动",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。透过车辆玻璃见红色中式礼服女子和陪伴者，在红伞下移动",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W502.jpeg",
+    "git_blob": "0fde7406ce7e86ef83a6eb538b3fc7dfb6f612c6"
+  },
+  {
+    "source_key": "W503",
+    "sha256": "6e6440702119a092dfb7b6446d6a20cced9c0e60100f19a0c30304fefe24f1d4",
+    "file_size": 89148,
+    "assigned_card_id": "A10",
+    "visual_description": "红金礼服袖口与蓝衬衫人物手部交握特写",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。红金礼服袖口与蓝衬衫人物手部交握特写",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W503.jpeg",
+    "git_blob": "966272ea70b3c63abfb4c4a267adb6e509f2f4d7"
+  },
+  {
     "source_key": "W504",
     "sha256": "16c86afdb1211997cbf97b7c7564bc240138e925d26d56bd81299ae5e8202065",
     "file_size": 121507,
@@ -3122,6 +4860,17 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W504.jpeg",
     "git_blob": "1d459bb668f0d133ff977dbe8c0de02c4fa74faa"
+  },
+  {
+    "source_key": "W505",
+    "sha256": "fd130a9d5c4ce2e36d3f54bdba50738f2fcad71b33db169352cab8ea8ef0eeb4",
+    "file_size": 103044,
+    "assigned_card_id": "A49",
+    "visual_description": "从车外贴近车门拍摄新娘低头登车，车头花饰遮挡部分画面",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。从车外贴近车门拍摄新娘低头登车，车头花饰遮挡部分画面",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W505.jpeg",
+    "git_blob": "ee0bdd1243ceedf5b03f9aacf871c8d16284aef4"
   },
   {
     "source_key": "W506",
@@ -3146,6 +4895,17 @@
     "git_blob": "cdfa6bb54558c0b8bb95f5b8ec375b14671fc07d"
   },
   {
+    "source_key": "W508",
+    "sha256": "1e64c744c5e1d3351779b9c256e4ac529936e39f3f28546218eb01bed0776153",
+    "file_size": 69962,
+    "assigned_card_id": "A08",
+    "visual_description": "车厢里红金衣袖人物的双手接触，玻璃反光较重",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚车内牵手与依偎」，借鉴拍摄方式，非限定真实婚礼场景。车厢里红金衣袖人物的双手接触，玻璃反光较重",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W508.jpeg",
+    "git_blob": "953c4d43107fad02009489c22d09e2da307afa3d"
+  },
+  {
     "source_key": "W509",
     "sha256": "a5bbbe53121a4d8331ab2d328a22f77103ac69580cfe106ea7a8ae2da8686ad7",
     "file_size": 79613,
@@ -3168,6 +4928,39 @@
     "git_blob": "3d34579674427db073166c343345133b945f4054"
   },
   {
+    "source_key": "W514",
+    "sha256": "e85475f66fd4f62ea76ef80970545e4b9a6ec1b01a4585a89ccd6e155cdca3e3",
+    "file_size": 100302,
+    "assigned_card_id": "A52",
+    "visual_description": "车内档把附近摆有双喜饰件与两本结婚证，手放在饰件旁",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。车内档把附近摆有双喜饰件与两本结婚证，手放在饰件旁",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W514.jpeg",
+    "git_blob": "a37cfac1b44994cc1f5f7a42dfde3f2e22bc10cd"
+  },
+  {
+    "source_key": "W515",
+    "sha256": "513fbc4564f51ac8825ab3091f745e9a4376592b158bdd7c2f6ebbb8298cbd9b",
+    "file_size": 192872,
+    "assigned_card_id": "A12",
+    "visual_description": "男女鼻尖极近、闭眼，珠宝耳饰占画面突出位置",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。男女鼻尖极近、闭眼，珠宝耳饰占画面突出位置",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W515.jpeg",
+    "git_blob": "e56a427e178e0045e9201396ce579f983065ffdb"
+  },
+  {
+    "source_key": "W516",
+    "sha256": "f4ba2b7638196a6bce14dde74216f0ab24e2fa4658e0cfe69fea0f4956b457dc",
+    "file_size": 161739,
+    "assigned_card_id": "A12",
+    "visual_description": "山野天空下两人面对面靠近亲吻，人物逆光偏暗",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。山野天空下两人面对面靠近亲吻，人物逆光偏暗",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W516.jpeg",
+    "git_blob": "2e6aa22c049dfbc61d3a920cb7bddc6d52040fb2"
+  },
+  {
     "source_key": "W517",
     "sha256": "224d43159f022e37afaef031ef07d9724cd83dacdf65a8f29faab20025297ed1",
     "file_size": 116986,
@@ -3177,6 +4970,17 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W517.jpeg",
     "git_blob": "8fe09efdb8b419d03bda01df6b7d91063e0747a0"
+  },
+  {
+    "source_key": "W518",
+    "sha256": "6878025f053ea82fdc4258544d477afa3692ab4da4c01d8a46bfc1e1c6d4391f",
+    "file_size": 160828,
+    "assigned_card_id": "A12",
+    "visual_description": "室内强逆光下男子抱起女子，女子双手环住其肩颈",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。室内强逆光下男子抱起女子，女子双手环住其肩颈",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W518.jpeg",
+    "git_blob": "d76c2f41299d9f74479dc38da286ec8c6a582d3a"
   },
   {
     "source_key": "W521",
@@ -3199,6 +5003,39 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W522.jpeg",
     "git_blob": "b71644c7bad1e15cc8ddf877def8978948551a98"
+  },
+  {
+    "source_key": "W523",
+    "sha256": "d0c3a72b5ee0e635f51084ab1febbc18c86724b58996a2999bc3ab6c3dea37c5",
+    "file_size": 167278,
+    "assigned_card_id": "A62",
+    "visual_description": "黑色背景中男女鞋尖相抵，女子踮脚，地面有倒影",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。黑色背景中男女鞋尖相抵，女子踮脚，地面有倒影",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W523.jpeg",
+    "git_blob": "2c74f63f8410a0d57d6cf79cf91bd65274b0981f"
+  },
+  {
+    "source_key": "W524",
+    "sha256": "1789a34a1d38e8802a201b6c300bf21d191c6299e995f408c3db8a361cf9b2ec",
+    "file_size": 111322,
+    "assigned_card_id": "A11",
+    "visual_description": "男子被女子背影遮挡的对视近景，画面中央有大幅品牌字样",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「站定自然对视」，借鉴拍摄方式，非限定真实婚礼场景。男子被女子背影遮挡的对视近景，画面中央有大幅品牌字样",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W524.jpeg",
+    "git_blob": "d204b0cffe68394e0ac91add6c108118263cefbe"
+  },
+  {
+    "source_key": "W525",
+    "sha256": "ede47c94877252759a6378a96a2197d678df74e6e1358fa18c7b9dba3db2e2c5",
+    "file_size": 119070,
+    "assigned_card_id": "A11",
+    "visual_description": "女子从男子肩背后看向前方，男士虚化占据大部分画面",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「站定自然对视」，借鉴拍摄方式，非限定真实婚礼场景。女子从男子肩背后看向前方，男士虚化占据大部分画面",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W525.jpeg",
+    "git_blob": "f9a3f9d3bfa5c2c853a37aca72c273e6ee428584"
   },
   {
     "source_key": "W526",
@@ -3278,6 +5115,61 @@
     "git_blob": "d81d951e3a944b05b1a279e6e3637e1625b820e0"
   },
   {
+    "source_key": "W606",
+    "sha256": "7ad57e64679f48e4bef22b625415881c0c6a4e767beefc873d2802d6b408cedf",
+    "file_size": 151730,
+    "assigned_card_id": "A10",
+    "visual_description": "两双戴手表的手相互靠近",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。两双戴手表的手相互靠近",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W606.jpeg",
+    "git_blob": "0d58fdfa02c1e45dbf54a908389c370be2901196"
+  },
+  {
+    "source_key": "W607",
+    "sha256": "8bea393f17fef83a366f6e4844ac1794b6c268c97e54efafb8c8bd5ce3fcd280",
+    "file_size": 156961,
+    "assigned_card_id": "A10",
+    "visual_description": "绿背景下两只手相握，均戴腕表",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。绿背景下两只手相握，均戴腕表",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W607.jpeg",
+    "git_blob": "c7e259ee40fad075e1bf5a2969ea85d0b7ce8fb9"
+  },
+  {
+    "source_key": "W608",
+    "sha256": "3cdc4f7189eda3f4f5ef5adc6db451bee5c4f5d0c3a5352a6dcd0ee727fd34d6",
+    "file_size": 190016,
+    "assigned_card_id": "A10",
+    "visual_description": "粉色服饰两只手接触，戒指饰品显眼",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。粉色服饰两只手接触，戒指饰品显眼",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W608.jpeg",
+    "git_blob": "b449efc40d8424a9fe02e7472d70adcc170a2983"
+  },
+  {
+    "source_key": "W611",
+    "sha256": "93e03e427f1002a785b4b51291c7cfa5773aac14a143adb261b848c8a362c027",
+    "file_size": 111955,
+    "assigned_card_id": "A10",
+    "visual_description": "绿色背景下握手特写失焦",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。绿色背景下握手特写失焦",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W611.jpeg",
+    "git_blob": "c4675a051a45421f42994c272de659c12ef2e9a9"
+  },
+  {
+    "source_key": "W612",
+    "sha256": "41d55be90767b427ca663a4a1ab6826b53c48746d776e35e8507da955f0f1a4e",
+    "file_size": 175046,
+    "assigned_card_id": "A10",
+    "visual_description": "海边两人伸手尚未碰触，头部被裁",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。海边两人伸手尚未碰触，头部被裁",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W612.jpeg",
+    "git_blob": "1a7b84f91fa1c51af3a67102051207a49543682b"
+  },
+  {
     "source_key": "W613",
     "sha256": "1d544f4860349f52c8b474d538f09dd5402c6509aa497b5d4c69afd15b606236",
     "file_size": 207325,
@@ -3355,6 +5247,17 @@
     "git_blob": "d999d47f39b67fae43a8b905e579613c78cf3595"
   },
   {
+    "source_key": "W657",
+    "sha256": "e32c15b27023c196f43f9ac7cbcce796b213791f4a94613439f02e08b0f73ed0",
+    "file_size": 49211,
+    "assigned_card_id": "A10",
+    "visual_description": "暗处两只手相握，中央字幕",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。暗处两只手相握，中央字幕",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W657.jpeg",
+    "git_blob": "2f9ab35ba78666207db5a5cf3d23214b83d4727c"
+  },
+  {
     "source_key": "W658",
     "sha256": "5cc76053d7dae1b206e1aaf175861b9272178e8df36ed1abeb580298a6253b64",
     "file_size": 76534,
@@ -3366,6 +5269,17 @@
     "git_blob": "91de46db04be1417df7215b14211cce93836f82b"
   },
   {
+    "source_key": "W659",
+    "sha256": "27c69991a333de64a76887efe4b33652c0f0f520378331d8cbbeb089b8a2548d",
+    "file_size": 81580,
+    "assigned_card_id": "A08",
+    "visual_description": "夜间车内女子转头看男子，字幕水印",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚车内牵手与依偎」，借鉴拍摄方式，非限定真实婚礼场景。夜间车内女子转头看男子，字幕水印",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W659.jpeg",
+    "git_blob": "cc8239b61ae2b98de8b1d0a88ab78b638424562e"
+  },
+  {
     "source_key": "W661",
     "sha256": "e160302fd19becccc4d93fa59adcaa6390999d37892cbe5ead1f6f7408354cb4",
     "file_size": 152431,
@@ -3375,6 +5289,28 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W661.jpeg",
     "git_blob": "e6024c666cfe11da258c7d0f66c5a22566c18dfe"
+  },
+  {
+    "source_key": "W666",
+    "sha256": "b01cc02275282260fb2bce693d99a7ef0d1071142aa77a064740e5a7519d96ba",
+    "file_size": 103565,
+    "assigned_card_id": "A62",
+    "visual_description": "仰拍手挥花束，花瓣散落，人物不完整",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍手挥花束，花瓣散落，人物不完整",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W666.jpeg",
+    "git_blob": "8f647e788896028709f31a5355a92ba4a860c5af"
+  },
+  {
+    "source_key": "W667",
+    "sha256": "4d099872787c9c78a9ddeeed8e942c572c12a9848e4fd55373979579d473285d",
+    "file_size": 69669,
+    "assigned_card_id": "A62",
+    "visual_description": "蓝天下花束及花瓣飞过，主体运动模糊",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。蓝天下花束及花瓣飞过，主体运动模糊",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W667.jpeg",
+    "git_blob": "736561de06323901996982cb526e00c36a7ea3bc"
   },
   {
     "source_key": "W674",
@@ -3399,6 +5335,17 @@
     "git_blob": "e7f522be3630d205127a110b755dbc1b67b0d7fd"
   },
   {
+    "source_key": "W679",
+    "sha256": "0f6ab196edd749972871d25122740bf11f94d6ec2f9ff09571d946d91155dd41",
+    "file_size": 121784,
+    "assigned_card_id": "A17",
+    "visual_description": "亭廊里男子牵女子举手，女子背对镜头，品牌字",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。亭廊里男子牵女子举手，女子背对镜头，品牌字",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W679.jpeg",
+    "git_blob": "080c2c984f072bfd4c6f161e67d469320274dde4"
+  },
+  {
     "source_key": "W681",
     "sha256": "57179bd20648ccee010634b059f3a6fb8494564c7ddbc4901bda0320b2fca94b",
     "file_size": 202341,
@@ -3408,6 +5355,17 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W681.jpeg",
     "git_blob": "fb9ae6dbad8fc1fcd21a577b6a11c03abaafd336"
+  },
+  {
+    "source_key": "W682",
+    "sha256": "6dedc79e9be563b00b4bf5a14ce8b91f7ce53ba5f60faa8f62d825dcf1fc15ca",
+    "file_size": 237863,
+    "assigned_card_id": "A17",
+    "visual_description": "同一花纹地面，两双鞋并拢站立",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。同一花纹地面，两双鞋并拢站立",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W682.jpeg",
+    "git_blob": "a1f82dbfc5d3b2c21282dc3e80f37d9c51262a57"
   },
   {
     "source_key": "W692",
@@ -3428,6 +5386,16 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W705.jpeg",
     "git_blob": "bbfeccb287ff22fe047d2e94bb3d334e1eb0e88f"
+  },
+  {
+    "source_key": "W706",
+    "sha256": "1b95a00a5632567f4b0254831e4a26e4210b98046d3db3603df06e925e18a578",
+    "assigned_card_id": "A25",
+    "visual_description": "同一室内门口的相邻帧，男女继续拿着同一件白色礼物，动作和机位与W705高度相似。",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「交换礼物或赠花」，借鉴拍摄方式，非限定真实婚礼场景。同一室内门口的相邻帧，男女继续拿着同一件白色礼物，动作和机位与W705高度相似。",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W706.jpeg",
+    "git_blob": "1e80bea5f434c92ba09f86871dc99972ac00fceb"
   },
   {
     "source_key": "W709",
@@ -3458,6 +5426,26 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W737.png",
     "git_blob": "4315ae853aa93b772aeb119350c8b4e822235193"
+  },
+  {
+    "source_key": "W752",
+    "sha256": "32ab0505352997c75f5d79e7dc0cb982a744202a37457853ad37f2d6c414d507",
+    "assigned_card_id": "A52",
+    "visual_description": "双手捧着粉色玫瑰花束的近景，花朵占据主体，未见交接对象。",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。双手捧着粉色玫瑰花束的近景，花朵占据主体，未见交接对象。",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W752.jpeg",
+    "git_blob": "c376b2fbb05914054424a0b46b1c01598f3834db"
+  },
+  {
+    "source_key": "W753",
+    "sha256": "d60c4de5f0fa4e995077a6c98168eea961ead66f280519706cb67058c14c32e7",
+    "assigned_card_id": "A52",
+    "visual_description": "与W752相近的玫瑰花束近景，双手持花，背景仍为花园。",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。与W752相近的玫瑰花束近景，双手持花，背景仍为花园。",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W753.jpeg",
+    "git_blob": "a6a990e051e9e8fb233e729e54decaf54db2b0d7"
   },
   {
     "source_key": "W768",
@@ -3623,6 +5611,17 @@
     "git_blob": "94f516541f7b69c5b48d898bfa462f9c93d0915f"
   },
   {
+    "source_key": "W925",
+    "sha256": "ceb6df6dd60d7397547a528675142b106795c6d996e5fa2bb5a3909947223b32",
+    "file_size": 197393,
+    "assigned_card_id": "A17",
+    "visual_description": "舞厅内男子背对镜头与女子面对面，背景有装饰",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。舞厅内男子背对镜头与女子面对面，背景有装饰",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W925.jpeg",
+    "git_blob": "b04968cee5460e006ec3781e10227d63b73301b1"
+  },
+  {
     "source_key": "W926",
     "sha256": "916c0b421489ed92795e565438c5fe1f208784b92b95705cff142ddffa22db62",
     "file_size": 174145,
@@ -3665,6 +5664,72 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W929.jpeg",
     "git_blob": "ea3a302638f69848a376e7d095151bfe3249ee14"
+  },
+  {
+    "source_key": "W931",
+    "sha256": "21cbb332d20e15233d02e7760bcf9a8d22ccdc2b626c16445bf57ee73186b9f0",
+    "file_size": 185664,
+    "assigned_card_id": "A17",
+    "visual_description": "户外女子从镜头方向转向背面，男子侧面微笑，双方仍保持高位牵手。",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。户外女子从镜头方向转向背面，男子侧面微笑，双方仍保持高位牵手。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/W931.jpeg",
+    "git_blob": "53b4c50cdf951b3a8194024d114493dafe861985"
+  },
+  {
+    "source_key": "W932",
+    "sha256": "7d41cd60ec9dc415488c5475e5f96ee8dc2ab3a7197510cb512e84d152508b8a",
+    "file_size": 144621,
+    "assigned_card_id": "A17",
+    "visual_description": "女子低头笑着举臂转身的近景，右侧露出男子抬起的手臂。",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。女子低头笑着举臂转身的近景，右侧露出男子抬起的手臂。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/W932.jpeg",
+    "git_blob": "77983c3164464217443ba8136caad7373ad2cc31"
+  },
+  {
+    "source_key": "W933",
+    "sha256": "4c8c558eccf21c6805d0629a0acb9e2b660dc5cb21f307148357972315213374",
+    "file_size": 175339,
+    "assigned_card_id": "A10",
+    "visual_description": "蓝衣男子掌心向上托住女子手指，手部近景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。蓝衣男子掌心向上托住女子手指，手部近景",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/W933.jpeg",
+    "git_blob": "a503b5d70e3121399b6d4871d1f033c266c9a435"
+  },
+  {
+    "source_key": "W934",
+    "sha256": "e0d8e05f84d700cf02ea14b11f438590ca63db76f3cf028e2a24ac2180ad71b9",
+    "file_size": 188443,
+    "assigned_card_id": "A10",
+    "visual_description": "两人手掌交握抬高，女子腕表清晰",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。两人手掌交握抬高，女子腕表清晰",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/W934.jpeg",
+    "git_blob": "28326803552b88ca007c0ab82696e539742d4025"
+  },
+  {
+    "source_key": "W935",
+    "sha256": "1eab5aa6b65abdb04cf53108f625071649bb9dc53ebb24711363149d4e0caa23",
+    "file_size": 133365,
+    "assigned_card_id": "A17",
+    "visual_description": "室内长裙女子赤脚站立，脚部局部取景",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。室内长裙女子赤脚站立，脚部局部取景",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/W935.jpeg",
+    "git_blob": "0cda14543b5c184dfb42c91a775cae4497eda7e3"
+  },
+  {
+    "source_key": "W936",
+    "sha256": "2a7ec29c04f904723bb9508b70d6d0c390ea5a4b6ae880e4e380cc9b8d81ae2d",
+    "file_size": 190824,
+    "assigned_card_id": "A12",
+    "visual_description": "窗边室内，蓝衣男子用手环住黑衣女子腰背，女子手臂搭肩；画面截去部分头部。",
+    "match_reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。窗边室内，蓝衣男子用手环住黑衣女子腰背，女子手臂搭肩；画面截去部分头部。",
+    "match_type": "reference",
+    "path": "assets/references/reviewed/W936.jpeg",
+    "git_blob": "45592a8211895fb50eceeeda3c4bbfb2f83d2dca"
   },
   {
     "source_key": "W937",

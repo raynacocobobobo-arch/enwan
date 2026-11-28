@@ -3602,12 +3602,17 @@ window.ENWAN_DATA = {
       "delivery_check": "动作发生前就位；不要求家人重复整理或刻意掉泪。",
       "is_core": true,
       "images": [
-        "assets/references/reviewed/W471.jpeg"
+        "assets/references/reviewed/W471.jpeg",
+        "assets/references/reviewed/W453.jpeg"
       ],
       "image_notes": [
         {
           "source": "W471",
           "reason": "明确的长辈帮新人整理领带动作，与W453女方整理衣服的关系和机位不同；广告情境作为动作参考。"
+        },
+        {
+          "source": "W453",
+          "reason": "用户保留图恢复：按现有画面描述归入「家人帮忙整理衣服」，借鉴拍摄方式，非限定真实婚礼场景。女儿站在穿礼服父亲面前，双手调整衣襟"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -3710,7 +3715,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U40c9a8da502b501ff1d2929e.jpeg",
         "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg",
         "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
-        "assets/references/reviewed/W462.jpeg"
+        "assets/references/reviewed/W462.jpeg",
+        "assets/references/reviewed/W472.jpeg"
       ],
       "image_notes": [
         {
@@ -3732,6 +3738,10 @@ window.ENWAN_DATA = {
         {
           "source": "W462",
           "reason": "用户批量恢复至 妆造与服饰细节"
+        },
+        {
+          "source": "W472",
+          "reason": "用户保留图恢复：按现有画面描述归入「妆造与服饰细节」，借鉴拍摄方式，非限定真实婚礼场景。红金婚服人物的手搭在车内扶手，特写"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -3849,7 +3859,9 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W509.jpeg",
         "assets/references/reviewed/W658.jpeg",
         "assets/references/reviewed/U7cd9db21c0423cc935d0826d.jpeg",
-        "assets/references/reviewed/U940cdafad7484345f51a3fb0.jpeg"
+        "assets/references/reviewed/U940cdafad7484345f51a3fb0.jpeg",
+        "assets/references/reviewed/W508.jpeg",
+        "assets/references/reviewed/W659.jpeg"
       ],
       "image_notes": [
         {
@@ -3871,6 +3883,14 @@ window.ENWAN_DATA = {
         {
           "source": "U940cdafad7484345f51a3fb0",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 车内镜头 / 车内镜头（返程）」恢复至「婚车内牵手与依偎」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W508",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚车内牵手与依偎」，借鉴拍摄方式，非限定真实婚礼场景。车厢里红金衣袖人物的双手接触，玻璃反光较重"
+        },
+        {
+          "source": "W659",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚车内牵手与依偎」，借鉴拍摄方式，非限定真实婚礼场景。夜间车内女子转头看男子，字幕水印"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -3924,7 +3944,19 @@ window.ENWAN_DATA = {
       "images": [
         "assets/references/reviewed/W551.jpeg",
         "assets/references/reviewed/W615.jpeg",
-        "assets/references/reviewed/W025.jpeg"
+        "assets/references/reviewed/W025.jpeg",
+        "assets/references/reviewed/W406.jpeg",
+        "assets/references/reviewed/W440.jpeg",
+        "assets/references/reviewed/W441.jpeg",
+        "assets/references/reviewed/W503.jpeg",
+        "assets/references/reviewed/W606.jpeg",
+        "assets/references/reviewed/W607.jpeg",
+        "assets/references/reviewed/W608.jpeg",
+        "assets/references/reviewed/W611.jpeg",
+        "assets/references/reviewed/W612.jpeg",
+        "assets/references/reviewed/W657.jpeg",
+        "assets/references/reviewed/W933.jpeg",
+        "assets/references/reviewed/W934.jpeg"
       ],
       "image_notes": [
         {
@@ -3938,6 +3970,54 @@ window.ENWAN_DATA = {
         {
           "source": "W025",
           "reason": "采用：主观机位牵手带领动作，手与人物关系明确"
+        },
+        {
+          "source": "W406",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。两人手部相握，女方戴蕾丝手套"
+        },
+        {
+          "source": "W440",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。红袖与深色袖手部相握，婚纱后景"
+        },
+        {
+          "source": "W441",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。红袖与黑袖手部相握的较广近景"
+        },
+        {
+          "source": "W503",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。红金礼服袖口与蓝衬衫人物手部交握特写"
+        },
+        {
+          "source": "W606",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。两双戴手表的手相互靠近"
+        },
+        {
+          "source": "W607",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。绿背景下两只手相握，均戴腕表"
+        },
+        {
+          "source": "W608",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。粉色服饰两只手接触，戒指饰品显眼"
+        },
+        {
+          "source": "W611",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。绿色背景下握手特写失焦"
+        },
+        {
+          "source": "W612",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。海边两人伸手尚未碰触，头部被裁"
+        },
+        {
+          "source": "W657",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。暗处两只手相握，中央字幕"
+        },
+        {
+          "source": "W933",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。蓝衣男子掌心向上托住女子手指，手部近景"
+        },
+        {
+          "source": "W934",
+          "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。两人手掌交握抬高，女子腕表清晰"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -3965,7 +4045,9 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W058.jpeg",
         "assets/references/reviewed/W062.jpeg",
         "assets/references/reviewed/W063.jpeg",
-        "assets/references/reviewed/W066.png"
+        "assets/references/reviewed/W066.png",
+        "assets/references/reviewed/W524.jpeg",
+        "assets/references/reviewed/W525.jpeg"
       ],
       "image_notes": [
         {
@@ -4019,6 +4101,14 @@ window.ENWAN_DATA = {
         {
           "source": "W066",
           "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W524",
+          "reason": "用户保留图恢复：按现有画面描述归入「站定自然对视」，借鉴拍摄方式，非限定真实婚礼场景。男子被女子背影遮挡的对视近景，画面中央有大幅品牌字样"
+        },
+        {
+          "source": "W525",
+          "reason": "用户保留图恢复：按现有画面描述归入「站定自然对视」，借鉴拍摄方式，非限定真实婚礼场景。女子从男子肩背后看向前方，男士虚化占据大部分画面"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4041,7 +4131,17 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W176.png",
         "assets/references/reviewed/W056.jpeg",
         "assets/references/reviewed/W169.jpeg",
-        "assets/references/reviewed/W171.jpeg"
+        "assets/references/reviewed/W171.jpeg",
+        "assets/references/reviewed/W170.jpeg",
+        "assets/references/reviewed/W405.jpeg",
+        "assets/references/reviewed/W407.jpeg",
+        "assets/references/reviewed/W408.jpeg",
+        "assets/references/reviewed/W409.jpeg",
+        "assets/references/reviewed/W427.jpeg",
+        "assets/references/reviewed/W515.jpeg",
+        "assets/references/reviewed/W516.jpeg",
+        "assets/references/reviewed/W518.jpeg",
+        "assets/references/reviewed/W936.jpeg"
       ],
       "image_notes": [
         {
@@ -4075,6 +4175,46 @@ window.ENWAN_DATA = {
         {
           "source": "W171",
           "reason": "采用：亲密互动、手臂环抱及侧向近景明确，与W169迎接全景互补"
+        },
+        {
+          "source": "W170",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。机场两人拥抱的面部近景"
+        },
+        {
+          "source": "W405",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。女子拥抱男方，面部及手运动模糊"
+        },
+        {
+          "source": "W407",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。男子低头亲吻女子戴手套的手"
+        },
+        {
+          "source": "W408",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。女子笑着拥抱男方，面部略糊"
+        },
+        {
+          "source": "W409",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。白衣人物拥抱运动虚焦"
+        },
+        {
+          "source": "W427",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。拥抱女子近景，手上戒指"
+        },
+        {
+          "source": "W515",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。男女鼻尖极近、闭眼，珠宝耳饰占画面突出位置"
+        },
+        {
+          "source": "W516",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。山野天空下两人面对面靠近亲吻，人物逆光偏暗"
+        },
+        {
+          "source": "W518",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。室内强逆光下男子抱起女子，女子双手环住其肩颈"
+        },
+        {
+          "source": "W936",
+          "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。窗边室内，蓝衣男子用手环住黑衣女子腰背，女子手臂搭肩；画面截去部分头部。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4094,7 +4234,9 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W265.jpeg",
         "assets/references/reviewed/W521.jpeg",
         "assets/references/reviewed/W546.jpeg",
-        "assets/references/reviewed/W674.jpeg"
+        "assets/references/reviewed/W674.jpeg",
+        "assets/references/reviewed/W263.jpeg",
+        "assets/references/reviewed/W264.jpeg"
       ],
       "image_notes": [
         {
@@ -4116,6 +4258,14 @@ window.ENWAN_DATA = {
         {
           "source": "W674",
           "reason": "补充年长夫妻的坐姿依靠，亦可作新人或长辈双人自然互动参考"
+        },
+        {
+          "source": "W263",
+          "reason": "用户保留图恢复：按现有画面描述归入「并肩靠在一起」，借鉴拍摄方式，非限定真实婚礼场景。女子靠近男子肩侧，男子低头笑看女子"
+        },
+        {
+          "source": "W264",
+          "reason": "用户保留图恢复：按现有画面描述归入「并肩靠在一起」，借鉴拍摄方式，非限定真实婚礼场景。两人肩部靠近，男子抬头、女子微笑"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4180,7 +4330,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W835.jpeg",
         "assets/references/reviewed/W845.jpeg",
         "assets/references/reviewed/W920.jpeg",
-        "assets/references/reviewed/W1026.jpeg"
+        "assets/references/reviewed/W1026.jpeg",
+        "assets/references/reviewed/W431.png"
       ],
       "image_notes": [
         {
@@ -4218,6 +4369,10 @@ window.ENWAN_DATA = {
         {
           "source": "W1026",
           "reason": "采用：亲友协助拍摄的侧面手部调度，不推断设备具体类型"
+        },
+        {
+          "source": "W431",
+          "reason": "用户保留图恢复：按现有画面描述归入「互相拍照与看照片」，借鉴拍摄方式，非限定真实婚礼场景。男子手持相机微笑"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4285,7 +4440,13 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W927.jpeg",
         "assets/references/reviewed/W928.jpeg",
         "assets/references/reviewed/W929.jpeg",
-        "assets/references/reviewed/W029.jpeg"
+        "assets/references/reviewed/W029.jpeg",
+        "assets/references/reviewed/W679.jpeg",
+        "assets/references/reviewed/W682.jpeg",
+        "assets/references/reviewed/W925.jpeg",
+        "assets/references/reviewed/W931.jpeg",
+        "assets/references/reviewed/W932.jpeg",
+        "assets/references/reviewed/W935.jpeg"
       ],
       "image_notes": [
         {
@@ -4315,6 +4476,30 @@ window.ENWAN_DATA = {
         {
           "source": "W029",
           "reason": "采用：牵手转身或慢舞的双人全身调度"
+        },
+        {
+          "source": "W679",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。亭廊里男子牵女子举手，女子背对镜头，品牌字"
+        },
+        {
+          "source": "W682",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。同一花纹地面，两双鞋并拢站立"
+        },
+        {
+          "source": "W925",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。舞厅内男子背对镜头与女子面对面，背景有装饰"
+        },
+        {
+          "source": "W931",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。户外女子从镜头方向转向背面，男子侧面微笑，双方仍保持高位牵手。"
+        },
+        {
+          "source": "W932",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。女子低头笑着举臂转身的近景，右侧露出男子抬起的手臂。"
+        },
+        {
+          "source": "W935",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。室内长裙女子赤脚站立，脚部局部取景"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4331,7 +4516,10 @@ window.ENWAN_DATA = {
       "is_core": false,
       "images": [
         "assets/references/reviewed/W387.jpeg",
-        "assets/references/reviewed/W401.jpeg"
+        "assets/references/reviewed/W401.jpeg",
+        "assets/references/reviewed/W391.jpeg",
+        "assets/references/reviewed/W399.jpeg",
+        "assets/references/reviewed/W402.jpeg"
       ],
       "image_notes": [
         {
@@ -4341,6 +4529,18 @@ window.ENWAN_DATA = {
         {
           "source": "W401",
           "reason": "A28：双人坐姿求婚与情绪反应均清晰，补充W387跪姿求婚的不同场景；珠宝广告调度参考"
+        },
+        {
+          "source": "W391",
+          "reason": "用户保留图恢复：按现有画面描述归入「求婚与惊喜」，借鉴拍摄方式，非限定真实婚礼场景。广告相片框中男方单膝跪地，女方持花"
+        },
+        {
+          "source": "W399",
+          "reason": "用户保留图恢复：按现有画面描述归入「求婚与惊喜」，借鉴拍摄方式，非限定真实婚礼场景。草地俯拍一男一女坐躺，中央标题"
+        },
+        {
+          "source": "W402",
+          "reason": "用户保留图恢复：按现有画面描述归入「求婚与惊喜」，借鉴拍摄方式，非限定真实婚礼场景。女子躺在男子腿旁，手持戒指盒，仰头望"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4406,7 +4606,24 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R302.jpeg",
         "assets/references/reviewed/R311.jpeg",
         "assets/references/reviewed/R322.jpeg",
-        "assets/references/reviewed/R052.jpeg"
+        "assets/references/reviewed/R052.jpeg",
+        "assets/references/reviewed/R033.jpeg",
+        "assets/references/reviewed/R047.jpeg",
+        "assets/references/reviewed/R057.jpeg",
+        "assets/references/reviewed/R126.jpeg",
+        "assets/references/reviewed/R127.jpeg",
+        "assets/references/reviewed/R135.jpeg",
+        "assets/references/reviewed/R168.jpeg",
+        "assets/references/reviewed/R169.jpeg",
+        "assets/references/reviewed/R171.png",
+        "assets/references/reviewed/R184.jpeg",
+        "assets/references/reviewed/R225.jpeg",
+        "assets/references/reviewed/R309.jpeg",
+        "assets/references/reviewed/R320.jpeg",
+        "assets/references/reviewed/R321.jpeg",
+        "assets/references/reviewed/R349.jpeg",
+        "assets/references/reviewed/R350.jpeg",
+        "assets/references/reviewed/R351.jpeg"
       ],
       "image_notes": [
         {
@@ -4488,6 +4705,74 @@ window.ENWAN_DATA = {
         {
           "source": "R052",
           "reason": "采用：自然风吹发、回望微笑与浅景深，补充户外柔光新娘肖像"
+        },
+        {
+          "source": "R033",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。男子在窗前办公室内站立剪影，品牌字幕"
+        },
+        {
+          "source": "R047",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。岩壁前戴帽人物仰望"
+        },
+        {
+          "source": "R057",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。夕阳逆光女子侧身"
+        },
+        {
+          "source": "R126",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。绿树与石桥中男子站立远景"
+        },
+        {
+          "source": "R127",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。湖边戴眼镜男子侧脸"
+        },
+        {
+          "source": "R135",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。树下男子扶石栏"
+        },
+        {
+          "source": "R168",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子低头"
+        },
+        {
+          "source": "R169",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子仰头"
+        },
+        {
+          "source": "R171",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。男子背影带专业字样"
+        },
+        {
+          "source": "R184",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。树前长辈正面半身"
+        },
+        {
+          "source": "R225",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。仰拍红柱与男子举手"
+        },
+        {
+          "source": "R309",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。草地前景虚实与远处人影"
+        },
+        {
+          "source": "R320",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。暗色建筑孔洞远处人物"
+        },
+        {
+          "source": "R321",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。斜俯拍弧形台阶上人物"
+        },
+        {
+          "source": "R349",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。长衣男子仰视树与屋檐"
+        },
+        {
+          "source": "R350",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性眼部超近景"
+        },
+        {
+          "source": "R351",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性抬眼"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4503,12 +4788,17 @@ window.ENWAN_DATA = {
       "delivery_check": "入场全程＋等待者反应；不挡宾客或仪式通道。",
       "is_core": true,
       "images": [
-        "assets/references/reviewed/W492.png"
+        "assets/references/reviewed/W492.png",
+        "assets/references/reviewed/W491.png"
       ],
       "image_notes": [
         {
           "source": "W492",
           "reason": "有仪式行进空间和新人双人关系，可参考侧方机位；画面有字幕，注明影视参考而非婚礼实拍。"
+        },
+        {
+          "source": "W491",
+          "reason": "用户保留图恢复：按现有画面描述归入「入场与走向仪式区」，借鉴拍摄方式，非限定真实婚礼场景。教堂花艺通道中新人背对镜头向前，前景虚化严重且字幕遮挡"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4523,9 +4813,21 @@ window.ENWAN_DATA = {
       "camera": "侧方交代新人和家长；重点抓手部、家长表情、另一方等待。",
       "delivery_check": "父母与新人关系＋手部交接（若有）＋双方反应。",
       "is_core": true,
-      "images": [],
-      "image_notes": [],
-      "reference_note": ""
+      "images": [
+        "assets/references/reviewed/W446.png",
+        "assets/references/reviewed/W447.png"
+      ],
+      "image_notes": [
+        {
+          "source": "W446",
+          "reason": "用户保留图恢复：按现有画面描述归入「父母陪伴与交接」，借鉴拍摄方式，非限定真实婚礼场景。父亲与戴头纱女儿并肩，焦点在父亲"
+        },
+        {
+          "source": "W447",
+          "reason": "用户保留图恢复：按现有画面描述归入「父母陪伴与交接」，借鉴拍摄方式，非限定真实婚礼场景。父亲与头纱新娘并肩，新娘侧脸微笑"
+        }
+      ],
+      "reference_note": "拍摄方法参考；广告或影视场景仅借鉴机位、构图、光影与动作。"
     },
     {
       "id": "A20",
@@ -4571,7 +4873,8 @@ window.ENWAN_DATA = {
       "images": [
         "assets/references/reviewed/W426.jpeg",
         "assets/references/reviewed/W480.jpeg",
-        "assets/references/reviewed/R288.jpeg"
+        "assets/references/reviewed/R288.jpeg",
+        "assets/references/reviewed/W493.png"
       ],
       "image_notes": [
         {
@@ -4585,6 +4888,10 @@ window.ENWAN_DATA = {
         {
           "source": "R288",
           "reason": "采用：戒指与指尖交互明确，补充横向紧凑特写；非仪式实拍"
+        },
+        {
+          "source": "W493",
+          "reason": "用户保留图恢复：按现有画面描述归入「交换戒指」，借鉴拍摄方式，非限定真实婚礼场景。手指为戴蕾丝手套的人戴钻戒，低清特写带字幕"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4621,12 +4928,22 @@ window.ENWAN_DATA = {
       "delivery_check": "抛出、飞行、接住或落地、真实反应；注意人群安全。",
       "is_core": true,
       "images": [
-        "assets/references/reviewed/W498.jpeg"
+        "assets/references/reviewed/W498.jpeg",
+        "assets/references/reviewed/W496.jpeg",
+        "assets/references/reviewed/W497.jpeg"
       ],
       "image_notes": [
         {
           "source": "W498",
           "reason": "花束与接花群体同框，清楚呈现抛捧花过程中的接花反应，直接适用于A23。"
+        },
+        {
+          "source": "W496",
+          "reason": "用户保留图恢复：按现有画面描述归入「抛捧花」，借鉴拍摄方式，非限定真实婚礼场景。手捧花束的新娘张嘴惊喜，后方年长女子微笑、前景鼓掌手"
+        },
+        {
+          "source": "W497",
+          "reason": "用户保留图恢复：按现有画面描述归入「抛捧花」，借鉴拍摄方式，非限定真实婚礼场景。从人群后方低机位看远处新人，近处宾客背影及手机遮挡"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4747,7 +5064,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U0ac3598f78c6c3af32bd1729.jpeg",
         "assets/references/reviewed/U37b85b8ef807cb870b7c625d.jpeg",
         "assets/references/reviewed/Ubc6873d8b77ee52f40b03a12.jpeg",
-        "assets/references/reviewed/Uf37602e77767447968105b66.jpeg"
+        "assets/references/reviewed/Uf37602e77767447968105b66.jpeg",
+        "assets/references/reviewed/W465.jpeg"
       ],
       "image_notes": [
         {
@@ -4793,6 +5111,10 @@ window.ENWAN_DATA = {
         {
           "source": "Uf37602e77767447968105b66",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘亲友：早上筹备婚礼」恢复至「与亲友同框交流」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W465",
+          "reason": "用户保留图恢复：按现有画面描述归入「与亲友同框交流」，借鉴拍摄方式，非限定真实婚礼场景。红色婚庆布置室内长者并坐沙发"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4813,7 +5135,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W709.jpeg",
         "assets/references/reviewed/W737.png",
         "assets/references/reviewed/W777.jpeg",
-        "assets/references/reviewed/W792.png"
+        "assets/references/reviewed/W792.png",
+        "assets/references/reviewed/W706.jpeg"
       ],
       "image_notes": [
         {
@@ -4839,6 +5162,10 @@ window.ENWAN_DATA = {
         {
           "source": "W792",
           "reason": "采用：利用前景遮挡和双方递接关系表现赠花"
+        },
+        {
+          "source": "W706",
+          "reason": "用户保留图恢复：按现有画面描述归入「交换礼物或赠花」，借鉴拍摄方式，非限定真实婚礼场景。同一室内门口的相邻帧，男女继续拿着同一件白色礼物，动作和机位与W705高度相似。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4860,7 +5187,9 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W1027.png",
         "assets/references/reviewed/R353.jpeg",
         "assets/references/reviewed/U16e33b218d9a23c5fda2593e.jpeg",
-        "assets/references/reviewed/W008.png"
+        "assets/references/reviewed/W008.png",
+        "assets/references/reviewed/R376.jpeg",
+        "assets/references/reviewed/R378.jpeg"
       ],
       "image_notes": [
         {
@@ -4890,6 +5219,14 @@ window.ENWAN_DATA = {
         {
           "source": "W008",
           "reason": "用户批量恢复至 照片展示与回忆"
+        },
+        {
+          "source": "R376",
+          "reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。摄影展转角及墙面照片"
+        },
+        {
+          "source": "R378",
+          "reason": "用户保留图恢复：按现有画面描述归入「照片展示与回忆」，借鉴拍摄方式，非限定真实婚礼场景。狭长摄影展廊"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5099,7 +5436,13 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ucb74fc568ee4d92ef1e79f0a.jpeg",
         "assets/references/reviewed/Uc84d33e96005f6aef8629128.jpeg",
         "assets/references/reviewed/U25b2065d497bbc9bbc12e5e4.jpeg",
-        "assets/references/reviewed/U99d56d1d70b60514d4598050.jpeg"
+        "assets/references/reviewed/U99d56d1d70b60514d4598050.jpeg",
+        "assets/references/reviewed/R075.jpeg",
+        "assets/references/reviewed/R076.jpeg",
+        "assets/references/reviewed/R101.jpeg",
+        "assets/references/reviewed/R102.jpeg",
+        "assets/references/reviewed/R103.jpeg",
+        "assets/references/reviewed/R104.jpeg"
       ],
       "image_notes": [
         {
@@ -5125,6 +5468,30 @@ window.ENWAN_DATA = {
         {
           "source": "U99d56d1d70b60514d4598050",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 新郎酷炫造型镜头」恢复至「新郎单人造型」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "R075",
+          "reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。暖色墙前西装男子侧向回头"
+        },
+        {
+          "source": "R076",
+          "reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。暖色墙前西装男子看镜头"
+        },
+        {
+          "source": "R101",
+          "reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。岩石前男子低头侧身"
+        },
+        {
+          "source": "R102",
+          "reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。岩石前男子抬头侧身"
+        },
+        {
+          "source": "R103",
+          "reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。高架前男子逆光正面"
+        },
+        {
+          "source": "R104",
+          "reason": "用户保留图恢复：按现有画面描述归入「新郎单人造型」，借鉴拍摄方式，非限定真实婚礼场景。高架前男子逆光及字幕"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5176,7 +5543,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ud346c52665f54658c7844b4d.jpeg",
         "assets/references/reviewed/U4d5bcccc2f6a55adabd5bbee.jpeg",
         "assets/references/reviewed/U9bdf5b6e506b536253eafb4b.jpeg",
-        "assets/references/reviewed/U35990ebd8ef4df1fdb876532.jpeg"
+        "assets/references/reviewed/U35990ebd8ef4df1fdb876532.jpeg",
+        "assets/references/reviewed/W499.jpeg"
       ],
       "image_notes": [
         {
@@ -5202,6 +5570,10 @@ window.ENWAN_DATA = {
         {
           "source": "U35990ebd8ef4df1fdb876532",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 伴郎」恢复至「新郎与伴郎互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W499",
+          "reason": "用户保留图恢复：按现有画面描述归入「新郎与伴郎互动」，借鉴拍摄方式，非限定真实婚礼场景。三名系领结背带的男士并排鼓掌起哄，后方为仪式宾客"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5429,7 +5801,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R063.jpeg",
         "assets/references/reviewed/R064.jpeg",
         "assets/references/reviewed/R071.jpeg",
-        "assets/references/reviewed/R072.jpeg"
+        "assets/references/reviewed/R072.jpeg",
+        "assets/references/reviewed/W432.png"
       ],
       "image_notes": [
         {
@@ -5487,6 +5860,10 @@ window.ENWAN_DATA = {
         {
           "source": "R072",
           "reason": "用户批量恢复至 新娘婚纱单人摆拍"
+        },
+        {
+          "source": "W432",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘婚纱单人摆拍」，借鉴拍摄方式，非限定真实婚礼场景。白纱下女子看镜头，录制框叠加"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5501,9 +5878,21 @@ window.ENWAN_DATA = {
       "camera": "对称或平衡构图、全身、刺绣头饰及手部细节。",
       "delivery_check": "服装整体、细节与自然表情。",
       "is_core": false,
-      "images": [],
-      "image_notes": [],
-      "reference_note": ""
+      "images": [
+        "assets/references/reviewed/R085.jpeg",
+        "assets/references/reviewed/R086.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "R085",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘秀禾服摆拍」，借鉴拍摄方式，非限定真实婚礼场景。黑背景红衣女子低头半身"
+        },
+        {
+          "source": "R086",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘秀禾服摆拍」，借鉴拍摄方式，非限定真实婚礼场景。黑背景红衣女子转身看镜头"
+        }
+      ],
+      "reference_note": "拍摄方法参考；广告或影视场景仅借鉴机位、构图、光影与动作。"
     },
     {
       "id": "A47",
@@ -5583,7 +5972,16 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Uef4992cfc83f5dc9c25f8922.jpeg",
         "assets/references/reviewed/Uf2e9e3230df0e69c1b062cb2.jpeg",
         "assets/references/reviewed/U58649af58de0ac6c5f0351f5.jpeg",
-        "assets/references/reviewed/U6a94fdc7d0a50f3a3b3d4282.jpeg"
+        "assets/references/reviewed/U6a94fdc7d0a50f3a3b3d4282.jpeg",
+        "assets/references/reviewed/W443.jpeg",
+        "assets/references/reviewed/W450.jpeg",
+        "assets/references/reviewed/W451.jpeg",
+        "assets/references/reviewed/W454.jpeg",
+        "assets/references/reviewed/W456.jpeg",
+        "assets/references/reviewed/W457.jpeg",
+        "assets/references/reviewed/W459.jpeg",
+        "assets/references/reviewed/W460.jpeg",
+        "assets/references/reviewed/W461.jpeg"
       ],
       "image_notes": [
         {
@@ -5613,6 +6011,42 @@ window.ENWAN_DATA = {
         {
           "source": "U6a94fdc7d0a50f3a3b3d4282",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘父母：早上筹备婚礼」恢复至「新娘与父母互动」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W443",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。年轻女子手指轻托年长女子脸颊"
+        },
+        {
+          "source": "W450",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。新娘前景虚化，父亲远处站立微笑"
+        },
+        {
+          "source": "W451",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父亲微笑特写"
+        },
+        {
+          "source": "W454",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父女并肩，新娘头部靠近父亲"
+        },
+        {
+          "source": "W456",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父女肩部依偎中近景，新娘微笑"
+        },
+        {
+          "source": "W457",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父女侧脸依偎近景，父亲面部清楚"
+        },
+        {
+          "source": "W459",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。新娘侧脸望向父亲背影"
+        },
+        {
+          "source": "W460",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。父亲拥住新娘肩部，新娘闭眼依偎"
+        },
+        {
+          "source": "W461",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘与父母互动」，借鉴拍摄方式，非限定真实婚礼场景。中式新娘坐在镜前，父亲站在身后整理饰物"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5633,7 +6067,9 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ufb7d21dcd03558f4c28cd5f0.jpeg",
         "assets/references/reviewed/U7e1d0312711bc3905e768d9d.jpeg",
         "assets/references/reviewed/Ub7a1e986fecbe828383695ab.jpeg",
-        "assets/references/reviewed/Udb2c17afe24fd538495d754b.jpeg"
+        "assets/references/reviewed/Udb2c17afe24fd538495d754b.jpeg",
+        "assets/references/reviewed/W502.jpeg",
+        "assets/references/reviewed/W505.jpeg"
       ],
       "image_notes": [
         {
@@ -5659,6 +6095,14 @@ window.ENWAN_DATA = {
         {
           "source": "Udb2c17afe24fd538495d754b",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 女方出发仪式」恢复至「新娘出门与告别」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W502",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。透过车辆玻璃见红色中式礼服女子和陪伴者，在红伞下移动"
+        },
+        {
+          "source": "W505",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。从车外贴近车门拍摄新娘低头登车，车头花饰遮挡部分画面"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5793,7 +6237,11 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U6badd1cc88fe35eaadee4e70.jpeg",
         "assets/references/reviewed/U2e3d1804793da19387c4bd7d.jpeg",
         "assets/references/reviewed/U6bb63eb47ab558b5e04915e8.jpeg",
-        "assets/references/reviewed/Uebdb1c02842f9f8f262776dd.jpeg"
+        "assets/references/reviewed/Uebdb1c02842f9f8f262776dd.jpeg",
+        "assets/references/reviewed/R437.jpeg",
+        "assets/references/reviewed/R438.jpeg",
+        "assets/references/reviewed/R439.jpeg",
+        "assets/references/reviewed/R440.jpeg"
       ],
       "image_notes": [
         {
@@ -5891,6 +6339,22 @@ window.ENWAN_DATA = {
         {
           "source": "Uebdb1c02842f9f8f262776dd",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 屋里布置空镜」恢复至「婚房室内布置」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "R437",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。厨电样板间斜角"
+        },
+        {
+          "source": "R438",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。厨电样板间正面"
+        },
+        {
+          "source": "R439",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。家电展陈阳台绿植及座椅"
+        },
+        {
+          "source": "R440",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。阳台样板间平视"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5912,7 +6376,24 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ua199f4ac0f0f064ee6ca7cde.jpeg",
         "assets/references/reviewed/U7d3620823baaa72eab22b7d6.jpeg",
         "assets/references/reviewed/U2814b01a0debb0fc99388432.jpeg",
-        "assets/references/reviewed/Uefecf71d8646ef59be4dfb4b.jpeg"
+        "assets/references/reviewed/Uefecf71d8646ef59be4dfb4b.jpeg",
+        "assets/references/reviewed/R374.jpeg",
+        "assets/references/reviewed/R375.jpeg",
+        "assets/references/reviewed/R408.jpeg",
+        "assets/references/reviewed/R409.jpeg",
+        "assets/references/reviewed/R428.jpeg",
+        "assets/references/reviewed/R429.jpeg",
+        "assets/references/reviewed/R435.jpeg",
+        "assets/references/reviewed/R436.jpeg",
+        "assets/references/reviewed/W400.jpeg",
+        "assets/references/reviewed/W403.jpeg",
+        "assets/references/reviewed/W458.jpeg",
+        "assets/references/reviewed/W468.jpeg",
+        "assets/references/reviewed/W469.jpeg",
+        "assets/references/reviewed/W495.jpeg",
+        "assets/references/reviewed/W514.jpeg",
+        "assets/references/reviewed/W752.jpeg",
+        "assets/references/reviewed/W753.jpeg"
       ],
       "image_notes": [
         {
@@ -5942,6 +6423,74 @@ window.ENWAN_DATA = {
         {
           "source": "Uefecf71d8646ef59be4dfb4b",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 细节空镜：戒指、手捧花、秀禾」恢复至「婚礼物件细节」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "R374",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。手机镜头及机身"
+        },
+        {
+          "source": "R375",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。白色厨电及绿植前景"
+        },
+        {
+          "source": "R408",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车与品牌展板"
+        },
+        {
+          "source": "R409",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车正侧面展板"
+        },
+        {
+          "source": "R428",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。鸟形木质装饰近景"
+        },
+        {
+          "source": "R429",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。鸟形装饰相邻帧"
+        },
+        {
+          "source": "R435",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车陈列和字母展板"
+        },
+        {
+          "source": "R436",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。电动车陈列相邻帧"
+        },
+        {
+          "source": "W400",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。手打开黑色戒指盒特写"
+        },
+        {
+          "source": "W403",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。钻戒戴在手指上，手部特写"
+        },
+        {
+          "source": "W458",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。新娘手搭父亲手臂，手表占据视觉中心"
+        },
+        {
+          "source": "W468",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。手抚摸红色双喜刺绣织物"
+        },
+        {
+          "source": "W469",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。中年男子独坐桌边查看黑色皮鞋，旁有鞋盒"
+        },
+        {
+          "source": "W495",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。数个红色气球局部特写，带品牌水印"
+        },
+        {
+          "source": "W514",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。车内档把附近摆有双喜饰件与两本结婚证，手放在饰件旁"
+        },
+        {
+          "source": "W752",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。双手捧着粉色玫瑰花束的近景，花朵占据主体，未见交接对象。"
+        },
+        {
+          "source": "W753",
+          "reason": "用户保留图恢复：按现有画面描述归入「婚礼物件细节」，借鉴拍摄方式，非限定真实婚礼场景。与W752相近的玫瑰花束近景，双手持花，背景仍为花园。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6061,7 +6610,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U1ab29f4311e2e9757d3fa7b4.jpeg",
         "assets/references/reviewed/U14a30293e4440aed09a8f734.jpeg",
         "assets/references/reviewed/U8d509513c0871d36bffd8245.jpeg",
-        "assets/references/reviewed/Uaba9d60ed2fb2727faa12ccd.jpeg"
+        "assets/references/reviewed/Uaba9d60ed2fb2727faa12ccd.jpeg",
+        "assets/references/reviewed/W483.jpeg"
       ],
       "image_notes": [
         {
@@ -6095,6 +6645,10 @@ window.ENWAN_DATA = {
         {
           "source": "Uaba9d60ed2fb2727faa12ccd",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 新郎伴郎挤门进门热闹的镜头」恢复至「接亲挤门」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W483",
+          "reason": "用户保留图恢复：按现有画面描述归入「接亲挤门」，借鉴拍摄方式，非限定真实婚礼场景。红喜字门口，门内外多人互相招呼，近处人物大幅遮挡"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6221,7 +6775,10 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ucbe6f493aa4cefdf6f476d4a.jpeg",
         "assets/references/reviewed/Uf0c4a1c45d666bd58a87dc88.jpeg",
         "assets/references/reviewed/Ua710777e51890ab1e10ac554.jpeg",
-        "assets/references/reviewed/Ub808c3ed6e6ea855a514dc65.jpeg"
+        "assets/references/reviewed/Ub808c3ed6e6ea855a514dc65.jpeg",
+        "assets/references/reviewed/W448.png",
+        "assets/references/reviewed/W488.jpeg",
+        "assets/references/reviewed/W494.jpeg"
       ],
       "image_notes": [
         {
@@ -6239,6 +6796,18 @@ window.ENWAN_DATA = {
         {
           "source": "Ub808c3ed6e6ea855a514dc65",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店典礼」恢复至「酒店典礼纪实」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W448",
+          "reason": "用户保留图恢复：按现有画面描述归入「酒店典礼纪实」，借鉴拍摄方式，非限定真实婚礼场景。仪式区宾客面向关闭的大门"
+        },
+        {
+          "source": "W488",
+          "reason": "用户保留图恢复：按现有画面描述归入「酒店典礼纪实」，借鉴拍摄方式，非限定真实婚礼场景。宾客肩后拍新娘背影与对面微笑新郎，花艺背景"
+        },
+        {
+          "source": "W494",
+          "reason": "用户保留图恢复：按现有画面描述归入「酒店典礼纪实」，借鉴拍摄方式，非限定真实婚礼场景。长廊拱门尽头新人站在花艺台前，宾客分列两侧，远景"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6256,7 +6825,10 @@ window.ENWAN_DATA = {
       "images": [
         "assets/references/reviewed/Uef959b1655dfebb43b57fc31.jpeg",
         "assets/references/reviewed/Ub1b5a085da25778e0dca45bd.jpeg",
-        "assets/references/reviewed/Uc046cd3d490b0eae2686270e.jpeg"
+        "assets/references/reviewed/Uc046cd3d490b0eae2686270e.jpeg",
+        "assets/references/reviewed/W442.jpeg",
+        "assets/references/reviewed/W449.png",
+        "assets/references/reviewed/W463.jpeg"
       ],
       "image_notes": [
         {
@@ -6270,6 +6842,18 @@ window.ENWAN_DATA = {
         {
           "source": "Uc046cd3d490b0eae2686270e",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 新娘情感镜头」恢复至「新娘情绪与独白」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "W442",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘情绪与独白」，借鉴拍摄方式，非限定真实婚礼场景。头纱新娘侧头看向前景人物"
+        },
+        {
+          "source": "W449",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘情绪与独白」，借鉴拍摄方式，非限定真实婚礼场景。头纱下新娘眼含泪水近景"
+        },
+        {
+          "source": "W463",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘情绪与独白」，借鉴拍摄方式，非限定真实婚礼场景。中式新娘抬头望向画外"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6304,12 +6888,436 @@ window.ENWAN_DATA = {
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A62",
+      "category": "环境与场布",
+      "title": "光影与抽象转场",
+      "action_level": "选拍",
+      "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
+      "prompt": "利用逆光、剪影、焦外、反射、遮挡或光斑形成情绪过渡。",
+      "camera": "固定机位或缓慢运动，控制曝光与虚实；避免无目的晃动。",
+      "delivery_check": "适用于片头、段落连接和情绪留白。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/R185.jpeg",
+        "assets/references/reviewed/R226.jpeg",
+        "assets/references/reviewed/R388.jpeg",
+        "assets/references/reviewed/R398.jpeg",
+        "assets/references/reviewed/R399.jpeg",
+        "assets/references/reviewed/W466.jpeg",
+        "assets/references/reviewed/W477.jpeg",
+        "assets/references/reviewed/W478.jpeg",
+        "assets/references/reviewed/W482.jpeg",
+        "assets/references/reviewed/W485.jpeg",
+        "assets/references/reviewed/W523.jpeg",
+        "assets/references/reviewed/W666.jpeg",
+        "assets/references/reviewed/W667.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "R185",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。绿色散景与衣服边缘"
+        },
+        {
+          "source": "R226",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。暗场狭窄亮缝"
+        },
+        {
+          "source": "R388",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。太阳与建筑屋檐"
+        },
+        {
+          "source": "R398",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。窄巷快速前进模糊"
+        },
+        {
+          "source": "R399",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。门洞前进模糊画面"
+        },
+        {
+          "source": "W466",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。女子隔玻璃向外看，前景反射"
+        },
+        {
+          "source": "W477",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。建筑之间天空上方远处飞起一束花"
+        },
+        {
+          "source": "W478",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍天空中的旋转花束，背景楼宇及字幕"
+        },
+        {
+          "source": "W482",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。贴地低机位拍西装裤及皮鞋沿酒店走廊迈步"
+        },
+        {
+          "source": "W485",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。浅色天花板背景中黄色彩纸飘落，无人物"
+        },
+        {
+          "source": "W523",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。黑色背景中男女鞋尖相抵，女子踮脚，地面有倒影"
+        },
+        {
+          "source": "W666",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍手挥花束，花瓣散落，人物不完整"
+        },
+        {
+          "source": "W667",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。蓝天下花束及花瓣飞过，主体运动模糊"
+        }
+      ],
+      "reference_note": "拍摄方法参考；广告或影视场景仅借鉴机位、构图、光影与动作。"
+    },
+    {
+      "id": "A63",
+      "category": "环境与场布",
+      "title": "城市建筑与街景空镜",
+      "action_level": "选拍",
+      "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
+      "prompt": "拍摄道路、建筑外立面、街巷、屋檐及交通空间，交代婚礼所在环境。",
+      "camera": "仰拍、框景、对称、纵深及稳定器移动；保持空间方向连续。",
+      "delivery_check": "环境识别、景别变化、可衔接的运动方向。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/R383.jpeg",
+        "assets/references/reviewed/R384.jpeg",
+        "assets/references/reviewed/R387.jpeg",
+        "assets/references/reviewed/R389.jpeg",
+        "assets/references/reviewed/R390.jpeg",
+        "assets/references/reviewed/R392.jpeg",
+        "assets/references/reviewed/R393.jpeg",
+        "assets/references/reviewed/R394.jpeg",
+        "assets/references/reviewed/R395.jpeg",
+        "assets/references/reviewed/R396.png",
+        "assets/references/reviewed/R397.png",
+        "assets/references/reviewed/R412.jpeg",
+        "assets/references/reviewed/R413.jpeg",
+        "assets/references/reviewed/R414.jpeg",
+        "assets/references/reviewed/R415.jpeg",
+        "assets/references/reviewed/R418.jpeg",
+        "assets/references/reviewed/R419.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "R383",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。传统楼阁与红灯笼框景"
+        },
+        {
+          "source": "R384",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。楼阁与红灯笼相邻帧"
+        },
+        {
+          "source": "R387",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。建筑檐口三角形天空"
+        },
+        {
+          "source": "R389",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。玻璃建筑仰视"
+        },
+        {
+          "source": "R390",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。两座玻璃建筑仰视"
+        },
+        {
+          "source": "R392",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。拱门内白塔较近景"
+        },
+        {
+          "source": "R393",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢中轴运动模糊"
+        },
+        {
+          "source": "R394",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。地铁车厢内乘客"
+        },
+        {
+          "source": "R395",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。车厢中轴快速模糊"
+        },
+        {
+          "source": "R396",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。商业街道纵深与行人"
+        },
+        {
+          "source": "R397",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。街道同机位行人"
+        },
+        {
+          "source": "R412",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。城市高层楼群仰拍"
+        },
+        {
+          "source": "R413",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高层楼群相邻帧"
+        },
+        {
+          "source": "R414",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。超广角仰拍商务高楼"
+        },
+        {
+          "source": "R415",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。高楼仰角同构图"
+        },
+        {
+          "source": "R418",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑与阳光"
+        },
+        {
+          "source": "R419",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。工业建筑同一逆光帧"
+        }
+      ],
+      "reference_note": "拍摄方法参考；广告或影视场景仅借鉴机位、构图、光影与动作。"
+    },
+    {
+      "id": "A64",
+      "category": "环境与场布",
+      "title": "标识导视与展陈构图",
+      "action_level": "选拍",
+      "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
+      "prompt": "借鉴广告牌、展台、指示牌及展示墙的画面组织，迁移至婚礼迎宾牌、签到台、照片墙与场布。",
+      "camera": "正面、斜侧、低角度、前景遮挡及远近变化；拍摄婚礼时使用实际信息。",
+      "delivery_check": "文字信息清晰，展示主体与空间关系明确。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/R373.jpeg",
+        "assets/references/reviewed/R379.jpeg",
+        "assets/references/reviewed/R380.jpeg",
+        "assets/references/reviewed/R381.jpeg",
+        "assets/references/reviewed/R382.jpeg",
+        "assets/references/reviewed/R385.jpeg",
+        "assets/references/reviewed/R386.jpeg",
+        "assets/references/reviewed/R402.jpeg",
+        "assets/references/reviewed/R403.jpeg",
+        "assets/references/reviewed/R404.jpeg",
+        "assets/references/reviewed/R405.jpeg",
+        "assets/references/reviewed/R406.jpeg",
+        "assets/references/reviewed/R407.jpeg",
+        "assets/references/reviewed/R410.jpeg",
+        "assets/references/reviewed/R411.jpeg",
+        "assets/references/reviewed/R416.jpeg",
+        "assets/references/reviewed/R417.jpeg",
+        "assets/references/reviewed/R420.jpeg",
+        "assets/references/reviewed/R421.jpeg",
+        "assets/references/reviewed/R422.jpeg",
+        "assets/references/reviewed/R423.jpeg",
+        "assets/references/reviewed/R432.jpeg",
+        "assets/references/reviewed/R433.jpeg",
+        "assets/references/reviewed/R434.jpeg",
+        "assets/references/reviewed/R441.jpeg",
+        "assets/references/reviewed/R442.jpeg",
+        "assets/references/reviewed/R445.jpeg",
+        "assets/references/reviewed/R446.jpeg",
+        "assets/references/reviewed/R447.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "R373",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。绿色手机广告文字"
+        },
+        {
+          "source": "R379",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。户外手机人物广告屏"
+        },
+        {
+          "source": "R380",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。广告屏人物及前景虚物"
+        },
+        {
+          "source": "R381",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。手机型号户外广告屏"
+        },
+        {
+          "source": "R382",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。横向手机广告屏"
+        },
+        {
+          "source": "R385",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电吹风广告牌与绿植"
+        },
+        {
+          "source": "R386",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电吹风广告牌近似构图"
+        },
+        {
+          "source": "R402",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。蓝色体育品牌展厅"
+        },
+        {
+          "source": "R403",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。蓝色展厅拐角"
+        },
+        {
+          "source": "R404",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。红底汽车发布会标题"
+        },
+        {
+          "source": "R405",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。红底汽车品牌标识"
+        },
+        {
+          "source": "R406",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电竞队员群像广告墙"
+        },
+        {
+          "source": "R407",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。电竞队员广告墙近景"
+        },
+        {
+          "source": "R410",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。蓝天下品牌方向路牌"
+        },
+        {
+          "source": "R411",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。品牌户外活动场地全景"
+        },
+        {
+          "source": "R416",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。商场中式品牌门头"
+        },
+        {
+          "source": "R417",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。商场品牌装置完整远景"
+        },
+        {
+          "source": "R420",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。街道路牌低角度"
+        },
+        {
+          "source": "R421",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。街道路牌相邻帧"
+        },
+        {
+          "source": "R422",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。品牌路牌与天空"
+        },
+        {
+          "source": "R423",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。品牌路牌另一个角度"
+        },
+        {
+          "source": "R432",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。科技品牌展台全景"
+        },
+        {
+          "source": "R433",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。科技展台相邻全景"
+        },
+        {
+          "source": "R434",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。倾斜品牌户外展牌"
+        },
+        {
+          "source": "R441",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。展台墙面企业标语"
+        },
+        {
+          "source": "R442",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。木质展台和展会通道"
+        },
+        {
+          "source": "R445",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。商业街大型手机广告屏"
+        },
+        {
+          "source": "R446",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。广场远景与大型手机广告墙"
+        },
+        {
+          "source": "R447",
+          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。贴近手机广告墙的斜侧机位，行人经过"
+        }
+      ],
+      "reference_note": "拍摄方法参考；广告或影视场景仅借鉴机位、构图、光影与动作。"
+    },
+    {
+      "id": "A65",
+      "category": "环境与场布",
+      "title": "手部动作与制作细节",
+      "action_level": "选拍",
+      "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
+      "prompt": "借鉴制作、整理、摆放、触摸物件的手部动作，迁移至婚礼装饰、信物、手工布置。",
+      "camera": "俯拍、侧面近景、微距和手部运动，记录动作起止。",
+      "delivery_check": "动作明确、材料质感及完成状态。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/R352.jpeg",
+        "assets/references/reviewed/R424.jpeg",
+        "assets/references/reviewed/R425.jpeg",
+        "assets/references/reviewed/R426.jpeg",
+        "assets/references/reviewed/R427.jpeg",
+        "assets/references/reviewed/R430.jpeg",
+        "assets/references/reviewed/R431.jpeg",
+        "assets/references/reviewed/R443.jpeg",
+        "assets/references/reviewed/R444.jpeg",
+        "assets/references/reviewed/R452.jpeg",
+        "assets/references/reviewed/R453.jpeg",
+        "assets/references/reviewed/W470.jpeg",
+        "assets/references/reviewed/W479.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "R352",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。手触摸旧木门"
+        },
+        {
+          "source": "R424",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具与木屑俯拍"
+        },
+        {
+          "source": "R425",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具同构图"
+        },
+        {
+          "source": "R426",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠侧脸与鸟形装饰"
+        },
+        {
+          "source": "R427",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠举手触摸鸟形装饰"
+        },
+        {
+          "source": "R430",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠站在庭院装饰树旁"
+        },
+        {
+          "source": "R431",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背影及装饰树"
+        },
+        {
+          "source": "R443",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠在工作室俯身雕刻"
+        },
+        {
+          "source": "R444",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背面雕刻"
+        },
+        {
+          "source": "R452",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在路边白色广告墙上登梯作业"
+        },
+        {
+          "source": "R453",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在同一广告墙旁移动，梯子与叠加文字"
+        },
+        {
+          "source": "W470",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。低机位拍中年男子拿鞋、穿西装青年站在其后"
+        },
+        {
+          "source": "W479",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。人物双手在窗边按贴红色剪纸喜字，逆光近景"
+        }
+      ],
+      "reference_note": "拍摄方法参考；广告或影视场景仅借鉴机位、构图、光影与动作。"
     }
   ],
   "reviewed_release": {
-    "images": 353,
+    "images": 541,
     "core_cards": 26,
-    "additional_cards": 35
+    "additional_cards": 39
   },
   "reference_categories": [
     "环境与场布",
