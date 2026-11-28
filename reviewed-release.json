@@ -1122,17 +1122,6 @@
     "git_blob": "3de76673f36dfcd0791ef256f32ad7d5e37fcd70"
   },
   {
-    "source_key": "R442",
-    "sha256": "d8c26208603e61e390d1e60d61ab90e5304e34d126ae455be65f65d79711c118",
-    "file_size": 130342,
-    "assigned_card_id": "A64",
-    "visual_description": "木质展台和展会通道",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。木质展台和展会通道",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R442.jpeg",
-    "git_blob": "6ab99adba22d6fe260ff53c4dbd68ecbc27ce57c"
-  },
-  {
     "source_key": "R443",
     "sha256": "60f2e1ebfe77d4902492bb884dc6519290427e29b6b480641c638906fafcd55f",
     "file_size": 234475,
@@ -5165,17 +5154,6 @@
     "git_blob": "8c376c8a60bf3f60e9015b66a8e8855dd74ee1f3"
   },
   {
-    "source_key": "W924",
-    "sha256": "0e593d14e868c814b9f4478d19b6d8643b726456dfa4d4484c4e482a6f4be965",
-    "file_size": 235869,
-    "assigned_card_id": "A31",
-    "visual_description": "暖金舞厅广角，人物靠左，装饰灯及舞池空间完整",
-    "match_reason": "采用：宴会环境全景，展示人物与布景比例",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W924.jpeg",
-    "git_blob": "94f516541f7b69c5b48d898bfa462f9c93d0915f"
-  },
-  {
     "source_key": "W925",
     "sha256": "ceb6df6dd60d7397547a528675142b106795c6d996e5fa2bb5a3909947223b32",
     "file_size": 197393,
@@ -5185,17 +5163,6 @@
     "match_type": "none",
     "path": "assets/references/reviewed/W925.jpeg",
     "git_blob": "b04968cee5460e006ec3781e10227d63b73301b1"
-  },
-  {
-    "source_key": "W926",
-    "sha256": "916c0b421489ed92795e565438c5fe1f208784b92b95705cff142ddffa22db62",
-    "file_size": 174145,
-    "assigned_card_id": "A31",
-    "visual_description": "舞池顶部金色镜面球灯特写",
-    "match_reason": "采用：宴会灯光细节及空间氛围插入镜头",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W926.jpeg",
-    "git_blob": "26958815e032c49743194e8568caae3f2436a8a5"
   },
   {
     "source_key": "W927",

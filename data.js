@@ -5081,8 +5081,6 @@ window.ENWAN_DATA = {
       "delivery_check": "场地全景、仪式区、签到/桌面布置、请柬/证件等；不把普通商品广告当婚礼布置。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/W924.jpeg",
-        "assets/references/reviewed/W926.jpeg",
         "assets/references/reviewed/R377.jpeg",
         "assets/references/reviewed/R391.jpeg",
         "assets/references/reviewed/U5e269db0eb8cdf8ab6f683d9.jpeg",
@@ -5096,14 +5094,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U6ca2927d00f0be0edd310f31.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "W924",
-          "reason": "采用：宴会环境全景，展示人物与布景比例"
-        },
-        {
-          "source": "W926",
-          "reason": "采用：宴会灯光细节及空间氛围插入镜头"
-        },
         {
           "source": "R377",
           "reason": "采用：可迁移到婚礼回忆照片区的空间空镜，参考中轴和纵深，不作真实婚礼案例"
@@ -7027,7 +7017,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R433.jpeg",
         "assets/references/reviewed/R434.jpeg",
         "assets/references/reviewed/R441.jpeg",
-        "assets/references/reviewed/R442.jpeg",
         "assets/references/reviewed/R445.jpeg",
         "assets/references/reviewed/R446.jpeg",
         "assets/references/reviewed/R447.jpeg"
@@ -7132,10 +7121,6 @@ window.ENWAN_DATA = {
         {
           "source": "R441",
           "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。展台墙面企业标语"
-        },
-        {
-          "source": "R442",
-          "reason": "用户保留图恢复：按现有画面描述归入「标识导视与展陈构图」，借鉴拍摄方式，非限定真实婚礼场景。木质展台和展会通道"
         },
         {
           "source": "R445",
@@ -7415,7 +7400,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 490,
+    "images": 487,
     "core_cards": 24,
     "additional_cards": 42
   },
