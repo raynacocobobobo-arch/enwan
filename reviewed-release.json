@@ -2665,9 +2665,9 @@
     "source_key": "U7216217e0e35e49269fe0a87",
     "sha256": "7216217e0e35e49269fe0a87442ad18d5d5bc7f07e6126562f6956366e005a32",
     "file_size": 80354,
-    "assigned_card_id": "A30",
+    "assigned_card_id": "A43",
     "visual_description": "镜前女子抬手佩戴耳饰，镜灯与另一侧肩部形成前景。",
-    "match_reason": "采用（影视/广告调度类比）：晨间戴耳饰的侧后方机位和手部动作，补足现有发饰/西装画面。",
+    "match_reason": "用户批量调整至 新娘化妆",
     "match_type": "reference",
     "path": "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
     "git_blob": "45d1df86d178d52cb71c1eded63a728d9a32fdf8"

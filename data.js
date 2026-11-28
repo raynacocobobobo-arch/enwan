@@ -3957,7 +3957,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W481.jpeg",
         "assets/references/reviewed/U40c9a8da502b501ff1d2929e.jpeg",
         "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg",
-        "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
         "assets/references/reviewed/W462.jpeg",
         "assets/references/reviewed/W472.jpeg"
       ],
@@ -3973,10 +3972,6 @@ window.ENWAN_DATA = {
         {
           "source": "U437cfd52ad4d8d24424b0dc9",
           "reason": "采用（影视/广告调度类比）：新郎镜前整理仪容，正面反射机位明确。"
-        },
-        {
-          "source": "U7216217e0e35e49269fe0a87",
-          "reason": "采用（影视/广告调度类比）：晨间戴耳饰的侧后方机位和手部动作，补足现有发饰/西装画面。"
         },
         {
           "source": "W462",
@@ -5809,7 +5804,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ub1ad99943f4b0e4b4f91c4df.jpeg",
         "assets/references/reviewed/U65614287f93a6b481f07e3e7.jpeg",
         "assets/references/reviewed/Ue9e42612cc5690c3497c20c8.jpeg",
-        "assets/references/reviewed/U090da790a4f9589d19c2be2f.jpeg"
+        "assets/references/reviewed/U090da790a4f9589d19c2be2f.jpeg",
+        "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg"
       ],
       "image_notes": [
         {
@@ -5843,6 +5839,10 @@ window.ENWAN_DATA = {
         {
           "source": "U090da790a4f9589d19c2be2f",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 化妆：镜前化妆」恢复至「新娘化妆」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U7216217e0e35e49269fe0a87",
+          "reason": "用户批量调整至 新娘化妆"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
