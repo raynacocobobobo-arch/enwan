@@ -1188,28 +1188,6 @@
     "git_blob": "26a81ba9669b21e8e62672a2fde611405a8f4cac"
   },
   {
-    "source_key": "R452",
-    "sha256": "24975f1599abf87692bb42fbaae4bd422446ab104263a2c8785c38e399c0baaf",
-    "file_size": 357408,
-    "assigned_card_id": "A65",
-    "visual_description": "工人在路边白色广告墙上登梯作业",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在路边白色广告墙上登梯作业",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R452.jpeg",
-    "git_blob": "c2715dbf8256e8eb2854ddc38fb8aa14bc365498"
-  },
-  {
-    "source_key": "R453",
-    "sha256": "f9e472379a2b701049362ef523a2261986ea9136fb082dad96b1d4568bc01629",
-    "file_size": 336752,
-    "assigned_card_id": "A65",
-    "visual_description": "工人在同一广告墙旁移动，梯子与叠加文字",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在同一广告墙旁移动，梯子与叠加文字",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R453.jpeg",
-    "git_blob": "b0d7a14b6e8dec86fed076e3f4e6ff6ac0f151db"
-  },
-  {
     "source_key": "U0ac3598f78c6c3af32bd1729",
     "sha256": "0ac3598f78c6c3af32bd17291dbcc52497f34c029b9bdf3945c1e0b0bb03785c",
     "file_size": 12177,

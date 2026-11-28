@@ -7177,8 +7177,6 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R431.jpeg",
         "assets/references/reviewed/R443.jpeg",
         "assets/references/reviewed/R444.jpeg",
-        "assets/references/reviewed/R452.jpeg",
-        "assets/references/reviewed/R453.jpeg",
         "assets/references/reviewed/W470.jpeg",
         "assets/references/reviewed/W479.jpeg"
       ],
@@ -7218,14 +7216,6 @@ window.ENWAN_DATA = {
         {
           "source": "R444",
           "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工匠背面雕刻"
-        },
-        {
-          "source": "R452",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在路边白色广告墙上登梯作业"
-        },
-        {
-          "source": "R453",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。工人在同一广告墙旁移动，梯子与叠加文字"
         },
         {
           "source": "W470",
@@ -7430,7 +7420,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 493,
+    "images": 491,
     "core_cards": 24,
     "additional_cards": 42
   },
