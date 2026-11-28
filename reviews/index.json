@@ -33,11 +33,11 @@
     "excluded": 1345,
     "pending": 0,
     "unreviewed": 0,
-    "user_uploads": 10
+    "user_uploads": 198
   },
   "canonical": "raynacocobobobo-arch/enwan:main",
   "migrated_at": "2026-11-24",
-  "note": "全部1482条审查完成，发布清单318张，待上传0张。",
+  "note": "原始1482条审查记录完整保留；补充记录含旧版参考图回收站补录。",
   "supplemental_reviews": [
     {
       "file": "reviews/supplemental/life-growth-complete-review.json",

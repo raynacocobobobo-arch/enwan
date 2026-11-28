@@ -1,5 +1,5 @@
 window.ENWAN_DATA = {
-  "version": "6.7",
+  "version": "7.4",
   "stages": [
     {
       "id": "S1",
@@ -4868,307 +4868,540 @@ window.ENWAN_DATA = {
       {
         "id": "G-L-groom-1",
         "title": "小区空镜",
-        "stage_id": "L-groom-P1"
+        "stage_id": "L-groom-P1",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "一般作为片头，慢速运镜保持画面稳定",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-groom-2",
         "title": "主家房子空镜",
-        "stage_id": "L-groom-P1"
+        "stage_id": "L-groom-P1",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "先交代这是谁家，喜字、对联务必拍全",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-groom-3",
         "title": "屋里空镜",
-        "stage_id": "L-groom-P1"
+        "stage_id": "L-groom-P1",
+        "spec": "2组 · 5-8个镜头",
+        "tip": "",
+        "original_reference_count": 9
       },
       {
         "id": "G-L-groom-4",
-        "title": "细节空镜",
-        "stage_id": "L-groom-P1"
+        "title": "细节空镜：戒指、手捧花、秀禾",
+        "stage_id": "L-groom-P1",
+        "spec": "2组 · 3-6个镜头",
+        "tip": "细节镜头决定片子的质感，一定要拍足",
+        "original_reference_count": 7
       },
       {
         "id": "G-L-groom-5",
         "title": "新郎 化妆",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-groom-6",
         "title": "穿衣",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "2组 · 6-8个镜头",
+        "tip": "换装过程建议多机位或多次补拍",
+        "original_reference_count": 9
       },
       {
         "id": "G-L-groom-7",
         "title": "新郎酷炫造型镜头",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "3-4组 · 每组3-5个镜头",
+        "tip": "",
+        "original_reference_count": 6
       },
       {
         "id": "G-L-groom-8",
         "title": "新郎变装（转场镜头）",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "1组 · 2-4个镜头",
+        "tip": "转场点要拍干净，方便后期剪辑卡点",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-groom-9",
         "title": "新郎情感镜头",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "3组 · 每组3-5个镜头",
+        "tip": "情感段落是全片的高潮，务必保证同期声",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-groom-10",
         "title": "伴郎",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "2组 · 2-5个镜头",
+        "tip": "",
+        "original_reference_count": 6
       },
       {
         "id": "G-L-groom-11",
         "title": "新郎父母",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "2组 · 3-5个镜头",
+        "tip": "",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-groom-12",
         "title": "新郎亲友",
-        "stage_id": "L-groom-P2"
+        "stage_id": "L-groom-P2",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-groom-13",
         "title": "出发仪式",
-        "stage_id": "L-groom-P3"
+        "stage_id": "L-groom-P3",
+        "spec": "1组 · 1主1侧 · 不断机",
+        "tip": "主机位不关机，从仪式一路跟到出门上车",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-groom-14",
         "title": "上车镜头",
-        "stage_id": "L-groom-P3"
+        "stage_id": "L-groom-P3",
+        "spec": "2组 · 1主一侧 · 出发特写2-3个镜头",
+        "tip": "",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-groom-15",
         "title": "车内镜头",
-        "stage_id": "L-groom-P3"
+        "stage_id": "L-groom-P3",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-groom-16",
         "title": "车队镜头",
-        "stage_id": "L-groom-P3"
+        "stage_id": "L-groom-P3",
+        "spec": "1组 · 3-5个镜头 + 航拍2-5个镜头",
+        "tip": "",
+        "original_reference_count": 9
       },
       {
         "id": "G-L-groom-17",
         "title": "挤门镜头",
-        "stage_id": "L-groom-P4"
+        "stage_id": "L-groom-P4",
+        "spec": "1主一侧 · 不断机",
+        "tip": "",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-groom-18",
         "title": "新郎伴郎挤门进门热闹的镜头",
-        "stage_id": "L-groom-P4"
+        "stage_id": "L-groom-P4",
+        "spec": "双机位 · 不断机",
+        "tip": "",
+        "original_reference_count": 1
       },
       {
         "id": "G-L-groom-19",
         "title": "游戏镜头",
-        "stage_id": "L-groom-P4"
+        "stage_id": "L-groom-P4",
+        "spec": "1主2侧 · 主机位与新郎新娘正反打不断机",
+        "tip": "",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-groom-20",
         "title": "献花、亲吻",
-        "stage_id": "L-groom-P4"
+        "stage_id": "L-groom-P4",
+        "spec": "1主一侧 · 不断机",
+        "tip": "",
+        "original_reference_count": 6
       },
       {
         "id": "G-L-groom-21",
         "title": "女方家接亲仪式",
-        "stage_id": "L-groom-P4"
+        "stage_id": "L-groom-P4",
+        "spec": "1组 · 2-5个镜头",
+        "tip": "",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-groom-22",
         "title": "女方出发仪式",
-        "stage_id": "L-groom-P4"
+        "stage_id": "L-groom-P4",
+        "spec": "双机位 · 不断机",
+        "tip": "",
+        "original_reference_count": 6
       },
       {
         "id": "G-L-groom-23",
         "title": "车队镜头（返程）",
-        "stage_id": "L-groom-P5"
+        "stage_id": "L-groom-P5",
+        "spec": "1组 · 3-5个镜头 + 航拍2-5个镜头",
+        "tip": "",
+        "original_reference_count": 9
       },
       {
         "id": "G-L-groom-24",
         "title": "车内镜头（返程）",
-        "stage_id": "L-groom-P5"
+        "stage_id": "L-groom-P5",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-groom-25",
         "title": "男方家挤门镜头",
-        "stage_id": "L-groom-P5"
+        "stage_id": "L-groom-P5",
+        "spec": "双机位 · 不断机",
+        "tip": "",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-groom-26",
         "title": "男方家接亲仪式",
-        "stage_id": "L-groom-P5"
+        "stage_id": "L-groom-P5",
+        "spec": "双机位 · 不断机",
+        "tip": "",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-groom-27",
         "title": "男方家唯美镜头",
-        "stage_id": "L-groom-P5"
+        "stage_id": "L-groom-P5",
+        "spec": "2-3组 · 6-7个镜头",
+        "tip": "",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-groom-28",
         "title": "有无 first look",
-        "stage_id": "L-groom-P5"
+        "stage_id": "L-groom-P5",
+        "spec": "3-4个机位 · 不断机",
+        "tip": "",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-groom-29",
         "title": "去酒店车队",
-        "stage_id": "L-groom-P6"
+        "stage_id": "L-groom-P6",
+        "spec": "1组 · 3-5个镜头 + 航拍2-5个镜头",
+        "tip": "",
+        "original_reference_count": 9
       },
       {
         "id": "G-L-groom-30",
         "title": "酒店下车、入门镜头",
-        "stage_id": "L-groom-P6"
+        "stage_id": "L-groom-P6",
+        "spec": "2-3组 · 不断机",
+        "tip": "",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-groom-31",
         "title": "酒店的空镜",
-        "stage_id": "L-groom-P6"
+        "stage_id": "L-groom-P6",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-groom-32",
         "title": "酒店场布空镜",
-        "stage_id": "L-groom-P6"
+        "stage_id": "L-groom-P6",
+        "spec": "5-9个镜头",
+        "tip": "客人入场前拍完，避免画面里有人",
+        "original_reference_count": 6
       },
       {
         "id": "G-L-groom-33",
         "title": "酒店典礼",
-        "stage_id": "L-groom-P6"
+        "stage_id": "L-groom-P6",
+        "spec": "3-4个机位 · 不断机",
+        "tip": "典礼全程不断机，提前确认机位与走位",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-groom-34",
         "title": "大合影",
-        "stage_id": "L-groom-P6"
+        "stage_id": "L-groom-P6",
+        "spec": "根据拍摄合影数量拍摄",
+        "tip": "提前让司仪组织，分组合影效率最高",
+        "original_reference_count": 1
       },
       {
         "id": "G-L-bride-1",
         "title": "小区空镜",
-        "stage_id": "L-bride-Q1"
+        "stage_id": "L-bride-Q1",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "原文此处有一句未写完的备注（只有一个摄影师时如何取舍），建议按现场人力自行决定",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-bride-2",
         "title": "主家房子布置空镜",
-        "stage_id": "L-bride-Q1"
+        "stage_id": "L-bride-Q1",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "交代这是谁家，喜字、对联务必拍全",
+        "original_reference_count": 6
       },
       {
         "id": "G-L-bride-3",
         "title": "屋里布置空镜",
-        "stage_id": "L-bride-Q1"
+        "stage_id": "L-bride-Q1",
+        "spec": "1组 · 3-5个镜头",
+        "tip": "",
+        "original_reference_count": 15
       },
       {
         "id": "G-L-bride-4",
         "title": "细节空镜",
-        "stage_id": "L-bride-Q1"
+        "stage_id": "L-bride-Q1",
+        "spec": "2-3组 · 每组2-3个镜头",
+        "tip": "原文：可单拍可组合。本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-5",
-        "title": "化妆",
-        "stage_id": "L-bride-Q2"
+        "title": "化妆：镜前化妆",
+        "stage_id": "L-bride-Q2",
+        "spec": "1组 · 3-5个镜头",
+        "tip": "",
+        "original_reference_count": 8
       },
       {
         "id": "G-L-bride-6",
         "title": "新娘晨袍单人摆拍",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "1-2组 · 每组2-3个镜头",
+        "tip": "本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-7",
         "title": "屋里布景场景摆拍",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "每个场景2-3组 · 每组2-5个镜头",
+        "tip": "条件允许可增加室外 2-3 组",
+        "original_reference_count": 9
       },
       {
         "id": "G-L-bride-8",
         "title": "新娘伴娘晨袍摆拍",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "2-3组 · 每组3-5个镜头",
+        "tip": "",
+        "original_reference_count": 7
       },
       {
         "id": "G-L-bride-9",
         "title": "新娘变装（转场镜头）",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "1组 · 1-3个镜头",
+        "tip": "本环节原文未附参考图；转场点要拍干净，方便后期卡点",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-10",
         "title": "秀禾服换妆造",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "1组 · 3-5个镜头",
+        "tip": "本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-11",
         "title": "秀禾服单人摆拍",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "2-3组 · 每组2-5个镜头",
+        "tip": "本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-12",
         "title": "新娘伴娘秀禾服摆拍",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "2-3组 · 每组3-5个镜头",
+        "tip": "本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-13",
         "title": "新娘情感镜头",
-        "stage_id": "L-bride-Q2"
+        "stage_id": "L-bride-Q2",
+        "spec": "1-3组 · 每组3-5个镜头",
+        "tip": "原文：纪实才有，化妆期间拍。务必保证同期声清晰",
+        "original_reference_count": 3
       },
       {
         "id": "G-L-bride-14",
-        "title": "伴娘",
-        "stage_id": "L-bride-Q3"
+        "title": "伴娘：早上为婚礼做准备",
+        "stage_id": "L-bride-Q3",
+        "spec": "2-3组 · 每组2-3个镜头",
+        "tip": "",
+        "original_reference_count": 2
       },
       {
         "id": "G-L-bride-15",
-        "title": "新娘父母",
-        "stage_id": "L-bride-Q3"
+        "title": "新娘父母：早上筹备婚礼",
+        "stage_id": "L-bride-Q3",
+        "spec": "1-2组 · 每组2-3个镜头",
+        "tip": "",
+        "original_reference_count": 7
       },
       {
         "id": "G-L-bride-16",
         "title": "新娘父母与新娘互动",
-        "stage_id": "L-bride-Q3"
+        "stage_id": "L-bride-Q3",
+        "spec": "2组 · 每组3-5个镜头",
+        "tip": "两组时机原文已写明：晨袍化妆时、换好秀禾后。本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-17",
-        "title": "新娘亲友",
-        "stage_id": "L-bride-Q3"
+        "title": "新娘亲友：早上筹备婚礼",
+        "stage_id": "L-bride-Q3",
+        "spec": "1-2组 · 每组2-3个镜头",
+        "tip": "",
+        "original_reference_count": 4
       },
       {
         "id": "G-L-bride-18",
         "title": "挤门镜头",
-        "stage_id": "L-bride-Q4"
+        "stage_id": "L-bride-Q4",
+        "spec": "3组 · 共4-7个镜头",
+        "tip": "本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-19",
         "title": "游戏镜头",
-        "stage_id": "L-bride-Q4"
+        "stage_id": "L-bride-Q4",
+        "spec": "数量不限 · 中景",
+        "tip": "数量不限，但别漏了新娘这一侧的反应",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-20",
         "title": "献花、亲吻",
-        "stage_id": "L-bride-Q4"
+        "stage_id": "L-bride-Q4",
+        "spec": "中景",
+        "tip": "本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-21",
         "title": "女方家改口仪式",
-        "stage_id": "L-bride-Q4"
+        "stage_id": "L-bride-Q4",
+        "spec": "中景 · 不断机",
+        "tip": "",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-22",
         "title": "女方出发仪式",
-        "stage_id": "L-bride-Q4"
+        "stage_id": "L-bride-Q4",
+        "spec": "中景跟拍 · 视主家席情况定",
+        "tip": "具体流程视主家席情况定，提前跟主家确认",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-23",
         "title": "有无 first look",
-        "stage_id": "L-bride-Q4"
+        "stage_id": "L-bride-Q4",
+        "spec": "特写 + 中景跟随",
+        "tip": "原文写明拍新娘这一侧的反应，别只盯着新郎",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-24",
         "title": "酒店的空镜",
-        "stage_id": "L-bride-Q5"
+        "stage_id": "L-bride-Q5",
+        "spec": "1组 · 2-3个镜头",
+        "tip": "",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-25",
         "title": "酒店场布空镜",
-        "stage_id": "L-bride-Q5"
+        "stage_id": "L-bride-Q5",
+        "spec": "3-5组 · 每组3-5个镜头",
+        "tip": "客人入场前拍完，避免画面里有人。本环节原文未附参考图",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-26",
         "title": "酒店典礼",
-        "stage_id": "L-bride-Q5"
+        "stage_id": "L-bride-Q5",
+        "spec": "原文未注明机位",
+        "tip": "原文只写了「酒店典礼：」未展开。以上机位与分工按男方那套的规格补充，建议两边保持一致",
+        "original_reference_count": 0
       },
       {
         "id": "G-L-bride-27",
         "title": "大合影",
-        "stage_id": "L-bride-Q5"
+        "stage_id": "L-bride-Q5",
+        "spec": "根据拍摄合影数量拍摄",
+        "tip": "提前让司仪组织，分组合影效率最高",
+        "original_reference_count": 0
+      }
+    ],
+    "principles": [
+      {
+        "side": "groom",
+        "source": "《婚礼男方必拍镜头统计（半成品）》",
+        "items": [
+          {
+            "k": "搬家原则",
+            "d": "把现场可利用的元素搬进画面：花、喜字、道具挪到合适的位置与光线里，别被现场摆设限制。"
+          },
+          {
+            "k": "镜面原则",
+            "d": "善用镜子、玻璃、水面、屏幕等反射面，一个镜头里装下双重信息，画面更高级。"
+          },
+          {
+            "k": "灯光原则",
+            "d": "以现场光线为主，用逆光、侧光塑造轮廓；需要时补一灯做造型，避免糊成一片平光。"
+          },
+          {
+            "k": "非常规构图原则",
+            "d": "敢于突破三分法与平视，用低角度、遮挡、前景、大留白制造新鲜感。"
+          },
+          {
+            "k": "突出：画面干净",
+            "d": "主体突出、背景干净。开拍前先清场，挪走杂物，避开宾客与设备。"
+          }
+        ]
+      },
+      {
+        "side": "bride",
+        "source": "《婚礼女方必拍镜头统计》",
+        "items": [
+          {
+            "k": "两个摄影师的分工",
+            "d": "一位跟新娘（本体力都在妆容、摆拍、情绪上），另一位提前到男方家跟新郎。原文开头提到的「如果只有一个摄影师」的取舍，建议按当天人力提前定好。"
+          },
+          {
+            "k": "先保过程，再补摆拍",
+            "d": "化妆、换装、敬茶、出门这些一次性过程优先保底不断机；摆拍可以在流程间隙补。"
+          },
+          {
+            "k": "情绪优先于构图",
+            "d": "父母互动、母女告别、first look 这类场面，先保证录到声音和表情，构图可以退一步。"
+          },
+          {
+            "k": "光线跟着人走",
+            "d": "新娘多在室内化妆间，提前看一遍现场灯位，必要时补一盏面光，避免顶光打出眼影。"
+          }
+        ]
       }
     ]
   },

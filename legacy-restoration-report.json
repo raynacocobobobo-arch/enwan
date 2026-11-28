@@ -1,0 +1,18 @@
+{
+  "source_commit": "64b247a380eb9bf9857b66ea7fd44b8466f0cb0b",
+  "base_commit": "53ebcae0802e10874ae2113028da0558cbc06410",
+  "cards": 35,
+  "tasks": 375,
+  "original_groups": 61,
+  "specs": 61,
+  "tips": 29,
+  "principles": 9,
+  "original_reference_links": 210,
+  "legacy_images": 188,
+  "imported": 188,
+  "skipped": [],
+  "published": 144,
+  "total_images": 1515,
+  "trash": 1371,
+  "purged": 165
+}
