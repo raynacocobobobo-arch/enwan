@@ -37,9 +37,9 @@ try{
  assert.equal(await p.locator('.scene-reference').count(),m.cards.length);
  assert.equal(await p.locator('.scene-photo').count(),data.cards.filter(c=>m.cards.includes(c.id)).reduce((n,c)=>n+c.images.length,0));
  assert.ok(!(await p.locator('#card-grid').innerText()).match(/\bA\d+\b/));
+ const beforeClick=p.url();
  await p.locator('.scene-photo').first().click();
- assert.ok(await p.locator('#lightbox').evaluate(x=>x.open));
- await p.locator('#close-light').click();
+ assert.equal(p.url(),beforeClick);assert.equal(await p.locator('dialog[open]').count(),0);assert.equal(await p.locator('.scene-photo a,.scene-photo button').count(),0);
  await p.locator('#card-scope').getByRole('button',{name:'女方',exact:true}).click();
  await p.locator('#categories button').filter({hasText:/女方家 · 晨间准备/}).click();
  await p.locator('#card-groups button').filter({hasText:/^秀禾服阶段$/}).click();
@@ -68,6 +68,8 @@ try{
    assert.deepEqual(await q.locator('.visual-card .visual-head h3').allTextContents(),await p.locator('.scene-reference-head h3').allTextContents(),r.title+' / '+st.title+' / '+m.title);
    assert.deepEqual(await q.locator('.visual-card .photo-tile img').evaluateAll(xs=>xs.map(x=>x.src)),await p.locator('.scene-photo img').evaluateAll(xs=>xs.map(x=>x.src)),m.id);
    assert.equal(await q.locator('#visual-path').innerText(),await p.locator('#card-path').innerText());
+   assert.equal(await q.locator('.visual-card .photo-tile a').count(),0);
+   assert.equal(await q.locator('.visual-card .photo-selectable').count(),await p.locator('.scene-photo').count());
    assert.ok(!(await q.locator('#visual-cards').innerText()).match(/\bA\d+\b/));
  }
  await q.goto('http://127.0.0.1:8765/admin.html');await q.waitForSelector('#task-select option',{state:'attached'});
