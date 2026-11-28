@@ -15,5 +15,7 @@
   function scope(roots,rootId='',stageId='',groupId=''){const root=roots.find(r=>r.id===rootId),stage=root?.stages.find(s=>s.id===stageId),group=stage?.groups.find(g=>g.id===groupId);return {root,stage,group,ids:ids(roots,root?.id||'',stage?.id||'',group?.id||'')}}
   function match(data,roots,c,q){q=q.trim().toLowerCase();const text=[c.title,c.category,c.prompt,c.camera,c.applicable_when,...locations(roots,c.id).map(x=>path(x.root,x.stage,x.group))].join(' ').toLowerCase();const whole=!q||text.includes(q);const indices=c.images.map((_,i)=>i).filter(i=>whole||(c.image_notes?.[i]?.reason||'').toLowerCase().includes(q));return {matches:whole||indices.length>0,whole,indices}}
   function query(root,stage,group){const p=new URLSearchParams();if(root)p.set('side',root);if(stage)p.set('stage',stage);if(group)p.set('module',group);return p}
-  window.ENWAN_DIRECTORY={directory,ids,locations,add,path,scope,match,query};
+  function shared(roots,id){const uses=locations(roots,id);return {uses,common:uses.length>1,both:new Set(uses.map(x=>x.root.id)).size>1,label:uses.length>1?(new Set(uses.map(x=>x.root.id)).size>1?'男女共用':'多场景共用'):''}}
+  function moduleShared(data,roots,module){const cards=module.cards.map(id=>data.cards.find(c=>c.id===id)).filter(Boolean);const common=cards.filter(c=>shared(roots,c.id).common);const both=common.filter(c=>shared(roots,c.id).both);return {total:cards.length,count:common.length,both:both.length,label:!common.length?'':common.length===cards.length?'共用镜头':'含共用镜头',names:common.map(c=>c.title)}}
+  window.ENWAN_DIRECTORY={directory,ids,locations,add,path,scope,match,query,shared,moduleShared};
 })();

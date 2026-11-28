@@ -32,7 +32,7 @@ try{
  assert.equal(await p.locator('#card-scope button').count(),3);
  await p.locator('#card-scope').getByRole('button',{name:'男方',exact:true}).click();
  await p.locator('#categories button').filter({hasText:/男方家 · 晨间准备/}).click();
- await p.locator('#card-groups button').filter({hasText:/^空镜$/}).click();
+ await p.locator('#card-groups button').filter({hasText:/^空镜/}).click();
  const m=data.reference_directory[0].stages[0].groups[0];
  assert.equal(await p.locator('.scene-reference').count(),m.cards.length);
  assert.equal(await p.locator('.scene-photo').count(),data.cards.filter(c=>m.cards.includes(c.id)).reduce((n,c)=>n+c.images.length,0));
@@ -42,7 +42,7 @@ try{
  assert.equal(p.url(),beforeClick);assert.equal(await p.locator('dialog[open]').count(),0);assert.equal(await p.locator('.scene-photo a,.scene-photo button').count(),0);
  await p.locator('#card-scope').getByRole('button',{name:'女方',exact:true}).click();
  await p.locator('#categories button').filter({hasText:/女方家 · 晨间准备/}).click();
- await p.locator('#card-groups button').filter({hasText:/^秀禾服阶段$/}).click();
+ await p.locator('#card-groups button').filter({hasText:/^秀禾服阶段/}).click();
  assert.equal(await p.locator('.scene-reference').count(),data.reference_directory[1].stages[0].groups[2].cards.length);
  assert.ok(await p.locator('.scene-reference').filter({hasText:'新娘变装转场'}).count());
  await p.getByRole('button',{name:'To Do List',exact:true}).click();
