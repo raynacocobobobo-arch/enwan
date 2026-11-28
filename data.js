@@ -3958,7 +3958,14 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W556.jpeg",
         "assets/references/reviewed/W050.jpeg",
         "assets/references/reviewed/W065.png",
-        "assets/references/reviewed/W067.png"
+        "assets/references/reviewed/W067.png",
+        "assets/references/reviewed/W041.jpeg",
+        "assets/references/reviewed/W047.jpeg",
+        "assets/references/reviewed/W049.jpeg",
+        "assets/references/reviewed/W058.jpeg",
+        "assets/references/reviewed/W062.jpeg",
+        "assets/references/reviewed/W063.jpeg",
+        "assets/references/reviewed/W066.png"
       ],
       "image_notes": [
         {
@@ -3983,6 +3990,34 @@ window.ENWAN_DATA = {
         },
         {
           "source": "W067",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W041",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W047",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W049",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W058",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W062",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W063",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W066",
           "reason": "用户批量恢复至 站定自然对视"
         }
       ],
@@ -6272,7 +6307,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 346,
+    "images": 353,
     "core_cards": 26,
     "additional_cards": 35
   },

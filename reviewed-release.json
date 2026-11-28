@@ -2607,6 +2607,17 @@
     "git_blob": "49c50169bf3b4e4e093d593fe64d4152ac33923f"
   },
   {
+    "source_key": "W041",
+    "sha256": "be2b724ffe9d4ea21b6034983ad7b2c9a463d93cc401fa06e1f5cfa5dfde8db8",
+    "file_size": 354527,
+    "assigned_card_id": "A11",
+    "visual_description": "两名礼服人物交错站位，一方手部抬起",
+    "match_reason": "用户批量恢复至 站定自然对视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W041.jpeg",
+    "git_blob": "7de7ccbfe16d525d1e0938b7327e5f541a7b5fd7"
+  },
+  {
     "source_key": "W042",
     "sha256": "9a67335cc7287cbbb0a96fec47a5c05967fb0f3162b3ccb2c423e25c0509d309",
     "file_size": 222589,
@@ -2638,6 +2649,28 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W044.jpeg",
     "git_blob": "eed843dd843351510d60ab57d400d47ef94a02ad"
+  },
+  {
+    "source_key": "W047",
+    "sha256": "d47b69a98e74ce80972852e05293940b6fb6e22c578375acb3bbd0d4754c17fd",
+    "file_size": 265125,
+    "assigned_card_id": "A11",
+    "visual_description": "红色灯光下人物被深色前景遮挡",
+    "match_reason": "用户批量恢复至 站定自然对视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W047.jpeg",
+    "git_blob": "176bccd744e0872b157bac207ebd51e39e6f08a2"
+  },
+  {
+    "source_key": "W049",
+    "sha256": "e2999fcb736ed9d58a5ab9cbe9148b177f598ea36258fde45e955169028bc52b",
+    "file_size": 276341,
+    "assigned_card_id": "A11",
+    "visual_description": "同一女子近景，被经过人物虚化遮挡",
+    "match_reason": "用户批量恢复至 站定自然对视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W049.jpeg",
+    "git_blob": "369f55dafe7213d69430e3130aedd544613d7e3a"
   },
   {
     "source_key": "W050",
@@ -2673,6 +2706,17 @@
     "git_blob": "08fc8d8ea026c2ac244d1681b87577fe72f50ddf"
   },
   {
+    "source_key": "W058",
+    "sha256": "7afeb34b71420c198af6edbf12331fc22eefddacd0bd25e06dd3f35e3e0ac633",
+    "file_size": 151268,
+    "assigned_card_id": "A11",
+    "visual_description": "同场女子持杯正面，右侧大字标题",
+    "match_reason": "用户批量恢复至 站定自然对视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W058.jpeg",
+    "git_blob": "4d9a408a76f1f71e1d2d8cade9fd72c04d036f7e"
+  },
+  {
     "source_key": "W061",
     "sha256": "89eab37d4a6396d85a2489130a6ac3766eeca3f32387d943db61f9db8e215207",
     "file_size": 144716,
@@ -2682,6 +2726,28 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W061.jpeg",
     "git_blob": "e77696b6552235f4f6cfdc3a079723979214d591"
+  },
+  {
+    "source_key": "W062",
+    "sha256": "a83cd92c7fba6a51dd65423515082705a403b534d032e9c61dcb4deffe8c9523",
+    "file_size": 124632,
+    "assigned_card_id": "A11",
+    "visual_description": "同一白衣女子被经过人物前景遮挡",
+    "match_reason": "用户批量恢复至 站定自然对视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W062.jpeg",
+    "git_blob": "6f33edb9e39af692490434aa4529f4a9cd1e9ff8"
+  },
+  {
+    "source_key": "W063",
+    "sha256": "858d831c5920e317943ca53b46d781bf9f1cde34dbd16e06cc5b87d7c53fb1e1",
+    "file_size": 104722,
+    "assigned_card_id": "A11",
+    "visual_description": "白衣男子面对女子背影微笑，前景头发占较大画幅",
+    "match_reason": "用户批量恢复至 站定自然对视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W063.jpeg",
+    "git_blob": "88f3eef6f9b77e5d6b9ef7ce137210b4184bb2e0"
   },
   {
     "source_key": "W064",
@@ -2704,6 +2770,17 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W065.png",
     "git_blob": "80e7ed9e014b12a43b8fcce8128a8fd0c88115c1"
+  },
+  {
+    "source_key": "W066",
+    "sha256": "f0535130179a914f910e45fdbbba0f82ca1bda01462a1b64c6c65b59437f61f6",
+    "file_size": 141316,
+    "assigned_card_id": "A11",
+    "visual_description": "同一女子在门口，前景男子遮挡大部分画面",
+    "match_reason": "用户批量恢复至 站定自然对视",
+    "match_type": "none",
+    "path": "assets/references/reviewed/W066.png",
+    "git_blob": "7a6b285cce8bb3848c871f65e2ff5512a8dfe631"
   },
   {
     "source_key": "W067",
