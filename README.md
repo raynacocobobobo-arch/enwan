@@ -1,4 +1,4 @@
-# ENWAN 婚礼拍摄手册 · V7.2
+# ENWAN 婚礼拍摄手册 · V7.3
 
 独立仓库，GitHub 为唯一正式数据源。网站及管理后台位于仓库根目录；主分支 main。
 
@@ -12,3 +12,5 @@ admin.html 使用 GitHub REST API 直连。请创建仅授权 enwan 仓库的 fi
 Settings → Pages → Deploy from a branch → main / (root)。新站及授权操作验收前，旧站不清理。
 
 V7.2：新版入口 admin-v72.html，独立版本脚本文件名以规避旧页面缓存；原 admin.html 保持相同功能。保存授权后回读确认，并显示已记住设备状态。仍不开放匿名写入权限。
+
+V7.3：移除错误的 Token 前缀限制，以 GitHub API 实际授权结果为准。增加独立 QA 分支端到端测试，覆盖真实接口、浏览器连接与刷新、测试图片上传、回收、恢复及永久删除；不操作正式图片。

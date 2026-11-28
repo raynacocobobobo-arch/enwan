@@ -1,6 +1,6 @@
 "use strict";
 window.ENWAN_DIRECT=function(credential){
-if(typeof credential!=="string"||!/^github_pat_[A-Za-z0-9_]+$/.test(credential))throw Error("请使用仅授权 enwan 仓库的 fine-grained GitHub Token");
+if(typeof credential!=="string"||!credential.trim()||/\s/.test(credential))throw Error("请输入有效的 GitHub Token，不要附带空格或其他文字");
 "use strict";
 function buildRelease(data, groups, index) {
   const cards=data.cards, ids=new Set(cards.map(c=>c.id)), rows=Object.values(groups).flat(), keys=new Set(), hashes=new Set(), paths=new Set(), published=[];
@@ -36,7 +36,7 @@ function text64(s){return new TextDecoder().decode(decode(s))}
 
 async function git(path,method="GET",body){
   const r=await fetch(GH+path,{method,headers:{Authorization:"Bearer "+credential,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(body?{"Content-Type":"application/json"}:{})},body:body?JSON.stringify(body):undefined,redirect:"error",cache:"no-store"});
-  if(!r.ok)throw new Fault("GitHub 操作失败："+r.status+(r.status===401||r.status===403?"（请检查令牌和仓库 Contents 权限）":""),r.status===409||r.status===422?409:r.status);
+  if(!r.ok)throw new Fault("GitHub "+method+" "+path.split("?")[0]+" 失败："+r.status+(r.status===401?"（令牌无效或已过期）":r.status===403||r.status===404?"（检查 enwan 仓库授权、Contents 读写权限及限流）":""),r.status===409||r.status===422?409:r.status);
   return r.json();
 }
 const validShard=p=>/^reviews\/(?:[WR]\d{4}-\d{4}|uploads)\.json$/.test(p), sha=s=>typeof s==="string"&&/^[a-f0-9]{40}$/.test(s);
