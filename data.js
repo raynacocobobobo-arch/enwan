@@ -1,0 +1,5188 @@
+window.ENWAN_DATA = {
+  "version": "6.7",
+  "stages": [
+    {
+      "id": "S1",
+      "title": "准备与环境",
+      "desc": "先建立场地、日期和婚礼信息",
+      "items": [
+        {
+          "side": "all",
+          "title": "场地外观",
+          "priority": "必拍",
+          "id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "婚礼日期与新人姓名",
+          "priority": "必拍",
+          "id": "S1-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "婚房全景",
+          "priority": "必拍",
+          "id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "戒指与婚礼信物",
+          "priority": "必拍",
+          "id": "S1-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "请柬及誓言卡",
+          "priority": "选拍",
+          "id": "S1-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "窗光及空间细节",
+          "priority": "选拍",
+          "id": "S1-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "工作人员布置",
+          "priority": "选拍",
+          "id": "S1-7",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "婚纱全貌",
+          "priority": "必拍",
+          "id": "S1-8",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "婚鞋及首饰",
+          "priority": "必拍",
+          "id": "S1-9",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "西装与领结",
+          "priority": "必拍",
+          "id": "S1-10",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "皮鞋及袖扣",
+          "priority": "必拍",
+          "id": "S1-11",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "晨间准备",
+      "desc": "记录真实准备过程，不反复安排表演",
+      "items": [
+        {
+          "side": "all",
+          "title": "准备时的自然交流",
+          "priority": "选拍",
+          "id": "S2-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "亲友协助及反应",
+          "priority": "必拍",
+          "id": "S2-2",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "化妆全景",
+          "priority": "必拍",
+          "id": "S2-3",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "眼妆与唇妆",
+          "priority": "必拍",
+          "id": "S2-4",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "整理发型及头饰",
+          "priority": "必拍",
+          "id": "S2-5",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "伴娘协助穿婚纱",
+          "priority": "必拍",
+          "id": "S2-6",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "母亲整理婚纱",
+          "priority": "必拍",
+          "id": "S2-7",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "佩戴首饰及婚鞋",
+          "priority": "必拍",
+          "id": "S2-8",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "窗边肖像",
+          "priority": "选拍",
+          "id": "S2-9",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "穿衬衫及西装",
+          "priority": "必拍",
+          "id": "S2-10",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "整理领带",
+          "priority": "必拍",
+          "id": "S2-11",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "袖扣及手表",
+          "priority": "必拍",
+          "id": "S2-12",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "穿皮鞋",
+          "priority": "必拍",
+          "id": "S2-13",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "伴郎整理衣领",
+          "priority": "必拍",
+          "id": "S2-14",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "镜前整理仪容",
+          "priority": "选拍",
+          "id": "S2-15",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "家庭与亲友",
+      "desc": "优先记录不可重来的情绪",
+      "items": [
+        {
+          "side": "all",
+          "title": "父母看到新人造型",
+          "priority": "必拍",
+          "id": "S3-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "父母整理衣物",
+          "priority": "必拍",
+          "id": "S3-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "新人和父母交流",
+          "priority": "必拍",
+          "id": "S3-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "父母祝福",
+          "priority": "必拍",
+          "id": "S3-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "祖辈互动",
+          "priority": "选拍",
+          "id": "S3-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "家庭合影",
+          "priority": "必拍",
+          "id": "S3-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "亲友拥抱",
+          "priority": "选拍",
+          "id": "S3-7",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "伴郎伴娘互动",
+          "priority": "选拍",
+          "id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "母女牵手",
+          "priority": "选拍",
+          "id": "S3-9",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "父子并肩",
+          "priority": "选拍",
+          "id": "S3-10",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "接亲与转场",
+      "desc": "先记录事件全貌，再补充真实反应",
+      "items": [
+        {
+          "side": "all",
+          "title": "敲门与开门",
+          "priority": "必拍",
+          "id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "接亲游戏",
+          "priority": "必拍",
+          "id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "双方首次见面反应",
+          "priority": "必拍",
+          "id": "S4-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "献花或求婚",
+          "priority": "必拍",
+          "id": "S4-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "敬茶与接茶",
+          "priority": "必拍",
+          "id": "S4-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "父母祝福及回礼",
+          "priority": "必拍",
+          "id": "S4-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "出门送别",
+          "priority": "必拍",
+          "id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "上车与出发",
+          "priority": "必拍",
+          "id": "S4-8",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "车内交流",
+          "priority": "选拍",
+          "id": "S4-9",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "抵达下一场地",
+          "priority": "必拍",
+          "id": "S4-10",
+          "reference_ids": []
+        },
+        {
+          "side": "bride",
+          "title": "新娘等待接亲",
+          "priority": "必拍",
+          "id": "S4-11",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "接亲车队出发",
+          "priority": "必拍",
+          "id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "side": "groom",
+          "title": "新郎与伴郎到达",
+          "priority": "必拍",
+          "id": "S4-13",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "新人互动与肖像",
+      "desc": "均为选拍，不影响流程",
+      "items": [
+        {
+          "side": "all",
+          "title": "并肩站立",
+          "priority": "选拍",
+          "id": "S5-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "牵手散步",
+          "priority": "选拍",
+          "id": "S5-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "并肩聊天",
+          "priority": "选拍",
+          "id": "S5-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "相视转头",
+          "priority": "选拍",
+          "id": "S5-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "拥抱依靠",
+          "priority": "选拍",
+          "id": "S5-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "整理捧花或衣物",
+          "priority": "选拍",
+          "id": "S5-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "建筑或户外大景",
+          "priority": "选拍",
+          "id": "S5-7",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "背影与脚步",
+          "priority": "选拍",
+          "id": "S5-8",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "单人肖像",
+          "priority": "选拍",
+          "id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "伴郎伴娘合影",
+          "priority": "选拍",
+          "id": "S5-10",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "场布与迎宾",
+      "desc": "仪式前完成场地与宾客信息",
+      "items": [
+        {
+          "side": "all",
+          "title": "仪式区全景",
+          "priority": "必拍",
+          "id": "S6-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "通道及舞台",
+          "priority": "必拍",
+          "id": "S6-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "花艺及桌花",
+          "priority": "必拍",
+          "id": "S6-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "签到台与指示牌",
+          "priority": "必拍",
+          "id": "S6-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "空场前景横移",
+          "priority": "选拍",
+          "id": "S6-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "宾客签到与入场",
+          "priority": "必拍",
+          "id": "S6-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "新人迎宾",
+          "priority": "必拍",
+          "id": "S6-7",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "儿童及老人细节",
+          "priority": "选拍",
+          "id": "S6-8",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "主持人准备",
+          "priority": "必拍",
+          "id": "S6-9",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "婚礼仪式",
+      "desc": "连续记录核心环节，兼顾现场声音",
+      "items": [
+        {
+          "side": "all",
+          "title": "开场与全场环境",
+          "priority": "必拍",
+          "id": "S7-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "新郎入场",
+          "priority": "必拍",
+          "id": "S7-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "新娘及陪同人员入场",
+          "priority": "必拍",
+          "id": "S7-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "首次见面反应",
+          "priority": "必拍",
+          "id": "S7-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "交接与父母反应",
+          "priority": "必拍",
+          "id": "S7-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "共同走向舞台",
+          "priority": "必拍",
+          "id": "S7-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "主持人开场",
+          "priority": "必拍",
+          "id": "S7-7",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "誓言完整声音",
+          "priority": "必拍",
+          "id": "S7-8",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "交换戒指",
+          "priority": "必拍",
+          "id": "S7-9",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "亲吻或拥抱",
+          "priority": "必拍",
+          "id": "S7-10",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "父母致辞",
+          "priority": "必拍",
+          "id": "S7-11",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "证婚及祝福",
+          "priority": "必拍",
+          "id": "S7-12",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "礼成退场",
+          "priority": "必拍",
+          "id": "S7-13",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "宾客掌声及落泪",
+          "priority": "选拍",
+          "id": "S7-14",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "撒花与礼花",
+          "priority": "选拍",
+          "id": "S7-15",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S8",
+      "title": "宴会与尾声",
+      "desc": "记录重要致辞与告别",
+      "items": [
+        {
+          "side": "all",
+          "title": "宴会厅全景",
+          "priority": "必拍",
+          "id": "S8-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "二次入场（如有）",
+          "priority": "选拍",
+          "id": "S8-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "新人答谢",
+          "priority": "必拍",
+          "id": "S8-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "举杯祝酒",
+          "priority": "必拍",
+          "id": "S8-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "敬酒及亲友交流",
+          "priority": "必拍",
+          "id": "S8-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "切蛋糕（如有）",
+          "priority": "选拍",
+          "id": "S8-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "游戏及表演（如有）",
+          "priority": "选拍",
+          "id": "S8-7",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "亲友合影",
+          "priority": "必拍",
+          "id": "S8-8",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "餐桌细节",
+          "priority": "选拍",
+          "id": "S8-9",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "送客告别",
+          "priority": "必拍",
+          "id": "S8-10",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "收尾空镜",
+          "priority": "选拍",
+          "id": "S8-11",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S9",
+      "title": "特色婚礼环节",
+      "desc": "只在存在对应流程时选拍",
+      "items": [
+        {
+          "side": "all",
+          "title": "First Look",
+          "priority": "选拍",
+          "id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "私人誓言",
+          "priority": "选拍",
+          "id": "S9-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "中式拜堂",
+          "priority": "选拍",
+          "id": "S9-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "改口敬茶",
+          "priority": "选拍",
+          "id": "S9-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "户外证婚",
+          "priority": "选拍",
+          "id": "S9-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "第一支舞",
+          "priority": "选拍",
+          "id": "S9-6",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "抛捧花",
+          "priority": "选拍",
+          "id": "S9-7",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "投影及回忆环节",
+          "priority": "选拍",
+          "id": "S9-8",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "烟花或灯光秀",
+          "priority": "选拍",
+          "id": "S9-9",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "宠物与孩子参与",
+          "priority": "选拍",
+          "id": "S9-10",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "收工与素材确认",
+      "desc": "离场前检查核心素材",
+      "items": [
+        {
+          "side": "all",
+          "title": "检查誓言及致辞录音",
+          "priority": "必拍",
+          "id": "S10-1",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "检查入场与戒指镜头",
+          "priority": "必拍",
+          "id": "S10-2",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "检查父母反应",
+          "priority": "必拍",
+          "id": "S10-3",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "收齐各机位素材",
+          "priority": "必拍",
+          "id": "S10-4",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "两份独立素材备份",
+          "priority": "必拍",
+          "id": "S10-5",
+          "reference_ids": []
+        },
+        {
+          "side": "all",
+          "title": "记录特殊环节及缺失素材",
+          "priority": "必拍",
+          "id": "S10-6",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-groom-P1",
+      "title": "原流程 · 男方 · 开场空镜",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-groom-1-1",
+          "title": "小区空镜： 小区大门 / 门头环境",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "建议稳定器低速推进或横移",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-1-2",
+          "title": "小区空镜： 楼栋外立面 + 天空",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "低角度仰拍，注意留出天空",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-1-3",
+          "title": "小区空镜： 单元门 / 楼道入口",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "新人走出镜头的起点",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-1-4",
+          "title": "小区空镜： 小区道路与绿化",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "可作为片头转场素材",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-2-1",
+          "title": "主家房子空镜： 房子外景 / 大门口全景",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-2-2",
+          "title": "主家房子空镜： 门楣喜字与对联",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "顺光拍摄，保证红色不过曝",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-2-3",
+          "title": "主家房子空镜： 婚房窗户 + 喜字贴",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-2-4",
+          "title": "主家房子空镜： 客厅整体环境",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "交代场景，注意收好杂物",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-3-1",
+          "title": "屋里空镜： 喜字 / 窗花 / 拉花",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-3-2",
+          "title": "屋里空镜： 喜床与四件套",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "俯拍或斜俯，铺平被面",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-3-3",
+          "title": "屋里空镜： 果盘 / 喜糖 / 茶具",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-3-4",
+          "title": "屋里空镜： 气球与背景墙布置",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-3-5",
+          "title": "屋里空镜： 灯光与窗帘细节",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "逆光拍纱帘更有质感",
+          "phase_id": "S1",
+          "parent_id": "S1-6",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-3-6",
+          "title": "屋里空镜： 客厅 / 餐厅整体环境",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-3-7",
+          "title": "屋里空镜： 相框 / 摆件等小物件",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-4-1",
+          "title": "细节空镜：戒指、手捧花、秀禾： 戒指特写（旋转 / 光影）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "微距，可用手机补光打透",
+          "phase_id": "S1",
+          "parent_id": "S1-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-4-2",
+          "title": "细节空镜：戒指、手捧花、秀禾： 手捧花特写",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-4-3",
+          "title": "细节空镜：戒指、手捧花、秀禾： 秀禾服面料与刺绣细节",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-4-4",
+          "title": "细节空镜：戒指、手捧花、秀禾： 头饰 / 首饰细节",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-4-5",
+          "title": "细节空镜：戒指、手捧花、秀禾： 婚鞋 / 团扇等配饰",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-11",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-groom-P2",
+      "title": "原流程 · 男方 · 新郎准备",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-groom-5-1",
+          "title": "新郎 化妆： 发型造型过程",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-5-2",
+          "title": "新郎 化妆： 面部 / 侧脸特写",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-15",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-5-3",
+          "title": "新郎 化妆： 化妆师补妆工作镜头",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "带到手部动作更有故事感",
+          "phase_id": "S2",
+          "parent_id": "S2-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-5-4",
+          "title": "新郎 化妆： 镜中倒影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-15",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-6-1",
+          "title": "穿衣： 甩西服，穿上西服",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "慢动作，一次成型",
+          "phase_id": "S2",
+          "parent_id": "S2-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-6-2",
+          "title": "穿衣： 整理袖口与领口",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-6-3",
+          "title": "穿衣： 系扣子 / 打领带",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-11",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-6-4",
+          "title": "穿衣： 更换秀禾（中式礼服）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-6-5",
+          "title": "穿衣： 穿鞋穿袜",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "低角度，注意避开尴尬角度",
+          "phase_id": "S2",
+          "parent_id": "S2-13",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-6-6",
+          "title": "穿衣： 镜前整理仪容",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-15",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-7-1",
+          "title": "新郎酷炫造型镜头： 甩披风 / 西装（慢动作）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-7-2",
+          "title": "新郎酷炫造型镜头： 走位转身、回头",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-7-3",
+          "title": "新郎酷炫造型镜头： 侧脸剪影 / 逆光",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-7-4",
+          "title": "新郎酷炫造型镜头： 低角度仰拍",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-7-5",
+          "title": "新郎酷炫造型镜头： 整理领结 / 袖口的小动作",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-7-6",
+          "title": "新郎酷炫造型镜头： 墨镜、道具造型",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-8-1",
+          "title": "新郎变装（转场镜头）： 第一套造型 → 第二套造型转场",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-8-2",
+          "title": "新郎变装（转场镜头）： 遮挡转场（手 / 门 / 衣服挡镜头）",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-8-3",
+          "title": "新郎变装（转场镜头）： 换装定格 / 快速剪辑素材",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-9-1",
+          "title": "新郎情感镜头： 采访：新娘的十个优点",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "录音要清晰，可用领夹麦",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-9-2",
+          "title": "新郎情感镜头： 采访：十件难忘的事",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-9-3",
+          "title": "新郎情感镜头： 给新娘打电话（通话过程与表情）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-9-4",
+          "title": "新郎情感镜头： 翻看婚纱照 / 相册",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-9-5",
+          "title": "新郎情感镜头： 独白 / 望向窗外",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-10-1",
+          "title": "伴郎： 伴郎拿手机闪光灯拍新郎",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-10-2",
+          "title": "伴郎： 展示红包",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-10-3",
+          "title": "伴郎： 扔红包给新郎",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-10-4",
+          "title": "伴郎： 给新郎整理衣服",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-14",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-10-5",
+          "title": "伴郎： 伴郎团互动 / 合影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-11-1",
+          "title": "新郎父母： 摆果盘",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-11-2",
+          "title": "新郎父母： 接待宾客",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-11-3",
+          "title": "新郎父母： 发放 / 佩戴胸花",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-11-4",
+          "title": "新郎父母： 父母为儿子整理衣装",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "很有情绪的一刻，别错过",
+          "phase_id": "S3",
+          "parent_id": "S3-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-11-5",
+          "title": "新郎父母： 父母叮嘱 / 不舍的表情",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-12-1",
+          "title": "新郎亲友： 宾客聊天发笑",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-12-2",
+          "title": "新郎亲友： 众人交谈",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-12-3",
+          "title": "新郎亲友： 亲友签到 / 合影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-6",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-groom-P3",
+      "title": "原流程 · 男方 · 出发迎亲",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-groom-13-1",
+          "title": "出发仪式： 客厅出发仪式（主机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "不断机，一镜到底",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-13-2",
+          "title": "出发仪式： 出发仪式（侧机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-13-3",
+          "title": "出发仪式： 新人出门跟拍",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-13-4",
+          "title": "出发仪式： 家人送别 / 开门红包",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-14-1",
+          "title": "上车镜头： 出门到上车全过程（主机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-14-2",
+          "title": "上车镜头： 新人上车特写（侧机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-14-3",
+          "title": "上车镜头： 婚车花饰 / 车头特写",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-14-4",
+          "title": "上车镜头： 车队启动出发",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-15-1",
+          "title": "车内镜头： 新人在车内状态",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-15-2",
+          "title": "车内镜头： 车内互动 / 牵手细节",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-15-3",
+          "title": "车内镜头： 车窗外的风景",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-1",
+          "title": "车队镜头： 车辆启动",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-2",
+          "title": "车队镜头： 出发",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-3",
+          "title": "车队镜头： 抵达",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-4",
+          "title": "车队镜头： 头车行驶",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-5",
+          "title": "车队镜头： 车队侧面",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-6",
+          "title": "车队镜头： 车轮行驶",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-7",
+          "title": "车队镜头： 路边行驶空镜",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-16-8",
+          "title": "车队镜头： 航拍（2-5个镜头）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "提前确认禁飞区与报备",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-groom-P4",
+      "title": "原流程 · 男方 · 接亲·女方家",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-groom-17-1",
+          "title": "挤门镜头： 门外挤门（主机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-17-2",
+          "title": "挤门镜头： 门缝塞红包（侧机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-17-3",
+          "title": "挤门镜头： 开门瞬间",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-18-1",
+          "title": "新郎伴郎挤门进门热闹的镜头： 挤门热闹场面",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-18-2",
+          "title": "新郎伴郎挤门进门热闹的镜头： 进门瞬间",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-18-3",
+          "title": "新郎伴郎挤门进门热闹的镜头： 打礼花 / 撒红包",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "礼花抓好爆发瞬间",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-19-1",
+          "title": "游戏镜头： 游戏过程（主机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "不断机",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-19-2",
+          "title": "游戏镜头： 新郎视角（正打）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-19-3",
+          "title": "游戏镜头： 新娘视角（反打）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-19-4",
+          "title": "游戏镜头： 伴郎伴娘互动",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-20-1",
+          "title": "献花、亲吻： 献花全过程（主机位 · 不断机）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "全片最不能漏的镜头之一",
+          "phase_id": "S4",
+          "parent_id": "S4-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-20-2",
+          "title": "献花、亲吻： 献花（侧机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-20-3",
+          "title": "献花、亲吻： 亲吻瞬间",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-20-4",
+          "title": "献花、亲吻： 新人与父母 / 亲友互动",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-21-1",
+          "title": "女方家接亲仪式： 新人吃饭",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-21-2",
+          "title": "女方家接亲仪式： 被喂饭镜头",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-21-3",
+          "title": "女方家接亲仪式： 敬茶 / 改口",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-21-4",
+          "title": "女方家接亲仪式： 长辈祝福",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-6",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-22-1",
+          "title": "女方出发仪式： 盖盖头",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-22-2",
+          "title": "女方出发仪式： 上轿饭",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-22-3",
+          "title": "女方出发仪式： 送苹果",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-22-4",
+          "title": "女方出发仪式： 穿婚鞋",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-22-5",
+          "title": "女方出发仪式： 出门 / 上轿",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-22-6",
+          "title": "女方出发仪式： 母女告别",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "情绪高点，务必留机位",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-groom-P5",
+      "title": "原流程 · 男方 · 返程·男方家",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-groom-23-1",
+          "title": "车队镜头（返程）： 车辆启动",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-23-2",
+          "title": "车队镜头（返程）： 出发",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-23-3",
+          "title": "车队镜头（返程）： 抵达",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-23-4",
+          "title": "车队镜头（返程）： 头车行驶",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-23-5",
+          "title": "车队镜头（返程）： 车队侧面",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-23-6",
+          "title": "车队镜头（返程）： 车轮行驶",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-23-7",
+          "title": "车队镜头（返程）： 路边行驶空镜",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-23-8",
+          "title": "车队镜头（返程）： 航拍（2-5个镜头）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-24-1",
+          "title": "车内镜头（返程）： 新人在车内状态",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-24-2",
+          "title": "车内镜头（返程）： 车内互动 / 牵手细节",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-24-3",
+          "title": "车内镜头（返程）： 车窗外的风景",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-25-1",
+          "title": "男方家挤门镜头： 新人挤门",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-25-2",
+          "title": "男方家挤门镜头： 发红包",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-25-3",
+          "title": "男方家挤门镜头： 进门打礼花",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "抓好礼花爆发瞬间",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-25-4",
+          "title": "男方家挤门镜头： 进门瞬间",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-26-1",
+          "title": "男方家接亲仪式： 穿裤子",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-26-2",
+          "title": "男方家接亲仪式： 洗脸",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-26-3",
+          "title": "男方家接亲仪式： 挂窗帘",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-26-4",
+          "title": "男方家接亲仪式： 敬茶 / 改口",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-27-1",
+          "title": "男方家唯美镜头： 新人唯美摆拍（2-3组）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-27-2",
+          "title": "男方家唯美镜头： 光影 / 逆光剪影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-27-3",
+          "title": "男方家唯美镜头： 场地大景 / 小景",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-27-4",
+          "title": "男方家唯美镜头： 手部 / 眼神细节",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-28-1",
+          "title": "有无 first look： first look（新郎等待 → 回头）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "多机位同时记录，不要喊口令",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-28-2",
+          "title": "有无 first look： 反应特写（新郎）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-28-3",
+          "title": "有无 first look： 反应特写（新娘）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-28-4",
+          "title": "有无 first look： 相拥 / 亲吻",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-groom-P6",
+      "title": "原流程 · 男方 · 酒店典礼",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-groom-29-1",
+          "title": "去酒店车队： 车辆启动",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-29-2",
+          "title": "去酒店车队： 出发",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-29-3",
+          "title": "去酒店车队： 抵达",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-29-4",
+          "title": "去酒店车队： 头车行驶",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-29-5",
+          "title": "去酒店车队： 车队侧面",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-29-6",
+          "title": "去酒店车队： 车轮行驶",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-29-7",
+          "title": "去酒店车队： 路边行驶空镜",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-29-8",
+          "title": "去酒店车队： 航拍（2-5个镜头）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-12",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-30-1",
+          "title": "酒店下车、入门镜头： 下车",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-30-2",
+          "title": "酒店下车、入门镜头： 跟随新人进入酒店",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "稳定器跟拍，不断机",
+          "phase_id": "S4",
+          "parent_id": "S4-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-30-3",
+          "title": "酒店下车、入门镜头： 亲友迎接 / 撒花",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-30-4",
+          "title": "酒店下车、入门镜头： 走廊 / 电梯跟拍",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-31-1",
+          "title": "酒店的空镜： 酒店外景 / 门头",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-31-2",
+          "title": "酒店的空镜： 酒店大堂环境",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-31-3",
+          "title": "酒店的空镜： 指示牌 / 迎宾区",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-32-1",
+          "title": "酒店场布空镜： 签到台 / 迎宾区",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-32-2",
+          "title": "酒店场布空镜： 主舞台布置",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-32-3",
+          "title": "酒店场布空镜： 花艺 / 桌花细节",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-32-4",
+          "title": "酒店场布空镜： 灯牌 / LOGO 细节",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-32-5",
+          "title": "酒店场布空镜： 餐桌布置",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-32-6",
+          "title": "酒店场布空镜： 喜糖 / 伴手礼",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-33-1",
+          "title": "酒店典礼： 典礼全景（固定大景机位）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "全程不断机，用于保底",
+          "phase_id": "S7",
+          "parent_id": "S7-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-33-2",
+          "title": "酒店典礼： 典礼主机位（不断机）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-33-3",
+          "title": "酒店典礼： 侧机位（新人反应）",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": "S7-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-33-4",
+          "title": "酒店典礼： 亲友反应 / 宾客席",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": "S7-14",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-33-5",
+          "title": "酒店典礼： 交换戒指 / 誓词特写",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-34-1",
+          "title": "大合影： 全家福大合影",
+          "side": "groom",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-34-2",
+          "title": "大合影： 男方家族合影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-34-3",
+          "title": "大合影： 女方家族合影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-34-4",
+          "title": "大合影： 伴郎伴娘团合影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-groom-34-5",
+          "title": "大合影： 朋友 / 同事合影",
+          "side": "groom",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-bride-Q1",
+      "title": "原流程 · 女方 · 开场空镜",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-bride-1-1",
+          "title": "小区空镜： 小区大门 / 门头环境",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "稳定器低速推进或横移",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-1-2",
+          "title": "小区空镜： 楼栋外立面 + 天空",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "低角度仰拍，留出天空",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-1-3",
+          "title": "小区空镜： 单元门 / 楼道入口",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "新人走出镜头的起点",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-1-4",
+          "title": "小区空镜： 小区道路与绿化",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "可作片头转场素材",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-2-1",
+          "title": "主家房子布置空镜： 房子外景 / 大门口全景",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-2-2",
+          "title": "主家房子布置空镜： 门楣喜字与对联",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "顺光拍摄，保证红色不过曝",
+          "phase_id": "S1",
+          "parent_id": "S1-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-2-3",
+          "title": "主家房子布置空镜： 婚房窗户 + 喜字贴",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-2-4",
+          "title": "主家房子布置空镜： 客厅整体环境",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "交代场景，注意收好杂物",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-3-1",
+          "title": "屋里布置空镜： 喜字 / 窗花 / 拉花",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-3-2",
+          "title": "屋里布置空镜： 喜床与四件套",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "俯拍或斜俯，铺平被面",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-3-3",
+          "title": "屋里布置空镜： 果盘 / 喜糖 / 茶具",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-3-4",
+          "title": "屋里布置空镜： 气球与背景墙布置",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-3-5",
+          "title": "屋里布置空镜： 灯光与窗帘细节",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "逆光拍纱帘更有质感",
+          "phase_id": "S1",
+          "parent_id": "S1-6",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-3-6",
+          "title": "屋里布置空镜： 客厅 / 餐厅整体环境",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-3-7",
+          "title": "屋里布置空镜： 相框 / 摆件等小物件",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-4-1",
+          "title": "细节空镜： 婚鞋",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "可放在喜字、花瓣上",
+          "phase_id": "S1",
+          "parent_id": "S1-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-4-2",
+          "title": "细节空镜： 秀禾服（面料与刺绣）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-4-3",
+          "title": "细节空镜： 戒指",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "微距，可用手机补光打透",
+          "phase_id": "S1",
+          "parent_id": "S1-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-4-4",
+          "title": "细节空镜： 团扇",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-4-5",
+          "title": "细节空镜： 誓言卡",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-4-6",
+          "title": "细节空镜： 伴手礼",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-7",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-bride-Q2",
+      "title": "原流程 · 女方 · 新娘准备",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-bride-5-1",
+          "title": "化妆：镜前化妆： 镜前化妆过程",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-5-2",
+          "title": "化妆：镜前化妆： 面部 / 侧脸特写",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-5-3",
+          "title": "化妆：镜前化妆： 眼妆 / 唇妆细节",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-5-4",
+          "title": "化妆：镜前化妆： 化妆师工作镜头",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "带到手部动作更有故事感",
+          "phase_id": "S2",
+          "parent_id": "S2-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-5-5",
+          "title": "化妆：镜前化妆： 镜中倒影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-6-1",
+          "title": "新娘晨袍单人摆拍： 化妆镜前单人摆拍",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-6-2",
+          "title": "新娘晨袍单人摆拍： 窗边 / 床边坐姿摆拍",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "利用自然光，画面更干净",
+          "phase_id": "S2",
+          "parent_id": "S2-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-6-3",
+          "title": "新娘晨袍单人摆拍： 回眸 / 侧脸",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-7-1",
+          "title": "屋里布景场景摆拍： 每个布景场景拍满 2-3 组",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-7-2",
+          "title": "屋里布景场景摆拍： 正面 / 侧身 / 回眸 多角度",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-7-3",
+          "title": "屋里布景场景摆拍： 手部、裙摆、头饰细节",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-8-1",
+          "title": "新娘伴娘晨袍摆拍： 姐妹互动（说笑 / 拥抱）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-8-2",
+          "title": "新娘伴娘晨袍摆拍： 摆造型合影",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-8-3",
+          "title": "新娘伴娘晨袍摆拍： 化妆间里的自然抓拍",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-8-4",
+          "title": "新娘伴娘晨袍摆拍： 一起看镜头 / 欢呼",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-9-1",
+          "title": "新娘变装（转场镜头）： 第一套造型 → 第二套造型转场",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-9-2",
+          "title": "新娘变装（转场镜头）： 遮挡转场（手 / 门 / 衣服挡镜头）",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-9-3",
+          "title": "新娘变装（转场镜头）： 换装定格 / 快速剪辑素材",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-10-1",
+          "title": "秀禾服换妆造： 换秀禾服过程",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-6",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-10-2",
+          "title": "秀禾服换妆造： 补妆 / 换发型",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-10-3",
+          "title": "秀禾服换妆造： 佩戴头饰",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-10-4",
+          "title": "秀禾服换妆造： 镜前整理仪容",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-11-1",
+          "title": "秀禾服单人摆拍： 坐姿 / 站姿摆拍（2-3组）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-11-2",
+          "title": "秀禾服单人摆拍： 团扇 / 手部细节",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-11-3",
+          "title": "秀禾服单人摆拍： 裙摆 / 头饰特写",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-11-4",
+          "title": "秀禾服单人摆拍： 回眸 / 情绪镜头",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-12-1",
+          "title": "新娘伴娘秀禾服摆拍： 姐妹互动 / 摆造型",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-12-2",
+          "title": "新娘伴娘秀禾服摆拍： 伴娘为新娘整理衣装",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-6",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-12-3",
+          "title": "新娘伴娘秀禾服摆拍： 合影 / 欢呼",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-13-1",
+          "title": "新娘情感镜头： 采访：与新郎相识的过程",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-13-2",
+          "title": "新娘情感镜头： 采访：一件感动或印象深刻的事",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-13-3",
+          "title": "新娘情感镜头： 采访：对两人未来生活的想法",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-13-4",
+          "title": "新娘情感镜头： 情绪特写 / 眼眶",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": null,
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-bride-Q3",
+      "title": "原流程 · 女方 · 伴娘·家人",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-bride-14-1",
+          "title": "伴娘：早上为婚礼做准备： 换装 / 化妆",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S2",
+          "parent_id": "S2-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-14-2",
+          "title": "伴娘：早上为婚礼做准备： 整理道具、准备堵门",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-14-3",
+          "title": "伴娘：早上为婚礼做准备： 姐妹合影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-15-1",
+          "title": "新娘父母：早上筹备婚礼： 布置屋子 / 摆果盘",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-15-2",
+          "title": "新娘父母：早上筹备婚礼： 招呼亲友",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-15-3",
+          "title": "新娘父母：早上筹备婚礼： 整理喜被 / 喜庆物品",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S1",
+          "parent_id": "S1-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-15-4",
+          "title": "新娘父母：早上筹备婚礼： 父母忙碌的背影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-16-1",
+          "title": "新娘父母与新娘互动： 晨袍化妆时 1 组",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "原文指定的第一个时机",
+          "phase_id": "S3",
+          "parent_id": "S3-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-16-2",
+          "title": "新娘父母与新娘互动： 换好秀禾后 1 组",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "原文指定的第二个时机",
+          "phase_id": "S3",
+          "parent_id": "S3-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-16-3",
+          "title": "新娘父母与新娘互动： 母亲为女儿整理衣装 / 戴首饰",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-16-4",
+          "title": "新娘父母与新娘互动： 拥抱 / 叮嘱 / 不舍",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "情绪高点，务必留机位",
+          "phase_id": "S3",
+          "parent_id": "S3-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-17-1",
+          "title": "新娘亲友：早上筹备婚礼： 亲友到场 / 签到",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-17-2",
+          "title": "新娘亲友：早上筹备婚礼： 聊天发笑 / 忙碌",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-17-3",
+          "title": "新娘亲友：早上筹备婚礼： 亲友合影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S3",
+          "parent_id": "S3-6",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-bride-Q4",
+      "title": "原流程 · 女方 · 接亲现场",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-bride-18-1",
+          "title": "挤门镜头： 伴娘及亲朋好友堵门（1组 · 2-3镜头）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-18-2",
+          "title": "挤门镜头： 新娘开心的看堵门（1组 · 1-2镜头）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-11",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-18-3",
+          "title": "挤门镜头： 新郎进门瞬间（1组 · 1-2镜头）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-19-1",
+          "title": "游戏镜头： 新郎伴郎做游戏（中景）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-19-2",
+          "title": "游戏镜头： 新娘与伴娘的反应",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-20-1",
+          "title": "献花、亲吻： 新郎单膝跪地（中景）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-20-2",
+          "title": "献花、亲吻： 亲吻（中景）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-20-3",
+          "title": "献花、亲吻： 伴郎伴娘鼓掌欢呼（中景）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-20-4",
+          "title": "献花、亲吻： 新娘反应特写",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-21-1",
+          "title": "女方家改口仪式： 敬茶 / 改口（中景 · 不断机）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-21-2",
+          "title": "女方家改口仪式： 父母递红包 / 叮嘱",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-6",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-21-3",
+          "title": "女方家改口仪式： 新人表情特写",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-5",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-22-1",
+          "title": "女方出发仪式： 上轿饭",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-22-2",
+          "title": "女方出发仪式： 盖盖头",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-22-3",
+          "title": "女方出发仪式： 出门 / 上轿 跟拍",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-22-4",
+          "title": "女方出发仪式： 母女告别",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "情绪高点，务必留机位",
+          "phase_id": "S4",
+          "parent_id": "S4-7",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-23-1",
+          "title": "有无 first look： 新娘反应镜头（微表情与动作）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-23-2",
+          "title": "有无 first look： 裙摆特写",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-23-3",
+          "title": "有无 first look： 脚步特写",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-23-4",
+          "title": "有无 first look： 搭在新郎肩上的手（特写）",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-23-5",
+          "title": "有无 first look： 中景跟随镜头",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S9",
+          "parent_id": "S9-1",
+          "reference_ids": []
+        }
+      ]
+    },
+    {
+      "id": "L-bride-Q5",
+      "title": "原流程 · 女方 · 酒店典礼",
+      "desc": "原站详细流程保留；按实际婚礼环节选用。",
+      "items": [
+        {
+          "id": "L-bride-24-1",
+          "title": "酒店的空镜： 酒店外景 / 门头",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-24-2",
+          "title": "酒店的空镜： 酒店大堂环境",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-24-3",
+          "title": "酒店的空镜： 指示牌 / 迎宾区",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-25-1",
+          "title": "酒店场布空镜： 签到台 / 迎宾区",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-25-2",
+          "title": "酒店场布空镜： 主舞台布置",
+          "side": "bride",
+          "priority": "必拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-2",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-25-3",
+          "title": "酒店场布空镜： 花艺 / 桌花细节",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-3",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-25-4",
+          "title": "酒店场布空镜： 灯牌 / LOGO 细节",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S6",
+          "parent_id": "S6-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-25-5",
+          "title": "酒店场布空镜： 餐桌布置 / 喜糖伴手礼",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-9",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-26-1",
+          "title": "酒店典礼： 典礼全景（固定大景机位）",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "全程不断机，用于保底",
+          "phase_id": "S7",
+          "parent_id": "S7-1",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-26-2",
+          "title": "酒店典礼： 典礼主机位（不断机）",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-26-3",
+          "title": "酒店典礼： 侧机位（新娘反应）",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": "S7-4",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-26-4",
+          "title": "酒店典礼： 亲友反应 / 宾客席",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": "S7-14",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-26-5",
+          "title": "酒店典礼： 交换戒指 / 誓词特写",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S7",
+          "parent_id": null,
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-27-1",
+          "title": "大合影： 全家福大合影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-27-2",
+          "title": "大合影： 女方家族合影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-27-3",
+          "title": "大合影： 男方家族合影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-27-4",
+          "title": "大合影： 伴娘伴郎团合影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S5",
+          "parent_id": "S5-10",
+          "reference_ids": []
+        },
+        {
+          "id": "L-bride-27-5",
+          "title": "大合影： 朋友 / 同事合影",
+          "side": "bride",
+          "priority": "选拍",
+          "source_tip": "",
+          "phase_id": "S8",
+          "parent_id": "S8-8",
+          "reference_ids": []
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "A01",
+      "category": "晨间准备",
+      "title": "新娘展示婚纱",
+      "action_level": "轻引导",
+      "applicable_when": "穿好婚纱、造型结束后，房间有自然光时。",
+      "prompt": "站在光线里，把裙摆理好，看看镜子就行。",
+      "camera": "全身交代裙型；侧面抓整理动作；用镜子或门框做前景。",
+      "delivery_check": "全身＋整理细节＋表情；不要求甩裙、旋转或重复试衣。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W939.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W939",
+          "reason": "采用：展示礼服裙摆体量及正面行进姿态，参考新娘展示婚纱；粉色礼服非白色婚纱。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A02",
+      "category": "晨间准备",
+      "title": "家人帮忙整理衣服",
+      "action_level": "纪实优先",
+      "applicable_when": "父母或家人实际帮新人理衣、扣纽扣时。",
+      "prompt": "无需引导；若正准备整理，可提醒在明亮处完成。",
+      "camera": "从侧方拍完整互动，再补手部、被整理者和家人表情。",
+      "delivery_check": "动作发生前就位；不要求家人重复整理或刻意掉泪。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W471.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W471",
+          "reason": "明确的长辈帮新人整理领带动作，与W453女方整理衣服的关系和机位不同；广告情境作为动作参考。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A03",
+      "category": "家庭与亲友",
+      "title": "新人与父母相见",
+      "action_level": "纪实优先",
+      "applicable_when": "父母第一次看到已换好婚服的新人时。",
+      "prompt": "只协调相见时间，不预告情绪，不安排反复进门。",
+      "camera": "一机对新人，一机对父母；有拥抱则跟拍，优先记录真实反应。",
+      "delivery_check": "相见＋父母反应＋新人反应＋自然靠近。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W380.jpeg",
+        "assets/references/reviewed/W444.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W380",
+          "reason": "A03：长辈与新人同框，手部接触和视线明确，适合见父母调度；非婚礼实拍"
+        },
+        {
+          "source": "W444",
+          "reason": "A03：新娘与长辈对视互动，婚礼环境与情绪关系清楚；不视作拥抱"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A04",
+      "category": "家庭与亲友",
+      "title": "与父母依偎或拥抱",
+      "action_level": "纪实优先",
+      "applicable_when": "送嫁前、仪式前或仪式结束时家人自然靠近。",
+      "prompt": "可以说“跟爸妈抱一下”，不要求说特定台词。",
+      "camera": "中景保留双人关系；侧面拍搭肩与面部；情绪浓烈时保持距离。",
+      "delivery_check": "拥抱前后各留数秒；不打断告别。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W445.jpeg",
+        "assets/references/reviewed/W452.jpeg",
+        "assets/references/reviewed/U20fb4e90c239973bc9780869.jpeg",
+        "assets/references/reviewed/U513d0cb6e3ae77c642f2e1c1.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W445",
+          "reason": "A04：亲子拥抱手臂与情绪细节完整，具备纪实抓拍参考价值"
+        },
+        {
+          "source": "W452",
+          "reason": "A04：与W445正面抱不同的背后亲昵姿势，父女关系和肢体接触明确"
+        },
+        {
+          "source": "U20fb4e90c239973bc9780869",
+          "reason": "采用（影视/广告调度类比）：家人与新人拥抱的侧面中景，具有送别/祝福类情绪参考。"
+        },
+        {
+          "source": "U513d0cb6e3ae77c642f2e1c1",
+          "reason": "采用（影视/广告调度类比）：补足女性与长辈并肩依偎的家庭关系，不同于原有父女拥抱。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A29",
+      "category": "晨间准备",
+      "title": "婚纱试穿与试装",
+      "action_level": "条件选拍",
+      "applicable_when": "婚礼前试婚纱、试头纱或试礼服时。",
+      "prompt": "按实际试穿过程记录，不要求反复换装或旋转。",
+      "camera": "镜前、试衣间、全身裙型与试穿者反应；避免拍摄更衣隐私。",
+      "delivery_check": "试穿过程、礼服整体和合身细节；与正式婚纱展示区分。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W430.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W430",
+          "reason": "A29：试装后揭晓婚纱、展示给伴侣，场景及服饰关系明确"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A30",
+      "category": "晨间准备",
+      "title": "妆造与服饰细节",
+      "action_level": "纪实优先",
+      "applicable_when": "化妆、盘发、佩戴饰物、整理头纱/领带等准备过程。",
+      "prompt": "先记录化妆师和家人实际操作，不要求重复补妆。",
+      "camera": "手部、饰物、发型、面部细节与人物整体；避免只拍孤立商品。",
+      "delivery_check": "妆发、饰物、衣料和调整动作；注意不拍隐私部位。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W481.jpeg",
+        "assets/references/reviewed/U40c9a8da502b501ff1d2929e.jpeg",
+        "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg",
+        "assets/references/reviewed/U7216217e0e35e49269fe0a87.jpeg",
+        "assets/references/reviewed/W462.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W481",
+          "reason": "可直接参考新郎整理西装的服饰准备动作，背面中轴机位与家人整理区分。"
+        },
+        {
+          "source": "U40c9a8da502b501ff1d2929e",
+          "reason": "采用（影视/广告调度类比）：新郎系领带的手部近景，动作清晰。"
+        },
+        {
+          "source": "U437cfd52ad4d8d24424b0dc9",
+          "reason": "采用（影视/广告调度类比）：新郎镜前整理仪容，正面反射机位明确。"
+        },
+        {
+          "source": "U7216217e0e35e49269fe0a87",
+          "reason": "采用（影视/广告调度类比）：晨间戴耳饰的侧后方机位和手部动作，补足现有发饰/西装画面。"
+        },
+        {
+          "source": "W462",
+          "reason": "用户批量恢复至 妆造与服饰细节"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A05",
+      "category": "接亲与转场",
+      "title": "新人相见与迎接",
+      "action_level": "纪实优先",
+      "applicable_when": "接亲初见、First Look、迎接到达或重逢时。",
+      "prompt": "你们见面后按平时的方式打招呼就好。不要求背对、回头或惊讶。",
+      "camera": "先保留距离与相见的空间；双机分拍两人的第一眼。",
+      "delivery_check": "初见双方反应＋走近；只有真实初见才称首次相见。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W768.jpeg",
+        "assets/references/reviewed/W052.jpeg",
+        "assets/references/reviewed/W061.jpeg",
+        "assets/references/reviewed/W064.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W768",
+          "reason": "采用：补充A05门口迎接/到达的双人构图，前景背影、门框和迎接者反应同时入镜；A05此前无图片参考。"
+        },
+        {
+          "source": "W052",
+          "reason": "采用：相见迎接的越肩机位及张臂反应"
+        },
+        {
+          "source": "W061",
+          "reason": "采用：相见反应的干净正面单人机位"
+        },
+        {
+          "source": "W064",
+          "reason": "采用：相见的反向越肩中景，与W061互补"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A06",
+      "category": "接亲与转场",
+      "title": "接亲游戏与朋友反应",
+      "action_level": "纪实优先",
+      "applicable_when": "伴郎伴娘实际进行堵门、互动、游戏时。",
+      "prompt": "按主持人或亲友安排进行，不为镜头另造游戏。",
+      "camera": "门侧拍双方关系，切参与者与围观反应；不堵门口。",
+      "delivery_check": "关键互动＋参与者反应＋现场欢笑；流程不存在则略过。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W484.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W484",
+          "reason": "明确门口双方互动与朋友反应，可参考从门内侧拍接亲游戏高潮；广告片仅作调度参考。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A07",
+      "category": "接亲与转场",
+      "title": "离家上婚车",
+      "action_level": "纪实优先",
+      "applicable_when": "新人从家中离开并准备上车。",
+      "prompt": "不为拍摄要求再次上车；提前清理拍摄通道即可。",
+      "camera": "车外侧方拍上车；另一机从安全位置拍家人送别、车内互动。",
+      "delivery_check": "上车全景＋车门细节＋车内表情＋送别动作。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W504.jpeg",
+        "assets/references/reviewed/W506.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W504",
+          "reason": "上车动作和车门框景明确，提供车内向外的调度参考"
+        },
+        {
+          "source": "W506",
+          "reason": "离家转场中具有明确告别互动，与W504登车全景形成不同动作及景别"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A08",
+      "category": "接亲与转场",
+      "title": "婚车内牵手与依偎",
+      "action_level": "纪实优先",
+      "applicable_when": "车内静止等待或安全行驶时，新人自然交谈。",
+      "prompt": "你们休息一下，不用看镜头。不在行驶时安排动作。",
+      "camera": "固定安全位置拍双人中景、手和靠肩；不得影响驾驶或安全带。",
+      "delivery_check": "车内环境＋牵手＋靠肩或交流。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W507.jpeg",
+        "assets/references/reviewed/W509.jpeg",
+        "assets/references/reviewed/W658.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W507",
+          "reason": "真实车厢内的安慰互动，车内全景清楚交代坐姿及距离"
+        },
+        {
+          "source": "W509",
+          "reason": "补充W507车内关系全景的手部细节，动作明确且不重复景别"
+        },
+        {
+          "source": "W658",
+          "reason": "补充W507的车厢日间全景和W509的手部细节，提供夜间车内双人表情构图；车辆停稳后拍摄。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A09",
+      "category": "新人双人互动",
+      "title": "并肩散步",
+      "action_level": "轻引导",
+      "applicable_when": "转场或仪式前后，找平整安全且不拥挤的短路段。",
+      "prompt": "你们牵着手，慢慢往前走，边走边聊。",
+      "camera": "侧跟拍全身；前方安全定点拍迎面；后方拍背影。",
+      "delivery_check": "一个来回以内；全景、中景、背影、牵手细节。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W613.jpeg",
+        "assets/references/reviewed/W617.jpeg",
+        "assets/references/reviewed/W809.jpeg",
+        "assets/references/reviewed/W035.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W613",
+          "reason": "完整双人背影与海边环境，补充白天开放场地的散步调度，作为参考"
+        },
+        {
+          "source": "W617",
+          "reason": "区别于W581和W613的背面远景，提供侧向跟拍、手臂延伸和前后错步参考；现场改为慢走，不复制奔跑。"
+        },
+        {
+          "source": "W809",
+          "reason": "牵手散步动作与双方站位完整；相较W807-W808，人物表情和牵手关系更清楚，作为A09不同机位参考。"
+        },
+        {
+          "source": "W035",
+          "reason": "采用：并肩转场的俏皮姿势与宽阔建筑环境"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A10",
+      "category": "新人双人互动",
+      "title": "伸手与牵手",
+      "action_level": "轻引导",
+      "applicable_when": "散步起步前、等候时或由一方牵另一方离开。",
+      "prompt": "把手伸给对方，牵上就继续走。",
+      "camera": "手部近景跟随动作；侧面或后方带出身体关系。",
+      "delivery_check": "伸手、接触、握住、自然走开；一次即可。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W551.jpeg",
+        "assets/references/reviewed/W615.jpeg",
+        "assets/references/reviewed/W025.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W551",
+          "reason": "紧扣手部完成态且背景保留情绪，补充W538伸手前的细节"
+        },
+        {
+          "source": "W615",
+          "reason": "以双人身体两侧框住手部和远景，有独立环境构图价值"
+        },
+        {
+          "source": "W025",
+          "reason": "采用：主观机位牵手带领动作，手与人物关系明确"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A11",
+      "category": "新人双人互动",
+      "title": "站定自然对视",
+      "action_level": "轻引导",
+      "applicable_when": "有安静背景、柔和光线且两人可短暂停留。",
+      "prompt": "看着对方，随便说一句今天想说的话。",
+      "camera": "从两侧拍过肩；双人中景保留距离；避免要求固定笑容。",
+      "delivery_check": "两方各一反应＋同框＋自然笑或沉默；不要求一定笑。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W356.jpeg",
+        "assets/references/reviewed/W526.jpeg",
+        "assets/references/reviewed/W556.jpeg",
+        "assets/references/reviewed/W050.jpeg",
+        "assets/references/reviewed/W065.png",
+        "assets/references/reviewed/W067.png"
+      ],
+      "image_notes": [
+        {
+          "source": "W356",
+          "reason": "A11：面对面站定、视线相接，双人中近景清楚；影视广告参考，保留水印"
+        },
+        {
+          "source": "W526",
+          "reason": "示范简洁对视站姿和侧面双人取景，注明时装广告参考而非婚礼实拍"
+        },
+        {
+          "source": "W556",
+          "reason": "车门天然框景的双人相对姿势明确，作为转场停留时对视机位参考；不是车内牵手"
+        },
+        {
+          "source": "W050",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W065",
+          "reason": "用户批量恢复至 站定自然对视"
+        },
+        {
+          "source": "W067",
+          "reason": "用户批量恢复至 站定自然对视"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A12",
+      "category": "新人双人互动",
+      "title": "自然拥抱与亲密互动",
+      "action_level": "轻引导",
+      "applicable_when": "初见、等待或仪式结束后，且新人愿意。",
+      "prompt": "抱一下、靠近一点，按你们平时的方式互动；不要求奔跑扑抱、抛举或亲吻。",
+      "camera": "中景交代拥抱；两侧找真实表情；抓手臂和靠肩细节。",
+      "delivery_check": "靠近＋拥抱＋双方反应；不要求奔跑扑抱或亲吻。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W517.jpeg",
+        "assets/references/reviewed/W549.jpeg",
+        "assets/references/reviewed/W937.jpeg",
+        "assets/references/reviewed/W938.jpeg",
+        "assets/references/reviewed/W176.png",
+        "assets/references/reviewed/W056.jpeg",
+        "assets/references/reviewed/W169.jpeg",
+        "assets/references/reviewed/W171.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W517",
+          "reason": "明确亲密互动及逆光侧面取景，有可操作的补拍参考价值"
+        },
+        {
+          "source": "W549",
+          "reason": "背面中远景明确展示拥抱完成态，可与已有正侧面亲密互动互补"
+        },
+        {
+          "source": "W937",
+          "reason": "采用：双人搭肩环腰和对视的完整中景，非婚礼实拍。"
+        },
+        {
+          "source": "W938",
+          "reason": "采用：拥抱中的越肩表情特写，与W937全貌互补"
+        },
+        {
+          "source": "W176",
+          "reason": "采用：拥抱时正面情绪清晰，与W171接吻和W169环境全景互补"
+        },
+        {
+          "source": "W056",
+          "reason": "采用：拥抱全貌与环境中远景"
+        },
+        {
+          "source": "W169",
+          "reason": "用户批量恢复至 自然拥抱与亲密互动"
+        },
+        {
+          "source": "W171",
+          "reason": "采用：亲密互动、手臂环抱及侧向近景明确，与W169迎接全景互补"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A13",
+      "category": "新人双人互动",
+      "title": "并肩靠在一起",
+      "action_level": "轻引导",
+      "applicable_when": "休息区、长椅、窗边或可眺望的安全位置。",
+      "prompt": "坐一会儿，靠近一点，看看外面。",
+      "camera": "先拍环境中的两人，后从侧面或背后观察肩部关系。",
+      "delivery_check": "远景＋背影＋靠肩＋放松状态；不要求摆出复杂手势。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W240.jpeg",
+        "assets/references/reviewed/W265.jpeg",
+        "assets/references/reviewed/W521.jpeg",
+        "assets/references/reviewed/W546.jpeg",
+        "assets/references/reviewed/W674.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W240",
+          "reason": "A13并肩靠在一起的站姿类比；非婚礼实拍"
+        },
+        {
+          "source": "W265",
+          "reason": "A13：侧身贴肩、单臂搂靠及同向视线清晰，适用于双人补拍；非婚礼实拍"
+        },
+        {
+          "source": "W521",
+          "reason": "明确并肩依靠与共同望向远景的动作，补充背面构图"
+        },
+        {
+          "source": "W546",
+          "reason": "半身侧面取景和前后错位的自然依靠明确，区别于已有并排站姿"
+        },
+        {
+          "source": "W674",
+          "reason": "补充年长夫妻的坐姿依靠，亦可作新人或长辈双人自然互动参考"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A14",
+      "category": "新人双人互动",
+      "title": "一方回头看另一方",
+      "action_level": "轻引导",
+      "applicable_when": "散步、到达门口或新人本来在向前走时。",
+      "prompt": "你先走两步，回头看他/她一下。",
+      "camera": "保持安全距离，拍背面转向与回头后的反应；不要求甩头发。",
+      "delivery_check": "一次回头即可；有自然笑更好，不强求。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W522.jpeg",
+        "assets/references/reviewed/W805.jpeg",
+        "assets/references/reviewed/W009.jpeg",
+        "assets/references/reviewed/W043.jpeg",
+        "assets/references/reviewed/W044.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W522",
+          "reason": "单方转头看向另一方，过肩侧面机位可直接复用，和W521背面依靠不同"
+        },
+        {
+          "source": "W805",
+          "reason": "采用：前后错位与回望视线，适合双人叙事补拍"
+        },
+        {
+          "source": "W009",
+          "reason": "采用：行进中回头看跟拍方，完整环境中景"
+        },
+        {
+          "source": "W043",
+          "reason": "用户批量恢复至 一方回头看另一方"
+        },
+        {
+          "source": "W044",
+          "reason": "用户批量恢复至 一方回头看另一方"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A15",
+      "category": "新人双人互动",
+      "title": "互相拍照与看照片",
+      "action_level": "轻引导",
+      "applicable_when": "等待期间有手机或新人自己的相机。",
+      "prompt": "给对方拍张照片，然后一起看看。",
+      "camera": "拍摄影者、被拍者、相机屏幕与看图时的真实反应。",
+      "delivery_check": "完成一张真实照片；不要求故意拍丑或演争吵。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W552.jpeg",
+        "assets/references/reviewed/W654.jpeg",
+        "assets/references/reviewed/W661.jpeg",
+        "assets/references/reviewed/W820.jpeg",
+        "assets/references/reviewed/W821.jpeg",
+        "assets/references/reviewed/W835.jpeg",
+        "assets/references/reviewed/W845.jpeg",
+        "assets/references/reviewed/W920.jpeg",
+        "assets/references/reviewed/W1026.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W552",
+          "reason": "双人共享相机的动作和中景站位清楚，适合婚礼补拍中互相看照片"
+        },
+        {
+          "source": "W654",
+          "reason": "拍摄者与被摄者同时入镜，明确互拍动作和道具互动"
+        },
+        {
+          "source": "W661",
+          "reason": "不同于W654席地互拍和W688沙发互拍，提供站立被摄者与摄影者屈身的空间关系；婚礼可将餐盘替换为捧花或信物。"
+        },
+        {
+          "source": "W820",
+          "reason": "拍摄者与被拍者关系明确，补充A15互拍动作的户外站立机位；非婚礼实拍，作为调度参考。"
+        },
+        {
+          "source": "W821",
+          "reason": "采用：拍摄结果的屏幕插入镜头，与人物互拍互补"
+        },
+        {
+          "source": "W835",
+          "reason": "采用：拍摄者主观角度与被摄者举杯姿态"
+        },
+        {
+          "source": "W845",
+          "reason": "采用：共同看图时自然惊喜表情及双人贴近关系"
+        },
+        {
+          "source": "W920",
+          "reason": "采用：互拍中的屏幕取景和手部插入镜头"
+        },
+        {
+          "source": "W1026",
+          "reason": "采用：亲友协助拍摄的侧面手部调度，不推断设备具体类型"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A16",
+      "category": "新人双人互动",
+      "title": "双人自拍",
+      "action_level": "轻引导",
+      "applicable_when": "休息间隙或有适合自拍的背景。",
+      "prompt": "用你们平时的方式拍一张合照。",
+      "camera": "侧面拍举机及身体靠近；可拍屏幕但避免个人信息。",
+      "delivery_check": "举机＋同框＋拍下或看图；自拍是新人自己的纪念。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W692.jpeg",
+        "assets/references/reviewed/W844.jpeg",
+        "assets/references/reviewed/W854.jpeg",
+        "assets/references/reviewed/W940.jpeg",
+        "assets/references/reviewed/W1025.jpeg",
+        "assets/references/reviewed/W145.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W692",
+          "reason": "采用：补充A16已有的双人自拍参考，提供手机伸臂、两人贴近和照片墙背景的正面自拍构图；与W331的持花自拍场景不同。"
+        },
+        {
+          "source": "W844",
+          "reason": "采用：双人自拍动作完整，补充A16室内暖色正面机位。"
+        },
+        {
+          "source": "W854",
+          "reason": "采用：双人站立自拍，手机与人物同框"
+        },
+        {
+          "source": "W940",
+          "reason": "采用：双人自拍式前后站位与挥手互动"
+        },
+        {
+          "source": "W1025",
+          "reason": "采用：侧向双人自拍机位与W1024正面结果互补"
+        },
+        {
+          "source": "W145",
+          "reason": "采用：持机自拍姿态、脸部靠近与视线明确，适合竖屏参考；原始水印保留"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A17",
+      "category": "新人双人互动",
+      "title": "牵手慢舞或小转身",
+      "action_level": "轻引导",
+      "applicable_when": "仅限新人喜欢、场地宽敞且衣裙鞋履安全时。",
+      "prompt": "牵着手慢慢晃两下；愿意的话轻轻转半圈。",
+      "camera": "中远景保留双人动作；补手部及微笑；不倒退盲走。",
+      "delivery_check": "一次自然动作，不要求抛举、快速旋转或练习编舞。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W392.jpeg",
+        "assets/references/reviewed/W678.jpeg",
+        "assets/references/reviewed/W681.jpeg",
+        "assets/references/reviewed/W927.jpeg",
+        "assets/references/reviewed/W928.jpeg",
+        "assets/references/reviewed/W929.jpeg",
+        "assets/references/reviewed/W029.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W392",
+          "reason": "A17：牵手举过头顶的转身动作明确、两人站位完整；非婚礼实拍"
+        },
+        {
+          "source": "W678",
+          "reason": "完整双人转身关系，补充暖逆光慢舞氛围机位"
+        },
+        {
+          "source": "W681",
+          "reason": "补充双人慢舞脚步与机位细节，与W680上半身镜头互补；仅作为完整舞蹈动作卡的细节，不要求特定步法。"
+        },
+        {
+          "source": "W927",
+          "reason": "采用：宴会灯光下双人转身的近机位，保留举臂关系。"
+        },
+        {
+          "source": "W928",
+          "reason": "采用：与W927动作近景互补的空间远景，参考舞池人物位置及前景层次，画面偏软，不作动作细节教学。"
+        },
+        {
+          "source": "W929",
+          "reason": "采用：转身起始阶段，女子正侧面及男子背面站位；广告参考。"
+        },
+        {
+          "source": "W029",
+          "reason": "采用：牵手转身或慢舞的双人全身调度"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A28",
+      "category": "新人双人互动",
+      "title": "求婚与惊喜",
+      "action_level": "条件选拍",
+      "applicable_when": "婚礼影片确实包含求婚回忆或当天安排了求婚环节时。",
+      "prompt": "按真实安排进行；不为镜头强迫单膝、台词或重复求婚。",
+      "camera": "先交代环境与戒指/花，再拍回应、靠近和拥抱；保护当事人隐私。",
+      "delivery_check": "求婚动作、戒指/花、回应与拥抱；不把普通送花误作求婚。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W387.jpeg",
+        "assets/references/reviewed/W401.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W387",
+          "reason": "A28：双方对位、求婚姿态与花束明确，适合惊喜求婚参考；非婚礼实拍"
+        },
+        {
+          "source": "W401",
+          "reason": "A28：双人坐姿求婚与情绪反应均清晰，补充W387跪姿求婚的不同场景；珠宝广告调度参考"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A32",
+      "category": "新人双人互动",
+      "title": "双人骑行与户外道具互动",
+      "action_level": "条件选拍",
+      "applicable_when": "新人喜欢骑行，场地允许且有安全保护时。",
+      "prompt": "按平时速度同行，不要求竞速、急转或危险动作。",
+      "camera": "先拍环境与双人关系，再拍并行、前后跟随和手脚细节。",
+      "delivery_check": "骑行关系、环境和停下后的互动；安全优先。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W629.jpeg",
+        "assets/references/reviewed/W630.jpeg",
+        "assets/references/reviewed/W636.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W629",
+          "reason": "双人各骑一辆、空间关系明确；仅建议安全封闭场地低速拍摄"
+        },
+        {
+          "source": "W630",
+          "reason": "与W629全景互补，可参考停稳车辆后的双人视线和中景构图"
+        },
+        {
+          "source": "W636",
+          "reason": "停稳准备状态与骑行远景互补，可在安全场地静态拍摄，保留原图角落水印"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A34",
+      "category": "单人肖像",
+      "title": "单人自然肖像与情绪",
+      "action_level": "选拍",
+      "applicable_when": "晨间准备、转场等待、补拍或宴会反应；适用于新人及亲友。",
+      "prompt": "选择侧脸、低头、回眸、坐姿、自然手势或笑容；真实情绪不要求重复表演。",
+      "camera": "环境全景、半身侧面、面部近景与手部细节，利用窗光及前景层次。",
+      "delivery_check": "主体动作或情绪清楚，景别与构图有区别。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W836.jpeg",
+        "assets/references/reviewed/W943.jpeg",
+        "assets/references/reviewed/W959.jpeg",
+        "assets/references/reviewed/W002.jpeg",
+        "assets/references/reviewed/W007.jpeg",
+        "assets/references/reviewed/W023.jpeg",
+        "assets/references/reviewed/W039.jpeg",
+        "assets/references/reviewed/R020.jpeg",
+        "assets/references/reviewed/R025.jpeg",
+        "assets/references/reviewed/R077.jpeg",
+        "assets/references/reviewed/R088.jpeg",
+        "assets/references/reviewed/R129.jpeg",
+        "assets/references/reviewed/R136.jpeg",
+        "assets/references/reviewed/R156.jpeg",
+        "assets/references/reviewed/R178.jpeg",
+        "assets/references/reviewed/R245.jpeg",
+        "assets/references/reviewed/R302.jpeg",
+        "assets/references/reviewed/R311.jpeg",
+        "assets/references/reviewed/R322.jpeg",
+        "assets/references/reviewed/R052.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W836",
+          "reason": "采用：单人举杯肖像，中近景和暖光背景可迁移"
+        },
+        {
+          "source": "W943",
+          "reason": "采用：单人礼服卧姿和柔焦肖像，不要求婚纱身份"
+        },
+        {
+          "source": "W959",
+          "reason": "采用：单人自然侧脸情绪和冷暖背景"
+        },
+        {
+          "source": "W002",
+          "reason": "采用：持花正面笑容，和W001侧面互补"
+        },
+        {
+          "source": "W007",
+          "reason": "采用：运动中的回望表情和发丝动势近景"
+        },
+        {
+          "source": "W023",
+          "reason": "采用：单人静态回望与W021动态转身互补"
+        },
+        {
+          "source": "W039",
+          "reason": "采用：单人礼服高位全身构图与空间几何"
+        },
+        {
+          "source": "R020",
+          "reason": "采用：自然风与仰角半身肖像，干净背景、面部清楚"
+        },
+        {
+          "source": "R025",
+          "reason": "采用：低对比冷色侧光、安静半身肖像，适合窗光或布景复现"
+        },
+        {
+          "source": "R077",
+          "reason": "采用：黑背景单侧柔光、红色礼服与上扬视线，补充中式礼服独立肖像"
+        },
+        {
+          "source": "R088",
+          "reason": "采用：正面近景、克制表情与柔和侧光，适合新郎单人肖像"
+        },
+        {
+          "source": "R129",
+          "reason": "采用：窗边自然柔光、手扶帘与侧脸，适合婚房晨间自然单人调度"
+        },
+        {
+          "source": "R136",
+          "reason": "采用：新郎西装站姿、窗光与竖向建筑线，适合酒店窗边单人肖像"
+        },
+        {
+          "source": "R156",
+          "reason": "采用：补充坐姿托腮与侧向窗光，适合婚房安静肖像"
+        },
+        {
+          "source": "R178",
+          "reason": "采用：补充建筑斜线与低机位大留白，适合新郎单人环境调度"
+        },
+        {
+          "source": "R245",
+          "reason": "采用：补充风中行进的自然笑容与逆光中景，与静态逆光参考互补"
+        },
+        {
+          "source": "R302",
+          "reason": "采用：柔和侧逆光及手部自然姿态，补充室内肖像的冷色光线参考"
+        },
+        {
+          "source": "R311",
+          "reason": "采用：补充室外单人低坐、侧身和宽景留白；背景马匹非必要"
+        },
+        {
+          "source": "R322",
+          "reason": "采用：中心透视、对称构图及逆光人物尺度，适合酒店通廊或仪式空间补拍"
+        },
+        {
+          "source": "R052",
+          "reason": "采用：自然风吹发、回望微笑与浅景深，补充户外柔光新娘肖像"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A18",
+      "category": "婚礼仪式",
+      "title": "入场与走向仪式区",
+      "action_level": "纪实优先",
+      "applicable_when": "司仪发出入场信号、门开或新人开始行走时。",
+      "prompt": "完全服从现场流程，不中途叫停、回头或重走。",
+      "camera": "主机守入场正面与全景，辅机拍侧后方及等待者反应。",
+      "delivery_check": "入场全程＋等待者反应；不挡宾客或仪式通道。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W492.png"
+      ],
+      "image_notes": [
+        {
+          "source": "W492",
+          "reason": "有仪式行进空间和新人双人关系，可参考侧方机位；画面有字幕，注明影视参考而非婚礼实拍。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A19",
+      "category": "婚礼仪式",
+      "title": "父母陪伴与交接",
+      "action_level": "纪实优先",
+      "applicable_when": "有父母陪伴入场、交接或婚礼约定的家人互动时。",
+      "prompt": "不新增交接流程、不引导演哭；以现场实际安排为准。",
+      "camera": "侧方交代新人和家长；重点抓手部、家长表情、另一方等待。",
+      "delivery_check": "父母与新人关系＋手部交接（若有）＋双方反应。",
+      "is_core": true,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A20",
+      "category": "婚礼仪式",
+      "title": "誓言与相互注视",
+      "action_level": "纪实优先",
+      "applicable_when": "仪式双方讲话、听誓言或主持人引导交流时。",
+      "prompt": "不加台词，不提示看镜头，誓言原声必须完整。",
+      "camera": "主机连续守讲话者；辅机拍倾听者及同框，避开主持人动线。",
+      "delivery_check": "双方表情、讲话与倾听关系；连续声音优先。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W486.jpeg",
+        "assets/references/reviewed/W487.jpeg",
+        "assets/references/reviewed/W490.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W486",
+          "reason": "广角交代仪式双方、宾客与场地关系，作为A20誓言段落的场面机位参考，与双方特写互补；不判断精确仪式时点。"
+        },
+        {
+          "source": "W487",
+          "reason": "讲话者的中近景直接适用于誓言画面，保留捧花和视线方向；与W490倾听者构成互补机位。"
+        },
+        {
+          "source": "W490",
+          "reason": "明确倾听对象与自然表情，和W487讲话者相反方向；作为誓言段反应镜头参考。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A21",
+      "category": "婚礼仪式",
+      "title": "交换戒指",
+      "action_level": "纪实优先",
+      "applicable_when": "确认戒指所在方位与交换顺序，提前就位。",
+      "prompt": "不暂停、不重戴；若仪式有安排，按主持人流程进行。",
+      "camera": "主机拍手部完整动作；辅机留双方表情与全景，不双机同侧挤位。",
+      "delivery_check": "取戒、戴戒过程、戴好后的手和自然反应。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W426.jpeg",
+        "assets/references/reviewed/W480.jpeg",
+        "assets/references/reviewed/R288.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W426",
+          "reason": "A21：戒指与指尖接触、双方手部位置明确，适合戒指佩戴近景；非仪式实拍"
+        },
+        {
+          "source": "W480",
+          "reason": "清晰展示婚戒佩戴动作与侧向手部构图；区别W426钻戒特写，作为不同戒指与角度的参考。"
+        },
+        {
+          "source": "R288",
+          "reason": "采用：戒指与指尖交互明确，补充横向紧凑特写；非仪式实拍"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A22",
+      "category": "婚礼仪式",
+      "title": "仪式结束拥抱与欢庆",
+      "action_level": "纪实优先",
+      "applicable_when": "仪式宣布完成、新人自然拥抱或现场庆祝时。",
+      "prompt": "不要求复刻亲吻或欢呼；如有撒花等环节遵循现场安排。",
+      "camera": "主机守新人；辅机拍家人、朋友和现场反应。",
+      "delivery_check": "完成时刻＋新人反应＋现场氛围；真实动作优先。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W489.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W489",
+          "reason": "同框呈现新人亲密靠近与宾客庆祝反应，适合仪式欢庆机位；不凭单帧推定具体仪式结束时刻。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A23",
+      "category": "婚礼仪式",
+      "title": "抛捧花",
+      "action_level": "纪实优先",
+      "applicable_when": "仅在现场确实安排抛捧花时执行。",
+      "prompt": "由主持人组织，摄影师不要求多抛一次。",
+      "camera": "主机拍抛花者与花的轨迹；辅机守接花人群反应。",
+      "delivery_check": "抛出、飞行、接住或落地、真实反应；注意人群安全。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W498.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W498",
+          "reason": "花束与接花群体同框，清楚呈现抛捧花过程中的接花反应，直接适用于A23。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A31",
+      "category": "环境与场布",
+      "title": "场地布置与空间空镜",
+      "action_level": "纪实优先",
+      "applicable_when": "仪式区、宴会厅、签到台、婚礼静物及重要空间尚未被宾客遮挡时。",
+      "prompt": "无需引导人物；在流程前后寻找空档完成环境记录。",
+      "camera": "空间全景、入口纵深、对称/框景、布置细节和重要静物分层拍摄。",
+      "delivery_check": "场地全景、仪式区、签到/桌面布置、请柬/证件等；不把普通商品广告当婚礼布置。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W924.jpeg",
+        "assets/references/reviewed/W926.jpeg",
+        "assets/references/reviewed/R377.jpeg",
+        "assets/references/reviewed/R391.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W924",
+          "reason": "采用：宴会环境全景，展示人物与布景比例"
+        },
+        {
+          "source": "W926",
+          "reason": "采用：宴会灯光细节及空间氛围插入镜头"
+        },
+        {
+          "source": "R377",
+          "reason": "采用：可迁移到婚礼回忆照片区的空间空镜，参考中轴和纵深，不作真实婚礼案例"
+        },
+        {
+          "source": "R391",
+          "reason": "采用：可参考婚礼场地入口的门洞框景、中轴及明暗层次，不将建筑当作婚礼场地"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A33",
+      "category": "婚礼仪式",
+      "title": "敬茶/奉茶与递杯",
+      "action_level": "纪实优先",
+      "applicable_when": "婚礼流程确有敬茶/奉茶时；普通递杯画面只作手部动作类比。",
+      "prompt": "以实际流程为准，先确认递杯顺序和长辈位置，不重复敬茶。",
+      "camera": "主机交代新人/长辈关系，辅机拍递杯、接杯、双手和长辈反应。",
+      "delivery_check": "正式敬茶需有双方关系与完整交接；普通递杯不得标为婚礼实拍。",
+      "is_core": false,
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
+    },
+    {
+      "id": "A24",
+      "category": "家庭与亲友",
+      "title": "与亲友同框交流",
+      "action_level": "纪实优先",
+      "applicable_when": "宾客到场、宴席间隙、仪式结束后。",
+      "prompt": "你们聊你们的，不用管镜头。不要求所有人配合做动作。",
+      "camera": "用中景拍真实谈话；切发言者、倾听者、长辈与朋友。",
+      "delivery_check": "关系清晰的群体镜头＋人物反应；不影响就餐。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W577.jpeg",
+        "assets/references/reviewed/W719.jpeg",
+        "assets/references/reviewed/W896.jpeg",
+        "assets/references/reviewed/W042.jpeg",
+        "assets/references/reviewed/R339.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W577",
+          "reason": "三人共同观看手机的中景站位关系清晰，可供新人和亲友同框交流参考；广告画面非实拍婚礼"
+        },
+        {
+          "source": "W719",
+          "reason": "采用：补充A24亲友同框交流，呈现新人被亲友围绕拍摄的社交场景及前景手机构图；与现有三人共看手机不同。"
+        },
+        {
+          "source": "W896",
+          "reason": "采用：双人餐桌交流的空间全景；原图低清仅作构图参考"
+        },
+        {
+          "source": "W042",
+          "reason": "采用：亲友靠近交流的双人关系和低角度环境光"
+        },
+        {
+          "source": "R339",
+          "reason": "采用：宴会交流的群体空间、前后景层次及侧向全景，作为调度类比"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A25",
+      "category": "宴会与庆祝",
+      "title": "交换礼物或赠花",
+      "action_level": "条件选拍",
+      "applicable_when": "确有礼物、信件或花束准备时，可安排在安静间隙。",
+      "prompt": "把你准备的东西交给对方，拆开看看就行。",
+      "camera": "先拍交付关系，再拍物品和收到礼物时的反应。",
+      "delivery_check": "交接、打开、反应；没有礼物不临时制造惊喜。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W377.jpeg",
+        "assets/references/reviewed/W705.jpeg",
+        "assets/references/reviewed/W709.jpeg",
+        "assets/references/reviewed/W737.png",
+        "assets/references/reviewed/W777.jpeg",
+        "assets/references/reviewed/W792.png"
+      ],
+      "image_notes": [
+        {
+          "source": "W377",
+          "reason": "A25：红包在双手交接中心，可参考婚礼赠礼手部细节；非婚礼实拍"
+        },
+        {
+          "source": "W705",
+          "reason": "采用：补充A25礼物交接的双人中景，明确呈现递出与接取关系；与现有W377红包手部近景不同。"
+        },
+        {
+          "source": "W709",
+          "reason": "采用：补充A25礼盒交接的过肩构图，前景接收者与递礼者同框；与W705扁平信封的正面中景不同。"
+        },
+        {
+          "source": "W737",
+          "reason": "采用：补充A25礼物交换的双人全景/中远景，明确双方相对站位和交接场景；与W377红包手部、W705室内中景不同。"
+        },
+        {
+          "source": "W777",
+          "reason": "采用：补充A25赠花的手部交接特写；与W770单枝玫瑰的双人表情中景互补，花束交接动作明确。"
+        },
+        {
+          "source": "W792",
+          "reason": "采用：利用前景遮挡和双方递接关系表现赠花"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A26",
+      "category": "宴会与庆祝",
+      "title": "照片展示与回忆",
+      "action_level": "条件选拍",
+      "applicable_when": "新人自备照片、相册、拍立得或婚礼影像投影时。",
+      "prompt": "挑一张你们喜欢的照片或影像，一起看看；不用表演感动。",
+      "camera": "从侧面拍双人，补照片或相机屏幕、手与笑容。",
+      "delivery_check": "实际照片与真实反应；不要求回忆特定故事或表演感动。",
+      "is_core": true,
+      "images": [
+        "assets/references/reviewed/W473.jpeg",
+        "assets/references/reviewed/W510.jpeg",
+        "assets/references/reviewed/W945.jpeg",
+        "assets/references/reviewed/W1027.png",
+        "assets/references/reviewed/R353.jpeg",
+        "assets/references/reviewed/U16e33b218d9a23c5fda2593e.jpeg",
+        "assets/references/reviewed/W008.png"
+      ],
+      "image_notes": [
+        {
+          "source": "W473",
+          "reason": "清楚表现照片回看与记忆影像的屏幕拍法；仅作为A26照片回忆的物件细节参考，不推断二人同时观看。"
+        },
+        {
+          "source": "W510",
+          "reason": "共同展示或搬挂照片的完整动作，可作为婚礼回忆环节的生活化调度参考"
+        },
+        {
+          "source": "W945",
+          "reason": "采用：纪念照片展示和情侣合影式互动"
+        },
+        {
+          "source": "W1027",
+          "reason": "采用：回忆影像与人物同框的环境全景"
+        },
+        {
+          "source": "R353",
+          "reason": "采用：可参考家庭照片及成长回忆的平铺构图和光影层次"
+        },
+        {
+          "source": "U16e33b218d9a23c5fda2593e",
+          "reason": "采用（影视/广告调度类比）：父母与新人回看旧照片的手部与道具关系，可配回忆段落。"
+        },
+        {
+          "source": "W008",
+          "reason": "用户批量恢复至 照片展示与回忆"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A27",
+      "category": "家庭与亲友",
+      "title": "亲友合影",
+      "action_level": "纪实优先",
+      "applicable_when": "亲友到齐、合影流程或自然集体自拍时。",
+      "prompt": "先确认所有人到位，再按现场安排拍一张；不反复集合。",
+      "camera": "先拍完整群像，再补拍摄者、被拍者和合影后的自然反应。",
+      "delivery_check": "合影全景、人物站位和拍摄过程；不挡宾客动线。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/U108d7f93ba9074427f15e945.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "U108d7f93ba9074427f15e945",
+          "reason": "采用（影视/广告调度类比）：现有亲友合影卡为空；明确多人站位、靠拢与自拍动作。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A35",
+      "category": "宴会与庆祝",
+      "title": "夜间庆祝与光影互动",
+      "action_level": "条件选拍",
+      "applicable_when": "婚宴尾声、户外派对、灯光秀或夜间补拍，有安全可控光源及场地。",
+      "prompt": "自然并肩、相视、举灯、围聚、回头或欢呼；优先LED安全光效，不安排持明火奔跑或贴近火花。",
+      "camera": "环境全景、双人及群体中景、逆光剪影、表情近景和手部光效。",
+      "delivery_check": "人物关系、光影层次、不同景别及安全性。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W954.jpeg",
+        "assets/references/reviewed/W956.jpeg",
+        "assets/references/reviewed/W957.jpeg",
+        "assets/references/reviewed/W967.jpeg",
+        "assets/references/reviewed/W973.jpeg",
+        "assets/references/reviewed/W975.jpeg",
+        "assets/references/reviewed/W978.jpeg",
+        "assets/references/reviewed/W994.jpeg",
+        "assets/references/reviewed/W1000.jpeg",
+        "assets/references/reviewed/W014.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W954",
+          "reason": "采用：双人亲密互动与光点前景，适合夜间补拍"
+        },
+        {
+          "source": "W956",
+          "reason": "采用：多人共同举手的局部庆祝构图"
+        },
+        {
+          "source": "W957",
+          "reason": "采用：夜间群体背影和大面积天空留白"
+        },
+        {
+          "source": "W967",
+          "reason": "采用：夜间光斑前景与表情近景"
+        },
+        {
+          "source": "W973",
+          "reason": "采用：群体围圈的向心构图，使用安全LED光源模拟"
+        },
+        {
+          "source": "W975",
+          "reason": "采用：群体庆祝中人物表情和前后景关系"
+        },
+        {
+          "source": "W978",
+          "reason": "采用：夜间庆祝的大环境远景及人物尺度"
+        },
+        {
+          "source": "W994",
+          "reason": "采用：双人剪影与海面反射的大环境构图"
+        },
+        {
+          "source": "W1000",
+          "reason": "采用：长辈参与夜间庆祝的单人反应近景"
+        },
+        {
+          "source": "W014",
+          "reason": "采用：近距离光源与人物虚实关系，采用安全LED道具"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    }
+  ],
+  "reviewed_release": {
+    "images": 144,
+    "core_cards": 26,
+    "additional_cards": 9
+  },
+  "reference_categories": [
+    "环境与场布",
+    "晨间准备",
+    "单人肖像",
+    "新人双人互动",
+    "家庭与亲友",
+    "接亲与转场",
+    "婚礼仪式",
+    "宴会与庆祝"
+  ],
+  "flow_layout": {
+    "mode": "original-groups",
+    "groups": [
+      {
+        "id": "G-L-groom-1",
+        "title": "小区空镜",
+        "stage_id": "L-groom-P1"
+      },
+      {
+        "id": "G-L-groom-2",
+        "title": "主家房子空镜",
+        "stage_id": "L-groom-P1"
+      },
+      {
+        "id": "G-L-groom-3",
+        "title": "屋里空镜",
+        "stage_id": "L-groom-P1"
+      },
+      {
+        "id": "G-L-groom-4",
+        "title": "细节空镜",
+        "stage_id": "L-groom-P1"
+      },
+      {
+        "id": "G-L-groom-5",
+        "title": "新郎 化妆",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-6",
+        "title": "穿衣",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-7",
+        "title": "新郎酷炫造型镜头",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-8",
+        "title": "新郎变装（转场镜头）",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-9",
+        "title": "新郎情感镜头",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-10",
+        "title": "伴郎",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-11",
+        "title": "新郎父母",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-12",
+        "title": "新郎亲友",
+        "stage_id": "L-groom-P2"
+      },
+      {
+        "id": "G-L-groom-13",
+        "title": "出发仪式",
+        "stage_id": "L-groom-P3"
+      },
+      {
+        "id": "G-L-groom-14",
+        "title": "上车镜头",
+        "stage_id": "L-groom-P3"
+      },
+      {
+        "id": "G-L-groom-15",
+        "title": "车内镜头",
+        "stage_id": "L-groom-P3"
+      },
+      {
+        "id": "G-L-groom-16",
+        "title": "车队镜头",
+        "stage_id": "L-groom-P3"
+      },
+      {
+        "id": "G-L-groom-17",
+        "title": "挤门镜头",
+        "stage_id": "L-groom-P4"
+      },
+      {
+        "id": "G-L-groom-18",
+        "title": "新郎伴郎挤门进门热闹的镜头",
+        "stage_id": "L-groom-P4"
+      },
+      {
+        "id": "G-L-groom-19",
+        "title": "游戏镜头",
+        "stage_id": "L-groom-P4"
+      },
+      {
+        "id": "G-L-groom-20",
+        "title": "献花、亲吻",
+        "stage_id": "L-groom-P4"
+      },
+      {
+        "id": "G-L-groom-21",
+        "title": "女方家接亲仪式",
+        "stage_id": "L-groom-P4"
+      },
+      {
+        "id": "G-L-groom-22",
+        "title": "女方出发仪式",
+        "stage_id": "L-groom-P4"
+      },
+      {
+        "id": "G-L-groom-23",
+        "title": "车队镜头（返程）",
+        "stage_id": "L-groom-P5"
+      },
+      {
+        "id": "G-L-groom-24",
+        "title": "车内镜头（返程）",
+        "stage_id": "L-groom-P5"
+      },
+      {
+        "id": "G-L-groom-25",
+        "title": "男方家挤门镜头",
+        "stage_id": "L-groom-P5"
+      },
+      {
+        "id": "G-L-groom-26",
+        "title": "男方家接亲仪式",
+        "stage_id": "L-groom-P5"
+      },
+      {
+        "id": "G-L-groom-27",
+        "title": "男方家唯美镜头",
+        "stage_id": "L-groom-P5"
+      },
+      {
+        "id": "G-L-groom-28",
+        "title": "有无 first look",
+        "stage_id": "L-groom-P5"
+      },
+      {
+        "id": "G-L-groom-29",
+        "title": "去酒店车队",
+        "stage_id": "L-groom-P6"
+      },
+      {
+        "id": "G-L-groom-30",
+        "title": "酒店下车、入门镜头",
+        "stage_id": "L-groom-P6"
+      },
+      {
+        "id": "G-L-groom-31",
+        "title": "酒店的空镜",
+        "stage_id": "L-groom-P6"
+      },
+      {
+        "id": "G-L-groom-32",
+        "title": "酒店场布空镜",
+        "stage_id": "L-groom-P6"
+      },
+      {
+        "id": "G-L-groom-33",
+        "title": "酒店典礼",
+        "stage_id": "L-groom-P6"
+      },
+      {
+        "id": "G-L-groom-34",
+        "title": "大合影",
+        "stage_id": "L-groom-P6"
+      },
+      {
+        "id": "G-L-bride-1",
+        "title": "小区空镜",
+        "stage_id": "L-bride-Q1"
+      },
+      {
+        "id": "G-L-bride-2",
+        "title": "主家房子布置空镜",
+        "stage_id": "L-bride-Q1"
+      },
+      {
+        "id": "G-L-bride-3",
+        "title": "屋里布置空镜",
+        "stage_id": "L-bride-Q1"
+      },
+      {
+        "id": "G-L-bride-4",
+        "title": "细节空镜",
+        "stage_id": "L-bride-Q1"
+      },
+      {
+        "id": "G-L-bride-5",
+        "title": "化妆",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-6",
+        "title": "新娘晨袍单人摆拍",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-7",
+        "title": "屋里布景场景摆拍",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-8",
+        "title": "新娘伴娘晨袍摆拍",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-9",
+        "title": "新娘变装（转场镜头）",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-10",
+        "title": "秀禾服换妆造",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-11",
+        "title": "秀禾服单人摆拍",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-12",
+        "title": "新娘伴娘秀禾服摆拍",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-13",
+        "title": "新娘情感镜头",
+        "stage_id": "L-bride-Q2"
+      },
+      {
+        "id": "G-L-bride-14",
+        "title": "伴娘",
+        "stage_id": "L-bride-Q3"
+      },
+      {
+        "id": "G-L-bride-15",
+        "title": "新娘父母",
+        "stage_id": "L-bride-Q3"
+      },
+      {
+        "id": "G-L-bride-16",
+        "title": "新娘父母与新娘互动",
+        "stage_id": "L-bride-Q3"
+      },
+      {
+        "id": "G-L-bride-17",
+        "title": "新娘亲友",
+        "stage_id": "L-bride-Q3"
+      },
+      {
+        "id": "G-L-bride-18",
+        "title": "挤门镜头",
+        "stage_id": "L-bride-Q4"
+      },
+      {
+        "id": "G-L-bride-19",
+        "title": "游戏镜头",
+        "stage_id": "L-bride-Q4"
+      },
+      {
+        "id": "G-L-bride-20",
+        "title": "献花、亲吻",
+        "stage_id": "L-bride-Q4"
+      },
+      {
+        "id": "G-L-bride-21",
+        "title": "女方家改口仪式",
+        "stage_id": "L-bride-Q4"
+      },
+      {
+        "id": "G-L-bride-22",
+        "title": "女方出发仪式",
+        "stage_id": "L-bride-Q4"
+      },
+      {
+        "id": "G-L-bride-23",
+        "title": "有无 first look",
+        "stage_id": "L-bride-Q4"
+      },
+      {
+        "id": "G-L-bride-24",
+        "title": "酒店的空镜",
+        "stage_id": "L-bride-Q5"
+      },
+      {
+        "id": "G-L-bride-25",
+        "title": "酒店场布空镜",
+        "stage_id": "L-bride-Q5"
+      },
+      {
+        "id": "G-L-bride-26",
+        "title": "酒店典礼",
+        "stage_id": "L-bride-Q5"
+      },
+      {
+        "id": "G-L-bride-27",
+        "title": "大合影",
+        "stage_id": "L-bride-Q5"
+      }
+    ]
+  },
+  "reference_review": {
+    "source_document": "人生成长_副本.docx",
+    "reviewed_references": 940,
+    "unique_new_images": 411,
+    "adopted": 10,
+    "excluded": 401,
+    "historical_duplicate": 528,
+    "internal_duplicate": 1,
+    "previous_retained": 140,
+    "previous_removed": 176,
+    "images": 150,
+    "audit": "reviews/supplemental/life-growth-complete-review.json"
+  }
+};

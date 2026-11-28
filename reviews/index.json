@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "source_counts": {
+    "W": 1027,
+    "R": 455
+  },
+  "source_files": {
+    "W": "婚礼.docx",
+    "R": "常规调度_副本2.docx"
+  },
+  "files": [
+    "reviews/R0001-0100.json",
+    "reviews/R0101-0200.json",
+    "reviews/R0201-0300.json",
+    "reviews/R0301-0400.json",
+    "reviews/R0401-0455.json",
+    "reviews/W0001-0100.json",
+    "reviews/W0101-0200.json",
+    "reviews/W0201-0300.json",
+    "reviews/W0301-0400.json",
+    "reviews/W0401-0500.json",
+    "reviews/W0501-0600.json",
+    "reviews/W0601-0700.json",
+    "reviews/W0701-0800.json",
+    "reviews/W0801-0900.json",
+    "reviews/W0901-1000.json",
+    "reviews/W1001-1027.json",
+    "reviews/uploads.json"
+  ],
+  "counts": {
+    "reviewed": 1482,
+    "approved": 137,
+    "excluded": 1345,
+    "pending": 0,
+    "unreviewed": 0,
+    "user_uploads": 10
+  },
+  "canonical": "raynacocobobobo-arch/enwan:main",
+  "migrated_at": "2026-11-24",
+  "note": "全部1482条审查完成，发布清单318张，待上传0张。",
+  "supplemental_reviews": [
+    {
+      "file": "reviews/supplemental/life-growth-complete-review.json",
+      "source_document": "人生成长_副本.docx",
+      "counts": {
+        "historical_duplicate": 528,
+        "internal_duplicate": 1,
+        "excluded": 401,
+        "approved": 10,
+        "pending": 0,
+        "unreviewed": 0,
+        "previous_displayed": 316,
+        "previous_retained": 140,
+        "previous_removed": 176,
+        "final_displayed": 150
+      }
+    }
+  ]
+}
