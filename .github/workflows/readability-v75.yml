@@ -1,20 +1,33 @@
-name: ENWAN V7.5 readability QA
+name: ENWAN directory real save regression
 on:
   push:
     branches: ['qa/readability-v75']
 permissions:
-  contents: read
+  contents: write
 jobs:
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
+    env:
+      GH_TEST_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+      TEST_BRANCH: qa/directory-write-${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
-      - name: Syntax and browser test
+      - name: Verify real directory save on isolated branch
         run: |
-          node --check app-v75.js
-          node --check admin-v75.js
+          gh api repos/raynacocobobobo-arch/enwan/git/refs -f ref="refs/heads/$TEST_BRANCH" -f sha="$(git rev-parse HEAD)"
+          python3 - <<'PY'
+          import pathlib,os
+          p=pathlib.Path('github-direct-v73.js')
+          s=p.read_text()
+          assert 'BRANCH="main"' in s
+          p.write_text(s.replace('BRANCH="main"', 'BRANCH="'+os.environ['TEST_BRANCH']+'"'))
+          PY
           npm install --no-save --package-lock=false playwright
-          npx playwright install --with-deps chromium
-          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/enwan-qa-server.log 2>&1 &
-          node qa-readability.mjs
+          npx playwright install chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/enwan-directory-write.log 2>&1 &
+          node qa-directory-save.mjs
+      - name: Remove isolated branch
+        if: always()
+        run: gh api -X DELETE "repos/raynacocobobobo-arch/enwan/git/refs/heads/$TEST_BRANCH" || true
