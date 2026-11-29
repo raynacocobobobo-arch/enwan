@@ -1,4 +1,4 @@
-name: ENWAN V7.5 readability QA
+name: ENWAN directory manager regression
 on:
   push:
     branches: ['qa/readability-v75']
@@ -7,14 +7,16 @@ permissions:
 jobs:
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - name: Syntax and browser test
+      - name: Validate directory editor and browser interactions
         run: |
-          node --check app-v75.js
           node --check admin-v75.js
+          node --check directory-manager.js
+          node --check reference-directory.js
+          node --check github-direct-v73.js
           npm install --no-save --package-lock=false playwright
-          npx playwright install --with-deps chromium
-          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/enwan-qa-server.log 2>&1 &
-          node qa-readability.mjs
+          npx playwright install chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/enwan-directory.log 2>&1 &
+          node qa-directory-manager.mjs
