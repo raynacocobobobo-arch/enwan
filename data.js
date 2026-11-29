@@ -4748,20 +4748,6 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A32",
-      "category": "新人双人互动",
-      "title": "双人骑行与户外道具互动",
-      "action_level": "条件选拍",
-      "applicable_when": "新人喜欢骑行，场地允许且有安全保护时。",
-      "prompt": "按平时速度同行，不要求竞速、急转或危险动作。",
-      "camera": "先拍环境与双人关系，再拍并行、前后跟随和手脚细节。",
-      "delivery_check": "骑行关系、环境和停下后的互动；安全优先。",
-      "is_core": false,
-      "images": [],
-      "image_notes": [],
-      "reference_note": ""
-    },
-    {
       "id": "A34",
       "category": "单人肖像",
       "title": "单人自然肖像与情绪",
@@ -7185,7 +7171,7 @@ window.ENWAN_DATA = {
   "reviewed_release": {
     "images": 444,
     "core_cards": 24,
-    "additional_cards": 42
+    "additional_cards": 41
   },
   "reference_categories": [
     "环境与场布",
@@ -8021,7 +8007,6 @@ window.ENWAN_DATA = {
                 "A16",
                 "A17",
                 "A28",
-                "A32",
                 "A62",
                 "A58"
               ]
