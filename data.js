@@ -6798,16 +6798,9 @@ window.ENWAN_DATA = {
       "camera": "俯拍、侧面近景、微距，记录动作起止。",
       "delivery_check": "动作明确、材料质感及完成状态。",
       "is_core": false,
-      "images": [
-        "assets/references/reviewed/R425.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "R425",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具同构图"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
     },
     {
       "id": "A66",
@@ -7069,7 +7062,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 444,
+    "images": 443,
     "core_cards": 17,
     "additional_cards": 39
   },

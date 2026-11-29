@@ -825,17 +825,6 @@
     "git_blob": "0723a57cf6f7fb2174861fb4966cf1c88e9857b4"
   },
   {
-    "source_key": "R425",
-    "sha256": "140833f6c18265825e183d241ba18353b2e39d7ab3f4c2bc6b58a8bad51eaf5b",
-    "file_size": 261381,
-    "assigned_card_id": "A65",
-    "visual_description": "木雕工具同构图",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具同构图",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R425.jpeg",
-    "git_blob": "63286f21fe7219cd60b32381220f1053f448ebd3"
-  },
-  {
     "source_key": "R428",
     "sha256": "9f45dda6bdd746a3d24b2acb65715061fd087cecbbb380fe4e9a2fa6bd4e6192",
     "file_size": 272071,
