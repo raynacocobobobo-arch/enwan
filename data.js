@@ -6817,9 +6817,7 @@ window.ENWAN_DATA = {
       "is_core": false,
       "images": [
         "assets/references/reviewed/R383.jpeg",
-        "assets/references/reviewed/R384.jpeg",
-        "assets/references/reviewed/R389.jpeg",
-        "assets/references/reviewed/R390.jpeg"
+        "assets/references/reviewed/R384.jpeg"
       ],
       "image_notes": [
         {
@@ -6829,14 +6827,6 @@ window.ENWAN_DATA = {
         {
           "source": "R384",
           "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。楼阁与红灯笼相邻帧"
-        },
-        {
-          "source": "R389",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。玻璃建筑仰视"
-        },
-        {
-          "source": "R390",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。两座玻璃建筑仰视"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -7215,7 +7205,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 450,
+    "images": 448,
     "core_cards": 24,
     "additional_cards": 42
   },

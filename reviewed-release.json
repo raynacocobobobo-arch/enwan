@@ -638,28 +638,6 @@
     "git_blob": "0cb3d662492792235e90ebc6541b0d653cf9e5bb"
   },
   {
-    "source_key": "R389",
-    "sha256": "3c59b5f5fe0ec3e17d08db7e5dca9118ebba306f2b166e262503d36360c6c89d",
-    "file_size": 257655,
-    "assigned_card_id": "A63",
-    "visual_description": "玻璃建筑仰视",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。玻璃建筑仰视",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R389.jpeg",
-    "git_blob": "d2fde346aaf684b5a5d3215e1c9921198552d3fe"
-  },
-  {
-    "source_key": "R390",
-    "sha256": "ed9ba73612d1f1618bf22d5ff365fd70faa2f4a2244d3ad5abf8d9d489ae172e",
-    "file_size": 332765,
-    "assigned_card_id": "A63",
-    "visual_description": "两座玻璃建筑仰视",
-    "match_reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。两座玻璃建筑仰视",
-    "match_type": "none",
-    "path": "assets/references/reviewed/R390.jpeg",
-    "git_blob": "3dbed61b850255ff40c7baed8dcefb6484ef1d1a"
-  },
-  {
     "source_key": "R391",
     "sha256": "3a8a25d0eea54df5e9dc2b496e29586ad9a005b2c094562c39fc7983d6d48b1e",
     "file_size": 148553,
