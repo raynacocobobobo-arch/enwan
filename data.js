@@ -1,5 +1,5 @@
 window.ENWAN_DATA = {
-  "version": "7.17",
+  "version": "7.19",
   "stages": [
     {
       "id": "S1",
@@ -3944,73 +3944,6 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A30",
-      "category": "晨间准备",
-      "title": "妆造与服饰细节",
-      "action_level": "纪实优先",
-      "applicable_when": "化妆、盘发、佩戴饰物、整理头纱/领带等准备过程。",
-      "prompt": "先记录化妆师和家人实际操作，不要求重复补妆。",
-      "camera": "手部、饰物、发型、面部细节与人物整体；避免只拍孤立商品。",
-      "delivery_check": "妆发、饰物、衣料和调整动作；注意不拍隐私部位。",
-      "is_core": false,
-      "images": [
-        "assets/references/reviewed/W481.jpeg",
-        "assets/references/reviewed/U40c9a8da502b501ff1d2929e.jpeg",
-        "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W481",
-          "reason": "可直接参考新郎整理西装的服饰准备动作，背面中轴机位与家人整理区分。"
-        },
-        {
-          "source": "U40c9a8da502b501ff1d2929e",
-          "reason": "采用（影视/广告调度类比）：新郎系领带的手部近景，动作清晰。"
-        },
-        {
-          "source": "U437cfd52ad4d8d24424b0dc9",
-          "reason": "采用（影视/广告调度类比）：新郎镜前整理仪容，正面反射机位明确。"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A05",
-      "category": "接亲与转场",
-      "title": "新人相见与迎接",
-      "action_level": "纪实优先",
-      "applicable_when": "接亲初见、First Look、迎接到达或重逢时。",
-      "prompt": "你们见面后按平时的方式打招呼就好。不要求背对、回头或惊讶。",
-      "camera": "先保留距离与相见的空间；双机分拍两人的第一眼。",
-      "delivery_check": "初见双方反应＋走近；只有真实初见才称首次相见。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W768.jpeg",
-        "assets/references/reviewed/W052.jpeg",
-        "assets/references/reviewed/W061.jpeg",
-        "assets/references/reviewed/W064.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W768",
-          "reason": "采用：补充A05门口迎接/到达的双人构图，前景背影、门框和迎接者反应同时入镜；A05此前无图片参考。"
-        },
-        {
-          "source": "W052",
-          "reason": "采用：相见迎接的越肩机位及张臂反应"
-        },
-        {
-          "source": "W061",
-          "reason": "采用：相见反应的干净正面单人机位"
-        },
-        {
-          "source": "W064",
-          "reason": "采用：相见的反向越肩中景，与W061互补"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
       "id": "A06",
       "category": "接亲与转场",
       "title": "接亲游戏与朋友反应",
@@ -4049,11 +3982,11 @@ window.ENWAN_DATA = {
     {
       "id": "A08",
       "category": "接亲与转场",
-      "title": "婚车内牵手与依偎",
+      "title": "婚车内新人状态与互动",
       "action_level": "纪实优先",
       "applicable_when": "车内静止等待或安全行驶时，新人自然交谈。",
-      "prompt": "你们休息一下，不用看镜头。不在行驶时安排动作。",
-      "camera": "固定安全位置拍双人中景、手和靠肩；不得影响驾驶或安全带。",
+      "prompt": "记录真实乘车者、窗外风景及自然互动，仅新人同车时拍牵手依偎。",
+      "camera": "固定安全位置拍人物中景、手部和车窗外景。",
       "delivery_check": "车内环境＋牵手＋靠肩或交流。",
       "is_core": true,
       "images": [
@@ -4098,20 +4031,49 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A09",
+      "id": "A10",
       "category": "新人双人互动",
-      "title": "并肩散步",
+      "title": "牵手、行走与转身",
       "action_level": "轻引导",
-      "applicable_when": "转场或仪式前后，找平整安全且不拥挤的短路段。",
-      "prompt": "你们牵着手，慢慢往前走，边走边聊。",
-      "camera": "侧跟拍全身；前方安全定点拍迎面；后方拍背影。",
-      "delivery_check": "一个来回以内；全景、中景、背影、牵手细节。",
+      "applicable_when": "散步起步前、等候时或由一方牵另一方离开。",
+      "prompt": "按现场安排轻引导牵手、并肩走、自然转身，不强制跳舞。",
+      "camera": "全身侧跟、迎面及背面定点，补手部和步伐。",
+      "delivery_check": "伸手、接触、握住、自然走开；一次即可。",
       "is_core": true,
       "images": [
         "assets/references/reviewed/W613.jpeg",
         "assets/references/reviewed/W617.jpeg",
         "assets/references/reviewed/W809.jpeg",
-        "assets/references/reviewed/W035.jpeg"
+        "assets/references/reviewed/W035.jpeg",
+        "assets/references/reviewed/W551.jpeg",
+        "assets/references/reviewed/W615.jpeg",
+        "assets/references/reviewed/W025.jpeg",
+        "assets/references/reviewed/W406.jpeg",
+        "assets/references/reviewed/W440.jpeg",
+        "assets/references/reviewed/W441.jpeg",
+        "assets/references/reviewed/W503.jpeg",
+        "assets/references/reviewed/W606.jpeg",
+        "assets/references/reviewed/W607.jpeg",
+        "assets/references/reviewed/W608.jpeg",
+        "assets/references/reviewed/W611.jpeg",
+        "assets/references/reviewed/W612.jpeg",
+        "assets/references/reviewed/W657.jpeg",
+        "assets/references/reviewed/W933.jpeg",
+        "assets/references/reviewed/W934.jpeg",
+        "assets/references/reviewed/W392.jpeg",
+        "assets/references/reviewed/W678.jpeg",
+        "assets/references/reviewed/W681.jpeg",
+        "assets/references/reviewed/W927.jpeg",
+        "assets/references/reviewed/W928.jpeg",
+        "assets/references/reviewed/W929.jpeg",
+        "assets/references/reviewed/W029.jpeg",
+        "assets/references/reviewed/W679.jpeg",
+        "assets/references/reviewed/W682.jpeg",
+        "assets/references/reviewed/W925.jpeg",
+        "assets/references/reviewed/W931.jpeg",
+        "assets/references/reviewed/W932.jpeg",
+        "assets/references/reviewed/W935.jpeg",
+        "assets/references/reviewed/W523.jpeg"
       ],
       "image_notes": [
         {
@@ -4129,38 +4091,7 @@ window.ENWAN_DATA = {
         {
           "source": "W035",
           "reason": "采用：并肩转场的俏皮姿势与宽阔建筑环境"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A10",
-      "category": "新人双人互动",
-      "title": "伸手与牵手",
-      "action_level": "轻引导",
-      "applicable_when": "散步起步前、等候时或由一方牵另一方离开。",
-      "prompt": "把手伸给对方，牵上就继续走。",
-      "camera": "手部近景跟随动作；侧面或后方带出身体关系。",
-      "delivery_check": "伸手、接触、握住、自然走开；一次即可。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W551.jpeg",
-        "assets/references/reviewed/W615.jpeg",
-        "assets/references/reviewed/W025.jpeg",
-        "assets/references/reviewed/W406.jpeg",
-        "assets/references/reviewed/W440.jpeg",
-        "assets/references/reviewed/W441.jpeg",
-        "assets/references/reviewed/W503.jpeg",
-        "assets/references/reviewed/W606.jpeg",
-        "assets/references/reviewed/W607.jpeg",
-        "assets/references/reviewed/W608.jpeg",
-        "assets/references/reviewed/W611.jpeg",
-        "assets/references/reviewed/W612.jpeg",
-        "assets/references/reviewed/W657.jpeg",
-        "assets/references/reviewed/W933.jpeg",
-        "assets/references/reviewed/W934.jpeg"
-      ],
-      "image_notes": [
+        },
         {
           "source": "W551",
           "reason": "紧扣手部完成态且背景保留情绪，补充W538伸手前的细节"
@@ -4220,19 +4151,75 @@ window.ENWAN_DATA = {
         {
           "source": "W934",
           "reason": "用户保留图恢复：按现有画面描述归入「伸手与牵手」，借鉴拍摄方式，非限定真实婚礼场景。两人手掌交握抬高，女子腕表清晰"
+        },
+        {
+          "source": "W392",
+          "reason": "A17：牵手举过头顶的转身动作明确、两人站位完整；非婚礼实拍"
+        },
+        {
+          "source": "W678",
+          "reason": "完整双人转身关系，补充暖逆光慢舞氛围机位"
+        },
+        {
+          "source": "W681",
+          "reason": "补充双人慢舞脚步与机位细节，与W680上半身镜头互补；仅作为完整舞蹈动作卡的细节，不要求特定步法。"
+        },
+        {
+          "source": "W927",
+          "reason": "采用：宴会灯光下双人转身的近机位，保留举臂关系。"
+        },
+        {
+          "source": "W928",
+          "reason": "采用：与W927动作近景互补的空间远景，参考舞池人物位置及前景层次，画面偏软，不作动作细节教学。"
+        },
+        {
+          "source": "W929",
+          "reason": "采用：转身起始阶段，女子正侧面及男子背面站位；广告参考。"
+        },
+        {
+          "source": "W029",
+          "reason": "采用：牵手转身或慢舞的双人全身调度"
+        },
+        {
+          "source": "W679",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。亭廊里男子牵女子举手，女子背对镜头，品牌字"
+        },
+        {
+          "source": "W682",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。同一花纹地面，两双鞋并拢站立"
+        },
+        {
+          "source": "W925",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。舞厅内男子背对镜头与女子面对面，背景有装饰"
+        },
+        {
+          "source": "W931",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。户外女子从镜头方向转向背面，男子侧面微笑，双方仍保持高位牵手。"
+        },
+        {
+          "source": "W932",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。女子低头笑着举臂转身的近景，右侧露出男子抬起的手臂。"
+        },
+        {
+          "source": "W935",
+          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。室内长裙女子赤脚站立，脚部局部取景"
+        },
+        {
+          "source": "W523",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。黑色背景中男女鞋尖相抵，女子踮脚，地面有倒影"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A11",
+      "id": "A12",
       "category": "新人双人互动",
-      "title": "站定自然对视",
+      "title": "对视、依偎与拥抱",
       "action_level": "轻引导",
-      "applicable_when": "有安静背景、柔和光线且两人可短暂停留。",
-      "prompt": "看着对方，随便说一句今天想说的话。",
-      "camera": "从两侧拍过肩；双人中景保留距离；避免要求固定笑容。",
-      "delivery_check": "两方各一反应＋同框＋自然笑或沉默；不要求一定笑。",
+      "applicable_when": "初见、等待或仪式结束后，且新人愿意。",
+      "prompt": "按新人平时方式自然对视、靠近、依偎或拥抱，不强迫重复。",
+      "camera": "双人中景、过肩反打、侧脸、手部和肩部关系。",
+      "delivery_check": "靠近＋拥抱＋双方反应；不要求奔跑扑抱或亲吻。",
       "is_core": true,
       "images": [
         "assets/references/reviewed/W356.jpeg",
@@ -4249,7 +4236,37 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W063.jpeg",
         "assets/references/reviewed/W066.png",
         "assets/references/reviewed/W524.jpeg",
-        "assets/references/reviewed/W525.jpeg"
+        "assets/references/reviewed/W525.jpeg",
+        "assets/references/reviewed/W517.jpeg",
+        "assets/references/reviewed/W549.jpeg",
+        "assets/references/reviewed/W937.jpeg",
+        "assets/references/reviewed/W938.jpeg",
+        "assets/references/reviewed/W176.png",
+        "assets/references/reviewed/W056.jpeg",
+        "assets/references/reviewed/W169.jpeg",
+        "assets/references/reviewed/W171.jpeg",
+        "assets/references/reviewed/W170.jpeg",
+        "assets/references/reviewed/W405.jpeg",
+        "assets/references/reviewed/W407.jpeg",
+        "assets/references/reviewed/W408.jpeg",
+        "assets/references/reviewed/W409.jpeg",
+        "assets/references/reviewed/W427.jpeg",
+        "assets/references/reviewed/W515.jpeg",
+        "assets/references/reviewed/W516.jpeg",
+        "assets/references/reviewed/W518.jpeg",
+        "assets/references/reviewed/W936.jpeg",
+        "assets/references/reviewed/W240.jpeg",
+        "assets/references/reviewed/W265.jpeg",
+        "assets/references/reviewed/W521.jpeg",
+        "assets/references/reviewed/W546.jpeg",
+        "assets/references/reviewed/W674.jpeg",
+        "assets/references/reviewed/W263.jpeg",
+        "assets/references/reviewed/W264.jpeg",
+        "assets/references/reviewed/W522.jpeg",
+        "assets/references/reviewed/W805.jpeg",
+        "assets/references/reviewed/W009.jpeg",
+        "assets/references/reviewed/W043.jpeg",
+        "assets/references/reviewed/W044.jpeg"
       ],
       "image_notes": [
         {
@@ -4311,41 +4328,7 @@ window.ENWAN_DATA = {
         {
           "source": "W525",
           "reason": "用户保留图恢复：按现有画面描述归入「站定自然对视」，借鉴拍摄方式，非限定真实婚礼场景。女子从男子肩背后看向前方，男士虚化占据大部分画面"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A12",
-      "category": "新人双人互动",
-      "title": "自然拥抱与亲密互动",
-      "action_level": "轻引导",
-      "applicable_when": "初见、等待或仪式结束后，且新人愿意。",
-      "prompt": "抱一下、靠近一点，按你们平时的方式互动；不要求奔跑扑抱、抛举或亲吻。",
-      "camera": "中景交代拥抱；两侧找真实表情；抓手臂和靠肩细节。",
-      "delivery_check": "靠近＋拥抱＋双方反应；不要求奔跑扑抱或亲吻。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W517.jpeg",
-        "assets/references/reviewed/W549.jpeg",
-        "assets/references/reviewed/W937.jpeg",
-        "assets/references/reviewed/W938.jpeg",
-        "assets/references/reviewed/W176.png",
-        "assets/references/reviewed/W056.jpeg",
-        "assets/references/reviewed/W169.jpeg",
-        "assets/references/reviewed/W171.jpeg",
-        "assets/references/reviewed/W170.jpeg",
-        "assets/references/reviewed/W405.jpeg",
-        "assets/references/reviewed/W407.jpeg",
-        "assets/references/reviewed/W408.jpeg",
-        "assets/references/reviewed/W409.jpeg",
-        "assets/references/reviewed/W427.jpeg",
-        "assets/references/reviewed/W515.jpeg",
-        "assets/references/reviewed/W516.jpeg",
-        "assets/references/reviewed/W518.jpeg",
-        "assets/references/reviewed/W936.jpeg"
-      ],
-      "image_notes": [
+        },
         {
           "source": "W517",
           "reason": "明确亲密互动及逆光侧面取景，有可操作的补拍参考价值"
@@ -4417,30 +4400,7 @@ window.ENWAN_DATA = {
         {
           "source": "W936",
           "reason": "用户保留图恢复：按现有画面描述归入「自然拥抱与亲密互动」，借鉴拍摄方式，非限定真实婚礼场景。窗边室内，蓝衣男子用手环住黑衣女子腰背，女子手臂搭肩；画面截去部分头部。"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A13",
-      "category": "新人双人互动",
-      "title": "并肩靠在一起",
-      "action_level": "轻引导",
-      "applicable_when": "休息区、长椅、窗边或可眺望的安全位置。",
-      "prompt": "坐一会儿，靠近一点，看看外面。",
-      "camera": "先拍环境中的两人，后从侧面或背后观察肩部关系。",
-      "delivery_check": "远景＋背影＋靠肩＋放松状态；不要求摆出复杂手势。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W240.jpeg",
-        "assets/references/reviewed/W265.jpeg",
-        "assets/references/reviewed/W521.jpeg",
-        "assets/references/reviewed/W546.jpeg",
-        "assets/references/reviewed/W674.jpeg",
-        "assets/references/reviewed/W263.jpeg",
-        "assets/references/reviewed/W264.jpeg"
-      ],
-      "image_notes": [
+        },
         {
           "source": "W240",
           "reason": "A13并肩靠在一起的站姿类比；非婚礼实拍"
@@ -4468,28 +4428,7 @@ window.ENWAN_DATA = {
         {
           "source": "W264",
           "reason": "用户保留图恢复：按现有画面描述归入「并肩靠在一起」，借鉴拍摄方式，非限定真实婚礼场景。两人肩部靠近，男子抬头、女子微笑"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A14",
-      "category": "新人双人互动",
-      "title": "一方回头看另一方",
-      "action_level": "轻引导",
-      "applicable_when": "散步、到达门口或新人本来在向前走时。",
-      "prompt": "你先走两步，回头看他/她一下。",
-      "camera": "保持安全距离，拍背面转向与回头后的反应；不要求甩头发。",
-      "delivery_check": "一次回头即可；有自然笑更好，不强求。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W522.jpeg",
-        "assets/references/reviewed/W805.jpeg",
-        "assets/references/reviewed/W009.jpeg",
-        "assets/references/reviewed/W043.jpeg",
-        "assets/references/reviewed/W044.jpeg"
-      ],
-      "image_notes": [
+        },
         {
           "source": "W522",
           "reason": "单方转头看向另一方，过肩侧面机位可直接复用，和W521背面依靠不同"
@@ -4516,11 +4455,11 @@ window.ENWAN_DATA = {
     {
       "id": "A15",
       "category": "新人双人互动",
-      "title": "互相拍照与看照片",
+      "title": "新人拍照与自拍互动",
       "action_level": "轻引导",
       "applicable_when": "等待期间有手机或新人自己的相机。",
-      "prompt": "给对方拍张照片，然后一起看看。",
-      "camera": "拍摄影者、被拍者、相机屏幕与看图时的真实反应。",
+      "prompt": "按真实安排互相拍照、自拍或看照片，不规定必须拍。",
+      "camera": "拍摄者、被摄者、双人关系及屏幕细节。",
       "delivery_check": "完成一张真实照片；不要求故意拍丑或演争吵。",
       "is_core": true,
       "images": [
@@ -4533,7 +4472,13 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/W845.jpeg",
         "assets/references/reviewed/W920.jpeg",
         "assets/references/reviewed/W1026.jpeg",
-        "assets/references/reviewed/W431.png"
+        "assets/references/reviewed/W431.png",
+        "assets/references/reviewed/W692.jpeg",
+        "assets/references/reviewed/W844.jpeg",
+        "assets/references/reviewed/W854.jpeg",
+        "assets/references/reviewed/W940.jpeg",
+        "assets/references/reviewed/W1025.jpeg",
+        "assets/references/reviewed/W145.jpeg"
       ],
       "image_notes": [
         {
@@ -4575,29 +4520,7 @@ window.ENWAN_DATA = {
         {
           "source": "W431",
           "reason": "用户保留图恢复：按现有画面描述归入「互相拍照与看照片」，借鉴拍摄方式，非限定真实婚礼场景。男子手持相机微笑"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A16",
-      "category": "新人双人互动",
-      "title": "双人自拍",
-      "action_level": "轻引导",
-      "applicable_when": "休息间隙或有适合自拍的背景。",
-      "prompt": "用你们平时的方式拍一张合照。",
-      "camera": "侧面拍举机及身体靠近；可拍屏幕但避免个人信息。",
-      "delivery_check": "举机＋同框＋拍下或看图；自拍是新人自己的纪念。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W692.jpeg",
-        "assets/references/reviewed/W844.jpeg",
-        "assets/references/reviewed/W854.jpeg",
-        "assets/references/reviewed/W940.jpeg",
-        "assets/references/reviewed/W1025.jpeg",
-        "assets/references/reviewed/W145.jpeg"
-      ],
-      "image_notes": [
+        },
         {
           "source": "W692",
           "reason": "采用：补充A16已有的双人自拍参考，提供手机伸臂、两人贴近和照片墙背景的正面自拍构图；与W331的持花自拍场景不同。"
@@ -4626,94 +4549,13 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A17",
-      "category": "新人双人互动",
-      "title": "牵手慢舞或小转身",
-      "action_level": "轻引导",
-      "applicable_when": "仅限新人喜欢、场地宽敞且衣裙鞋履安全时。",
-      "prompt": "牵着手慢慢晃两下；愿意的话轻轻转半圈。",
-      "camera": "中远景保留双人动作；补手部及微笑；不倒退盲走。",
-      "delivery_check": "一次自然动作，不要求抛举、快速旋转或练习编舞。",
-      "is_core": true,
-      "images": [
-        "assets/references/reviewed/W392.jpeg",
-        "assets/references/reviewed/W678.jpeg",
-        "assets/references/reviewed/W681.jpeg",
-        "assets/references/reviewed/W927.jpeg",
-        "assets/references/reviewed/W928.jpeg",
-        "assets/references/reviewed/W929.jpeg",
-        "assets/references/reviewed/W029.jpeg",
-        "assets/references/reviewed/W679.jpeg",
-        "assets/references/reviewed/W682.jpeg",
-        "assets/references/reviewed/W925.jpeg",
-        "assets/references/reviewed/W931.jpeg",
-        "assets/references/reviewed/W932.jpeg",
-        "assets/references/reviewed/W935.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W392",
-          "reason": "A17：牵手举过头顶的转身动作明确、两人站位完整；非婚礼实拍"
-        },
-        {
-          "source": "W678",
-          "reason": "完整双人转身关系，补充暖逆光慢舞氛围机位"
-        },
-        {
-          "source": "W681",
-          "reason": "补充双人慢舞脚步与机位细节，与W680上半身镜头互补；仅作为完整舞蹈动作卡的细节，不要求特定步法。"
-        },
-        {
-          "source": "W927",
-          "reason": "采用：宴会灯光下双人转身的近机位，保留举臂关系。"
-        },
-        {
-          "source": "W928",
-          "reason": "采用：与W927动作近景互补的空间远景，参考舞池人物位置及前景层次，画面偏软，不作动作细节教学。"
-        },
-        {
-          "source": "W929",
-          "reason": "采用：转身起始阶段，女子正侧面及男子背面站位；广告参考。"
-        },
-        {
-          "source": "W029",
-          "reason": "采用：牵手转身或慢舞的双人全身调度"
-        },
-        {
-          "source": "W679",
-          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。亭廊里男子牵女子举手，女子背对镜头，品牌字"
-        },
-        {
-          "source": "W682",
-          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。同一花纹地面，两双鞋并拢站立"
-        },
-        {
-          "source": "W925",
-          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。舞厅内男子背对镜头与女子面对面，背景有装饰"
-        },
-        {
-          "source": "W931",
-          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。户外女子从镜头方向转向背面，男子侧面微笑，双方仍保持高位牵手。"
-        },
-        {
-          "source": "W932",
-          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。女子低头笑着举臂转身的近景，右侧露出男子抬起的手臂。"
-        },
-        {
-          "source": "W935",
-          "reason": "用户保留图恢复：按现有画面描述归入「牵手慢舞或小转身」，借鉴拍摄方式，非限定真实婚礼场景。室内长裙女子赤脚站立，脚部局部取景"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
       "id": "A28",
       "category": "新人双人互动",
-      "title": "求婚与惊喜",
+      "title": "求婚回忆（仅有安排时）",
       "action_level": "条件选拍",
-      "applicable_when": "婚礼影片确实包含求婚回忆或当天安排了求婚环节时。",
-      "prompt": "按真实安排进行；不为镜头强迫单膝、台词或重复求婚。",
-      "camera": "先交代环境与戒指/花，再拍回应、靠近和拥抱；保护当事人隐私。",
+      "applicable_when": "仅有明确安排时",
+      "prompt": "仅在事先有求婚回忆安排时参考，不属于婚礼固定流程。",
+      "camera": "环境及双人互动，安全优先。",
       "delivery_check": "求婚动作、戒指/花、回应与拥抱；不把普通送花误作求婚。",
       "is_core": false,
       "images": [
@@ -4750,35 +4592,24 @@ window.ENWAN_DATA = {
     {
       "id": "A34",
       "category": "单人肖像",
-      "title": "单人自然肖像与情绪",
+      "title": "单人肖像构图（辅助）",
       "action_level": "选拍",
       "applicable_when": "晨间准备、转场等待、补拍或宴会反应；适用于新人及亲友。",
-      "prompt": "选择侧脸、低头、回眸、坐姿、自然手势或笑容；真实情绪不要求重复表演。",
-      "camera": "环境全景、半身侧面、面部近景与手部细节，利用窗光及前景层次。",
+      "prompt": "借鉴自然站姿、回眸、侧脸及人物尺度，不要求服饰或情节复刻。",
+      "camera": "环境全景、半身侧面及近景。",
       "delivery_check": "主体动作或情绪清楚，景别与构图有区别。",
       "is_core": false,
       "images": [
         "assets/references/reviewed/W007.jpeg",
         "assets/references/reviewed/R129.jpeg",
-        "assets/references/reviewed/R136.jpeg",
         "assets/references/reviewed/R302.jpeg",
         "assets/references/reviewed/R322.jpeg",
-        "assets/references/reviewed/R033.jpeg",
         "assets/references/reviewed/R047.jpeg",
         "assets/references/reviewed/R057.jpeg",
-        "assets/references/reviewed/R126.jpeg",
-        "assets/references/reviewed/R127.jpeg",
-        "assets/references/reviewed/R135.jpeg",
-        "assets/references/reviewed/R168.jpeg",
-        "assets/references/reviewed/R169.jpeg",
         "assets/references/reviewed/R184.jpeg",
-        "assets/references/reviewed/R225.jpeg",
         "assets/references/reviewed/R309.jpeg",
         "assets/references/reviewed/R320.jpeg",
-        "assets/references/reviewed/R321.jpeg",
-        "assets/references/reviewed/R349.jpeg",
-        "assets/references/reviewed/R350.jpeg",
-        "assets/references/reviewed/R351.jpeg"
+        "assets/references/reviewed/R321.jpeg"
       ],
       "image_notes": [
         {
@@ -4790,20 +4621,12 @@ window.ENWAN_DATA = {
           "reason": "采用：窗边自然柔光、手扶帘与侧脸，适合婚房晨间自然单人调度"
         },
         {
-          "source": "R136",
-          "reason": "采用：新郎西装站姿、窗光与竖向建筑线，适合酒店窗边单人肖像"
-        },
-        {
           "source": "R302",
           "reason": "采用：柔和侧逆光及手部自然姿态，补充室内肖像的冷色光线参考"
         },
         {
           "source": "R322",
           "reason": "采用：中心透视、对称构图及逆光人物尺度，适合酒店通廊或仪式空间补拍"
-        },
-        {
-          "source": "R033",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。男子在窗前办公室内站立剪影，品牌字幕"
         },
         {
           "source": "R047",
@@ -4814,32 +4637,8 @@ window.ENWAN_DATA = {
           "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。夕阳逆光女子侧身"
         },
         {
-          "source": "R126",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。绿树与石桥中男子站立远景"
-        },
-        {
-          "source": "R127",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。湖边戴眼镜男子侧脸"
-        },
-        {
-          "source": "R135",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。树下男子扶石栏"
-        },
-        {
-          "source": "R168",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子低头"
-        },
-        {
-          "source": "R169",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子仰头"
-        },
-        {
           "source": "R184",
           "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。树前长辈正面半身"
-        },
-        {
-          "source": "R225",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。仰拍红柱与男子举手"
         },
         {
           "source": "R309",
@@ -4852,18 +4651,6 @@ window.ENWAN_DATA = {
         {
           "source": "R321",
           "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。斜俯拍弧形台阶上人物"
-        },
-        {
-          "source": "R349",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。长衣男子仰视树与屋檐"
-        },
-        {
-          "source": "R350",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性眼部超近景"
-        },
-        {
-          "source": "R351",
-          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性抬眼"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -4990,20 +4777,25 @@ window.ENWAN_DATA = {
     {
       "id": "A22",
       "category": "婚礼仪式",
-      "title": "仪式结束拥抱与欢庆",
+      "title": "典礼结束庆祝与欢呼",
       "action_level": "纪实优先",
       "applicable_when": "仪式宣布完成、新人自然拥抱或现场庆祝时。",
-      "prompt": "不要求复刻亲吻或欢呼；如有撒花等环节遵循现场安排。",
-      "camera": "主机守新人；辅机拍家人、朋友和现场反应。",
+      "prompt": "记录实际拥抱、欢呼、撒花或安全光效，不新增或复演庆祝。",
+      "camera": "主机守新人，辅机拍家人和宾客反应。",
       "delivery_check": "完成时刻＋新人反应＋现场氛围；真实动作优先。",
       "is_core": true,
       "images": [
-        "assets/references/reviewed/W489.jpeg"
+        "assets/references/reviewed/W489.jpeg",
+        "assets/references/reviewed/W485.jpeg"
       ],
       "image_notes": [
         {
           "source": "W489",
           "reason": "同框呈现新人亲密靠近与宾客庆祝反应，适合仪式欢庆机位；不凭单帧推定具体仪式结束时刻。"
+        },
+        {
+          "source": "W485",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。浅色天花板背景中黄色彩纸飘落，无人物"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5021,7 +4813,11 @@ window.ENWAN_DATA = {
       "images": [
         "assets/references/reviewed/W498.jpeg",
         "assets/references/reviewed/W496.jpeg",
-        "assets/references/reviewed/W497.jpeg"
+        "assets/references/reviewed/W497.jpeg",
+        "assets/references/reviewed/W477.jpeg",
+        "assets/references/reviewed/W478.jpeg",
+        "assets/references/reviewed/W666.jpeg",
+        "assets/references/reviewed/W667.jpeg"
       ],
       "image_notes": [
         {
@@ -5035,6 +4831,22 @@ window.ENWAN_DATA = {
         {
           "source": "W497",
           "reason": "用户保留图恢复：按现有画面描述归入「抛捧花」，借鉴拍摄方式，非限定真实婚礼场景。从人群后方低机位看远处新人，近处宾客背影及手机遮挡"
+        },
+        {
+          "source": "W477",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。建筑之间天空上方远处飞起一束花"
+        },
+        {
+          "source": "W478",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍天空中的旋转花束，背景楼宇及字幕"
+        },
+        {
+          "source": "W666",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍手挥花束，花瓣散落，人物不完整"
+        },
+        {
+          "source": "W667",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。蓝天下花束及花瓣飞过，主体运动模糊"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5042,35 +4854,22 @@ window.ENWAN_DATA = {
     {
       "id": "A31",
       "category": "环境与场布",
-      "title": "场地布置与空间空镜",
+      "title": "宴会厅布置与空间",
       "action_level": "纪实优先",
-      "applicable_when": "仪式区、宴会厅、签到台、婚礼静物及重要空间尚未被宾客遮挡时。",
-      "prompt": "无需引导人物；在流程前后寻找空档完成环境记录。",
-      "camera": "空间全景、入口纵深、对称/框景、布置细节和重要静物分层拍摄。",
+      "applicable_when": "宴会厅典礼前",
+      "prompt": "记录舞台、桌花、灯牌、餐桌及伴手礼，不混用酒店外部与迎宾区。",
+      "camera": "宴会厅全景及布置中景、细节。",
       "delivery_check": "场地全景、仪式区、签到/桌面布置、请柬/证件等；不把普通商品广告当婚礼布置。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/R377.jpeg",
-        "assets/references/reviewed/R391.jpeg",
         "assets/references/reviewed/U5e269db0eb8cdf8ab6f683d9.jpeg",
         "assets/references/reviewed/U26bf2270c10fc80d893c187e.jpeg",
         "assets/references/reviewed/U50e7c7e7d7384b55ffb91630.jpeg",
         "assets/references/reviewed/U411ebc41efeaaab625b7362c.jpeg",
         "assets/references/reviewed/U985d870e5ac0879c22db3e46.jpeg",
-        "assets/references/reviewed/U660d583c25eaa245f3430d95.jpeg",
-        "assets/references/reviewed/U9bbf0f212f0d8cbe5369b110.jpeg",
-        "assets/references/reviewed/U3cf7fc55f044a75ed1dae102.jpeg",
-        "assets/references/reviewed/U6ca2927d00f0be0edd310f31.jpeg"
+        "assets/references/reviewed/U660d583c25eaa245f3430d95.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "R377",
-          "reason": "采用：可迁移到婚礼回忆照片区的空间空镜，参考中轴和纵深，不作真实婚礼案例"
-        },
-        {
-          "source": "R391",
-          "reason": "采用：可参考婚礼场地入口的门洞框景、中轴及明暗层次，不将建筑当作婚礼场地"
-        },
         {
           "source": "U5e269db0eb8cdf8ab6f683d9",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店场布空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
@@ -5094,18 +4893,6 @@ window.ENWAN_DATA = {
         {
           "source": "U660d583c25eaa245f3430d95",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店场布空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U9bbf0f212f0d8cbe5369b110",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店的空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U3cf7fc55f044a75ed1dae102",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店的空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "U6ca2927d00f0be0edd310f31",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店的空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -5113,11 +4900,11 @@ window.ENWAN_DATA = {
     {
       "id": "A24",
       "category": "家庭与亲友",
-      "title": "与亲友同框交流",
+      "title": "晨间亲友交流",
       "action_level": "纪实优先",
-      "applicable_when": "宾客到场、宴席间隙、仪式结束后。",
-      "prompt": "你们聊你们的，不用管镜头。不要求所有人配合做动作。",
-      "camera": "用中景拍真实谈话；切发言者、倾听者、长辈与朋友。",
+      "applicable_when": "双方家庭晨间筹备",
+      "prompt": "记录亲友在双方家中筹备、招待、聊天与自然反应。",
+      "camera": "中景交代关系，补人物表情。",
       "delivery_check": "关系清晰的群体镜头＋人物反应；不影响就餐。",
       "is_core": true,
       "images": [
@@ -5224,20 +5011,6 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A35",
-      "category": "宴会与庆祝",
-      "title": "夜间庆祝与光影互动",
-      "action_level": "条件选拍",
-      "applicable_when": "婚宴尾声、户外派对、灯光秀或夜间补拍，有安全可控光源及场地。",
-      "prompt": "自然并肩、相视、举灯、围聚、回头或欢呼；优先LED安全光效，不安排持明火奔跑或贴近火花。",
-      "camera": "环境全景、双人及群体中景、逆光剪影、表情近景和手部光效。",
-      "delivery_check": "人物关系、光影层次、不同景别及安全性。",
-      "is_core": false,
-      "images": [],
-      "image_notes": [],
-      "reference_note": ""
-    },
-    {
       "id": "A36",
       "category": "男方拍摄",
       "title": "新郎化妆与发型",
@@ -5271,14 +5044,17 @@ window.ENWAN_DATA = {
     {
       "id": "A37",
       "category": "男方拍摄",
-      "title": "新郎穿衣与整理西装",
+      "title": "新郎穿衣与仪容整理",
       "action_level": "纪实优先",
       "applicable_when": "更换衬衫、西装、秀禾或整理领结、袖口时。",
-      "prompt": "按真实穿衣顺序记录，先拍全身，再补袖口、纽扣、领带和整理动作。",
-      "camera": "侧面中景、镜面反射、手部特写；注意服饰连续性。",
+      "prompt": "记录真实穿衣、领带、领口、袖口、鞋袜及镜前整理。",
+      "camera": "全身、中景及手部和服饰特写。",
       "delivery_check": "完整穿衣动作及两种以上细节。",
       "is_core": false,
       "images": [
+        "assets/references/reviewed/W481.jpeg",
+        "assets/references/reviewed/U40c9a8da502b501ff1d2929e.jpeg",
+        "assets/references/reviewed/U437cfd52ad4d8d24424b0dc9.jpeg",
         "assets/references/reviewed/Uf4cf777250678f85a741d8ae.jpeg",
         "assets/references/reviewed/U1f3acde7da5fe5004412066e.jpeg",
         "assets/references/reviewed/U95a6118e0d298cb26184b1b2.jpeg",
@@ -5288,6 +5064,18 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/Ud18a16d08ee96b2ba915502e.jpeg"
       ],
       "image_notes": [
+        {
+          "source": "W481",
+          "reason": "可直接参考新郎整理西装的服饰准备动作，背面中轴机位与家人整理区分。"
+        },
+        {
+          "source": "U40c9a8da502b501ff1d2929e",
+          "reason": "采用（影视/广告调度类比）：新郎系领带的手部近景，动作清晰。"
+        },
+        {
+          "source": "U437cfd52ad4d8d24424b0dc9",
+          "reason": "采用（影视/广告调度类比）：新郎镜前整理仪容，正面反射机位明确。"
+        },
         {
           "source": "Uf4cf777250678f85a741d8ae",
           "reason": "采用：真实整理袖口动作，适合新郎穿衣细节；不改变原图。"
@@ -5330,6 +5118,17 @@ window.ENWAN_DATA = {
       "delivery_check": "全身交代服装、半身姿态、自然表情。",
       "is_core": false,
       "images": [
+        "assets/references/reviewed/R136.jpeg",
+        "assets/references/reviewed/R033.jpeg",
+        "assets/references/reviewed/R126.jpeg",
+        "assets/references/reviewed/R127.jpeg",
+        "assets/references/reviewed/R135.jpeg",
+        "assets/references/reviewed/R168.jpeg",
+        "assets/references/reviewed/R169.jpeg",
+        "assets/references/reviewed/R225.jpeg",
+        "assets/references/reviewed/R349.jpeg",
+        "assets/references/reviewed/R350.jpeg",
+        "assets/references/reviewed/R351.jpeg",
         "assets/references/reviewed/Uf3225145bc2c883c7be94c6b.jpeg",
         "assets/references/reviewed/U968927436a18df51c39cc815.jpeg",
         "assets/references/reviewed/Ucb74fc568ee4d92ef1e79f0a.jpeg",
@@ -5344,6 +5143,50 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R104.jpeg"
       ],
       "image_notes": [
+        {
+          "source": "R136",
+          "reason": "采用：新郎西装站姿、窗光与竖向建筑线，适合酒店窗边单人肖像"
+        },
+        {
+          "source": "R033",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。男子在窗前办公室内站立剪影，品牌字幕"
+        },
+        {
+          "source": "R126",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。绿树与石桥中男子站立远景"
+        },
+        {
+          "source": "R127",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。湖边戴眼镜男子侧脸"
+        },
+        {
+          "source": "R135",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。树下男子扶石栏"
+        },
+        {
+          "source": "R168",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子低头"
+        },
+        {
+          "source": "R169",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。林中男子仰头"
+        },
+        {
+          "source": "R225",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。仰拍红柱与男子举手"
+        },
+        {
+          "source": "R349",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。长衣男子仰视树与屋檐"
+        },
+        {
+          "source": "R350",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性眼部超近景"
+        },
+        {
+          "source": "R351",
+          "reason": "用户保留图恢复：按现有画面描述归入「单人自然肖像与情绪」，借鉴拍摄方式，非限定真实婚礼场景。戴眼镜男性抬眼"
+        },
         {
           "source": "Uf3225145bc2c883c7be94c6b",
           "reason": "采用：新郎单人造型的低角度坐姿、侧望与窗框构图。"
@@ -5623,11 +5466,11 @@ window.ENWAN_DATA = {
     {
       "id": "A44",
       "category": "女方拍摄",
-      "title": "屋里布景场景摆拍",
+      "title": "新娘晨袍及室内布景拍摄",
       "action_level": "轻引导",
       "applicable_when": "婚房布景、室内造型完成后有补拍时间时。",
-      "prompt": "按每个布景记录正面、侧身、回眸、坐姿和环境关系；有自然互动可保留。",
-      "camera": "全身与半身、侧脸和手部，结合婚房环境。",
+      "prompt": "按晨袍阶段实际布景拍摄站姿、坐姿、侧身、回眸及细节。",
+      "camera": "全身、半身、侧脸与手部，保留婚房环境。",
       "delivery_check": "服装姿态、自然表情、空间关系。",
       "is_core": false,
       "images": [
@@ -5953,34 +5796,22 @@ window.ENWAN_DATA = {
     {
       "id": "A49",
       "category": "女方拍摄",
-      "title": "新娘出门、告别与上车",
+      "title": "新娘出门前礼俗",
       "action_level": "纪实优先",
       "applicable_when": "女方家出发仪式、盖盖头、穿鞋、告别和登车时。",
-      "prompt": "按实际礼俗记录告别、出门、上车及车窗内外的亲友互动，不要求重复。",
-      "camera": "主机位连续记录、侧机位抓家人反应和服饰手部细节。",
+      "prompt": "记录盖盖头、上轿饭、送苹果、穿婚鞋等实际礼俗，不补演。",
+      "camera": "主机连续记录，侧机抓长辈与新娘反应。",
       "delivery_check": "告别、出门及上车过程；有礼俗则完整记录。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/W504.jpeg",
-        "assets/references/reviewed/W506.jpeg",
         "assets/references/reviewed/U162396ba89c1f145f3fa6fdf.jpeg",
         "assets/references/reviewed/U7cd01f564a50e86bbc2760f7.jpeg",
         "assets/references/reviewed/Ufb7d21dcd03558f4c28cd5f0.jpeg",
         "assets/references/reviewed/U7e1d0312711bc3905e768d9d.jpeg",
         "assets/references/reviewed/Ub7a1e986fecbe828383695ab.jpeg",
-        "assets/references/reviewed/Udb2c17afe24fd538495d754b.jpeg",
-        "assets/references/reviewed/W502.jpeg",
-        "assets/references/reviewed/W505.jpeg"
+        "assets/references/reviewed/Udb2c17afe24fd538495d754b.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "W504",
-          "reason": "目录校订：从「离家上婚车」归并至「新娘出门、告别与上车」；保留原参考说明：上车动作和车门框景明确，提供车内向外的调度参考"
-        },
-        {
-          "source": "W506",
-          "reason": "目录校订：从「离家上婚车」归并至「新娘出门、告别与上车」；保留原参考说明：离家转场中具有明确告别互动，与W504登车全景形成不同动作及景别"
-        },
         {
           "source": "U162396ba89c1f145f3fa6fdf",
           "reason": "采用：女方出发礼俗的完整人物关系及盖头动作。"
@@ -6004,14 +5835,6 @@ window.ENWAN_DATA = {
         {
           "source": "Udb2c17afe24fd538495d754b",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 女方出发仪式」恢复至「新娘出门与告别」。保留原图及原始来源，不作二次筛除。"
-        },
-        {
-          "source": "W502",
-          "reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。透过车辆玻璃见红色中式礼服女子和陪伴者，在红伞下移动"
-        },
-        {
-          "source": "W505",
-          "reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。从车外贴近车门拍摄新娘低头登车，车头花饰遮挡部分画面"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6019,16 +5842,18 @@ window.ENWAN_DATA = {
     {
       "id": "A50",
       "category": "环境与场布",
-      "title": "小区及住宅外景",
+      "title": "住宅外部及小区环境",
       "action_level": "纪实优先",
       "applicable_when": "到达男方或女方家、接亲前。",
-      "prompt": "记录小区入口、楼栋、住宅外观及婚礼标识，保留真实地理与环境关系。",
-      "camera": "稳定器慢推、平移、固定全景及标识近景。",
+      "prompt": "记录真实住宅外观、门头喜字与小区道路；传统建筑画面仅借鉴框景。",
+      "camera": "稳定器慢推、平移、固定全景、门头近景。",
       "delivery_check": "入口、住宅外景及一组可用于转场的环境镜头。",
       "is_core": false,
       "images": [
         "assets/references/reviewed/U296fef6e4b9d38653ce14494.jpeg",
-        "assets/references/reviewed/U968e11ca4717ab76429c68aa.jpeg"
+        "assets/references/reviewed/U968e11ca4717ab76429c68aa.jpeg",
+        "assets/references/reviewed/R383.jpeg",
+        "assets/references/reviewed/R384.jpeg"
       ],
       "image_notes": [
         {
@@ -6038,6 +5863,14 @@ window.ENWAN_DATA = {
         {
           "source": "U968e11ca4717ab76429c68aa",
           "reason": "恢复初版已使用参考图：按原始分组「女方 · 小区空镜」恢复至「小区及住宅外景」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "R383",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。传统楼阁与红灯笼框景"
+        },
+        {
+          "source": "R384",
+          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。楼阁与红灯笼相邻帧"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6080,7 +5913,8 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/R437.jpeg",
         "assets/references/reviewed/R438.jpeg",
         "assets/references/reviewed/R439.jpeg",
-        "assets/references/reviewed/R440.jpeg"
+        "assets/references/reviewed/R440.jpeg",
+        "assets/references/reviewed/W479.jpeg"
       ],
       "image_notes": [
         {
@@ -6194,6 +6028,10 @@ window.ENWAN_DATA = {
         {
           "source": "R440",
           "reason": "用户保留图恢复：按现有画面描述归入「婚房室内布置」，借鉴拍摄方式，非限定真实婚礼场景。阳台样板间平视"
+        },
+        {
+          "source": "W479",
+          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。人物双手在窗边按贴红色剪纸喜字，逆光近景"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6475,14 +6313,18 @@ window.ENWAN_DATA = {
     {
       "id": "A56",
       "category": "接亲与转场",
-      "title": "接亲献花与亲吻",
+      "title": "新人相见、献花与亲吻",
       "action_level": "纪实优先",
       "applicable_when": "新人见面、献花或实际发生亲吻时。",
-      "prompt": "优先保留献花全过程，不要求新人重复亲吻或表演。",
-      "camera": "主机位中景连续拍摄，侧面记录表情、花束及双方反应。",
+      "prompt": "记录实际相见、献花、亲吻及双方反应，不要求重复。",
+      "camera": "主机连续中景，辅机拍第一眼、手部、花束及反打。",
       "delivery_check": "完整献花动作、真实表情及实际发生的互动。",
       "is_core": false,
       "images": [
+        "assets/references/reviewed/W768.jpeg",
+        "assets/references/reviewed/W052.jpeg",
+        "assets/references/reviewed/W061.jpeg",
+        "assets/references/reviewed/W064.jpeg",
         "assets/references/reviewed/U5ce8875d201545126a8d2438.jpeg",
         "assets/references/reviewed/Ufbfdd00b17a4cc41c3fb70ed.jpeg",
         "assets/references/reviewed/U26f62f6ccc58df1db8cde0c0.jpeg",
@@ -6491,6 +6333,22 @@ window.ENWAN_DATA = {
         "assets/references/reviewed/U7e58a0d5884336da60c48843.jpeg"
       ],
       "image_notes": [
+        {
+          "source": "W768",
+          "reason": "采用：补充A05门口迎接/到达的双人构图，前景背影、门框和迎接者反应同时入镜；A05此前无图片参考。"
+        },
+        {
+          "source": "W052",
+          "reason": "采用：相见迎接的越肩机位及张臂反应"
+        },
+        {
+          "source": "W061",
+          "reason": "采用：相见反应的干净正面单人机位"
+        },
+        {
+          "source": "W064",
+          "reason": "采用：相见的反向越肩中景，与W061互补"
+        },
         {
           "source": "U5ce8875d201545126a8d2438",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 献花、亲吻」恢复至「接亲献花与亲吻」。保留原图及原始来源，不作二次筛除。"
@@ -6711,23 +6569,16 @@ window.ENWAN_DATA = {
     {
       "id": "A62",
       "category": "环境与场布",
-      "title": "光影与抽象转场",
+      "title": "室内光影构图（辅助）",
       "action_level": "选拍",
-      "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
-      "prompt": "利用逆光、剪影、焦外、反射、遮挡或光斑形成情绪过渡。",
-      "camera": "固定机位或缓慢运动，控制曝光与虚实；避免无目的晃动。",
+      "applicable_when": "室内场景辅助构图",
+      "prompt": "仅借鉴室内虚实、反射与光线过渡，不作为独立必拍项目。",
+      "camera": "固定或缓慢移动，控制曝光。",
       "delivery_check": "适用于片头、段落连接和情绪留白。",
       "is_core": false,
       "images": [
         "assets/references/reviewed/R185.jpeg",
-        "assets/references/reviewed/R226.jpeg",
-        "assets/references/reviewed/W477.jpeg",
-        "assets/references/reviewed/W478.jpeg",
-        "assets/references/reviewed/W482.jpeg",
-        "assets/references/reviewed/W485.jpeg",
-        "assets/references/reviewed/W523.jpeg",
-        "assets/references/reviewed/W666.jpeg",
-        "assets/references/reviewed/W667.jpeg"
+        "assets/references/reviewed/R226.jpeg"
       ],
       "image_notes": [
         {
@@ -6737,60 +6588,6 @@ window.ENWAN_DATA = {
         {
           "source": "R226",
           "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。暗场狭窄亮缝"
-        },
-        {
-          "source": "W477",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。建筑之间天空上方远处飞起一束花"
-        },
-        {
-          "source": "W478",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍天空中的旋转花束，背景楼宇及字幕"
-        },
-        {
-          "source": "W482",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。贴地低机位拍西装裤及皮鞋沿酒店走廊迈步"
-        },
-        {
-          "source": "W485",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。浅色天花板背景中黄色彩纸飘落，无人物"
-        },
-        {
-          "source": "W523",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。黑色背景中男女鞋尖相抵，女子踮脚，地面有倒影"
-        },
-        {
-          "source": "W666",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。仰拍手挥花束，花瓣散落，人物不完整"
-        },
-        {
-          "source": "W667",
-          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。蓝天下花束及花瓣飞过，主体运动模糊"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
-    },
-    {
-      "id": "A63",
-      "category": "环境与场布",
-      "title": "城市建筑与街景空镜",
-      "action_level": "选拍",
-      "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
-      "prompt": "拍摄道路、建筑外立面、街巷、屋檐及交通空间，交代婚礼所在环境。",
-      "camera": "仰拍、框景、对称、纵深及稳定器移动；保持空间方向连续。",
-      "delivery_check": "环境识别、景别变化、可衔接的运动方向。",
-      "is_core": false,
-      "images": [
-        "assets/references/reviewed/R383.jpeg",
-        "assets/references/reviewed/R384.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "R383",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。传统楼阁与红灯笼框景"
-        },
-        {
-          "source": "R384",
-          "reason": "用户保留图恢复：按现有画面描述归入「城市建筑与街景空镜」，借鉴拍摄方式，非限定真实婚礼场景。楼阁与红灯笼相邻帧"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -6798,11 +6595,11 @@ window.ENWAN_DATA = {
     {
       "id": "A64",
       "category": "环境与场布",
-      "title": "标识导视与展陈构图",
+      "title": "迎宾标识与导视（构图参考）",
       "action_level": "选拍",
       "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
-      "prompt": "借鉴广告牌、展台、指示牌及展示墙的画面组织，迁移至婚礼迎宾牌、签到台、照片墙与场布。",
-      "camera": "正面、斜侧、低角度、前景遮挡及远近变化；拍摄婚礼时使用实际信息。",
+      "prompt": "商业展陈及广告画面仅借鉴迎宾牌、签到台、指示牌构图，不照搬品牌内容。",
+      "camera": "正面、斜侧、低角度和空间纵深。",
       "delivery_check": "文字信息清晰，展示主体与空间关系明确。",
       "is_core": false,
       "images": [
@@ -6954,25 +6751,20 @@ window.ENWAN_DATA = {
     {
       "id": "A65",
       "category": "环境与场布",
-      "title": "手部动作与制作细节",
+      "title": "物件制作手部构图（辅助）",
       "action_level": "选拍",
-      "applicable_when": "婚礼空镜、场地准备、转场或补拍时按实际情况选用。",
-      "prompt": "借鉴制作、整理、摆放、触摸物件的手部动作，迁移至婚礼装饰、信物、手工布置。",
-      "camera": "俯拍、侧面近景、微距和手部运动，记录动作起止。",
+      "applicable_when": "实际物件准备时的辅助构图",
+      "prompt": "非婚礼制作画面仅借鉴手部操作构图，不作为固定婚礼流程。",
+      "camera": "俯拍、侧面近景、微距，记录动作起止。",
       "delivery_check": "动作明确、材料质感及完成状态。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/R425.jpeg",
-        "assets/references/reviewed/W479.jpeg"
+        "assets/references/reviewed/R425.jpeg"
       ],
       "image_notes": [
         {
           "source": "R425",
           "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。木雕工具同构图"
-        },
-        {
-          "source": "W479",
-          "reason": "用户保留图恢复：按现有画面描述归入「手部动作与制作细节」，借鉴拍摄方式，非限定真实婚礼场景。人物双手在窗边按贴红色剪纸喜字，逆光近景"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -7097,20 +6889,6 @@ window.ENWAN_DATA = {
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
     },
     {
-      "id": "A71",
-      "category": "女方拍摄",
-      "title": "新娘晨袍单人摆拍",
-      "action_level": "轻引导",
-      "applicable_when": "晨袍造型完成时。",
-      "prompt": "镜前、窗边或床边自然坐姿、站姿、侧脸及回眸。",
-      "camera": "环境全景、半身及手部细节，利用窗光。",
-      "delivery_check": "晨袍造型完整、表情自然、景别有区别。",
-      "is_core": false,
-      "images": [],
-      "image_notes": [],
-      "reference_note": ""
-    },
-    {
       "id": "A72",
       "category": "男方拍摄",
       "title": "新郎上车镜头",
@@ -7157,12 +6935,94 @@ window.ENWAN_DATA = {
       "delivery_check": "抵达、下车和入门过程完整。",
       "is_core": false,
       "images": [
+        "assets/references/reviewed/W482.jpeg",
         "assets/references/reviewed/Ua3c81f2dd523388f216bac79.jpeg"
       ],
       "image_notes": [
         {
+          "source": "W482",
+          "reason": "用户保留图恢复：按现有画面描述归入「光影与抽象转场」，借鉴拍摄方式，非限定真实婚礼场景。贴地低机位拍西装裤及皮鞋沿酒店走廊迈步"
+        },
+        {
           "source": "Ua3c81f2dd523388f216bac79",
           "reason": "目录校订：从「婚车车队与抵达」归并至「酒店下车与入门」；保留原参考说明：恢复初版已使用参考图：按原始分组「男方 · 酒店下车、入门镜头」恢复至「婚车车队与抵达」。保留原图及原始来源，不作二次筛除。"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A74",
+      "category": "女方拍摄",
+      "title": "新娘告别、出门及上车",
+      "action_level": "纪实优先",
+      "applicable_when": "女方出门、上车及告别期间",
+      "prompt": "按实际流程拍告别、出门、上车及车窗内外互动。",
+      "camera": "主机连续跟拍，辅机抓家人反应、车门与手部。",
+      "delivery_check": "告别、出门及上车过程；有礼俗则完整记录。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/W504.jpeg",
+        "assets/references/reviewed/W506.jpeg",
+        "assets/references/reviewed/W502.jpeg",
+        "assets/references/reviewed/W505.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "W504",
+          "reason": "目录校订：从「离家上婚车」归并至「新娘出门、告别与上车」；保留原参考说明：上车动作和车门框景明确，提供车内向外的调度参考"
+        },
+        {
+          "source": "W506",
+          "reason": "目录校订：从「离家上婚车」归并至「新娘出门、告别与上车」；保留原参考说明：离家转场中具有明确告别互动，与W504登车全景形成不同动作及景别"
+        },
+        {
+          "source": "W502",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。透过车辆玻璃见红色中式礼服女子和陪伴者，在红伞下移动"
+        },
+        {
+          "source": "W505",
+          "reason": "用户保留图恢复：按现有画面描述归入「新娘出门与告别」，借鉴拍摄方式，非限定真实婚礼场景。从车外贴近车门拍摄新娘低头登车，车头花饰遮挡部分画面"
+        }
+      ],
+      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+    },
+    {
+      "id": "A75",
+      "category": "环境与场布",
+      "title": "酒店外部、入口及大堂",
+      "action_level": "纪实优先",
+      "applicable_when": "酒店入口、大堂及迎宾准备阶段",
+      "prompt": "记录酒店外景、门头、入口及大堂；非婚礼建筑画面仅供构图参考。",
+      "camera": "全景交代空间，补门头、入口纵深及迎宾环境。",
+      "delivery_check": "场地全景、仪式区、签到/桌面布置、请柬/证件等；不把普通商品广告当婚礼布置。",
+      "is_core": false,
+      "images": [
+        "assets/references/reviewed/R377.jpeg",
+        "assets/references/reviewed/R391.jpeg",
+        "assets/references/reviewed/U9bbf0f212f0d8cbe5369b110.jpeg",
+        "assets/references/reviewed/U3cf7fc55f044a75ed1dae102.jpeg",
+        "assets/references/reviewed/U6ca2927d00f0be0edd310f31.jpeg"
+      ],
+      "image_notes": [
+        {
+          "source": "R377",
+          "reason": "采用：可迁移到婚礼回忆照片区的空间空镜，参考中轴和纵深，不作真实婚礼案例"
+        },
+        {
+          "source": "R391",
+          "reason": "采用：可参考婚礼场地入口的门洞框景、中轴及明暗层次，不将建筑当作婚礼场地"
+        },
+        {
+          "source": "U9bbf0f212f0d8cbe5369b110",
+          "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店的空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U3cf7fc55f044a75ed1dae102",
+          "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店的空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
+        },
+        {
+          "source": "U6ca2927d00f0be0edd310f31",
+          "reason": "恢复初版已使用参考图：按原始分组「男方 · 酒店的空镜」恢复至「场地布置与空间空镜」。保留原图及原始来源，不作二次筛除。"
         }
       ],
       "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
@@ -7170,8 +7030,8 @@ window.ENWAN_DATA = {
   ],
   "reviewed_release": {
     "images": 444,
-    "core_cards": 24,
-    "additional_cards": 41
+    "core_cards": 17,
+    "additional_cards": 39
   },
   "reference_categories": [
     "环境与场布",
@@ -7758,8 +7618,7 @@ window.ENWAN_DATA = {
                 "G-L-groom-2"
               ],
               "cards": [
-                "A50",
-                "A63"
+                "A50"
               ],
               "reference_shots": {
                 "G-L-groom-2": [
@@ -7779,9 +7638,8 @@ window.ENWAN_DATA = {
               "cards": [
                 "A51",
                 "A52",
-                "A30",
-                "A65",
-                "A62"
+                "A62",
+                "A65"
               ],
               "reference_shots": {
                 "G-L-groom-2": [
@@ -7801,8 +7659,7 @@ window.ENWAN_DATA = {
                 "A36",
                 "A37",
                 "A02",
-                "A53",
-                "A62"
+                "A53"
               ]
             },
             {
@@ -7814,7 +7671,6 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A38",
-                "A34",
                 "A39",
                 "A26"
               ]
@@ -7870,8 +7726,7 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A08",
-                "A54",
-                "A63"
+                "A54"
               ]
             }
           ]
@@ -7900,8 +7755,7 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A06",
-                "A56",
-                "A05"
+                "A56"
               ]
             },
             {
@@ -7937,7 +7791,7 @@ window.ENWAN_DATA = {
               "title": "女方家门口及婚车",
               "original_ids": [],
               "cards": [
-                "A49",
+                "A74",
                 "A48"
               ],
               "reference_shots": {
@@ -7962,7 +7816,6 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A54",
-                "A63",
                 "A08"
               ]
             },
@@ -7973,8 +7826,7 @@ window.ENWAN_DATA = {
                 "G-L-groom-25"
               ],
               "cards": [
-                "A55",
-                "A05"
+                "A55"
               ]
             },
             {
@@ -7984,8 +7836,7 @@ window.ENWAN_DATA = {
                 "G-L-groom-26"
               ],
               "cards": [
-                "A57",
-                "A48"
+                "A57"
               ]
             },
             {
@@ -7997,17 +7848,10 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A61",
-                "A09",
                 "A10",
-                "A11",
                 "A12",
-                "A13",
-                "A14",
                 "A15",
-                "A16",
-                "A17",
                 "A28",
-                "A62",
                 "A58"
               ]
             }
@@ -8024,13 +7868,12 @@ window.ENWAN_DATA = {
                 "G-L-groom-29"
               ],
               "cards": [
-                "A54",
-                "A63"
+                "A54"
               ]
             },
             {
               "id": "M-groom-P6-entrance",
-              "title": "酒店门口及入口",
+              "title": "酒店入口及迎宾区",
               "original_ids": [
                 "G-L-groom-30",
                 "G-L-groom-31"
@@ -8038,26 +7881,12 @@ window.ENWAN_DATA = {
               "cards": [
                 "A73",
                 "A54",
-                "A31",
+                "A75",
                 "A64"
               ],
               "reference_shots": {
                 "G-L-groom-31": [
-                  1
-                ]
-              }
-            },
-            {
-              "id": "M-groom-P6-lobby",
-              "title": "酒店大堂及迎宾区",
-              "original_ids": [],
-              "cards": [
-                "A31",
-                "A64",
-                "A24"
-              ],
-              "reference_shots": {
-                "G-L-groom-31": [
+                  1,
                   2,
                   3
                 ],
@@ -8073,9 +7902,7 @@ window.ENWAN_DATA = {
                 "G-L-groom-32"
               ],
               "cards": [
-                "A31",
-                "A64",
-                "A62"
+                "A31"
               ],
               "reference_shots": {
                 "G-L-groom-32": [
@@ -8098,8 +7925,7 @@ window.ENWAN_DATA = {
                 "A18",
                 "A19",
                 "A20",
-                "A21",
-                "A24"
+                "A21"
               ]
             },
             {
@@ -8111,9 +7937,7 @@ window.ENWAN_DATA = {
               "cards": [
                 "A22",
                 "A23",
-                "A27",
-                "A35",
-                "A24"
+                "A27"
               ]
             }
           ]
@@ -8136,8 +7960,7 @@ window.ENWAN_DATA = {
                 "G-L-bride-2"
               ],
               "cards": [
-                "A50",
-                "A63"
+                "A50"
               ],
               "reference_shots": {
                 "G-L-bride-2": [
@@ -8157,9 +7980,8 @@ window.ENWAN_DATA = {
               "cards": [
                 "A51",
                 "A52",
-                "A30",
-                "A65",
-                "A62"
+                "A62",
+                "A65"
               ],
               "reference_shots": {
                 "G-L-bride-2": [
@@ -8179,12 +8001,9 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A43",
-                "A71",
                 "A44",
                 "A34",
                 "A47",
-                "A30",
-                "A65",
                 "A60",
                 "A26"
               ]
@@ -8198,9 +8017,7 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A66",
-                "A62",
-                "A67",
-                "A30"
+                "A67"
               ]
             },
             {
@@ -8212,9 +8029,7 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A46",
-                "A68",
-                "A34",
-                "A30"
+                "A68"
               ]
             },
             {
@@ -8231,8 +8046,7 @@ window.ENWAN_DATA = {
                 "A70",
                 "A48",
                 "A02",
-                "A24",
-                "A26"
+                "A24"
               ]
             }
           ]
@@ -8267,7 +8081,6 @@ window.ENWAN_DATA = {
               "cards": [
                 "A06",
                 "A56",
-                "A05",
                 "A55"
               ],
               "reference_shots": {
@@ -8309,7 +8122,7 @@ window.ENWAN_DATA = {
               "title": "女方家门口及婚车",
               "original_ids": [],
               "cards": [
-                "A49"
+                "A74"
               ],
               "reference_shots": {
                 "G-L-bride-22": [
@@ -8335,31 +8148,17 @@ window.ENWAN_DATA = {
           "groups": [
             {
               "id": "M-bride-Q5-entrance",
-              "title": "酒店外部及入口",
+              "title": "酒店入口及迎宾区",
               "original_ids": [
                 "G-L-bride-24"
               ],
               "cards": [
-                "A31",
+                "A75",
                 "A64"
               ],
               "reference_shots": {
                 "G-L-bride-24": [
-                  1
-                ]
-              }
-            },
-            {
-              "id": "M-bride-Q5-lobby",
-              "title": "酒店大堂及迎宾区",
-              "original_ids": [],
-              "cards": [
-                "A31",
-                "A64",
-                "A24"
-              ],
-              "reference_shots": {
-                "G-L-bride-24": [
+                  1,
                   2,
                   3
                 ],
@@ -8376,9 +8175,7 @@ window.ENWAN_DATA = {
               ],
               "cards": [
                 "A31",
-                "A64",
-                "A45",
-                "A62"
+                "A45"
               ],
               "reference_shots": {
                 "G-L-bride-25": [
@@ -8400,8 +8197,7 @@ window.ENWAN_DATA = {
                 "A18",
                 "A19",
                 "A20",
-                "A21",
-                "A24"
+                "A21"
               ]
             },
             {
@@ -8413,9 +8209,7 @@ window.ENWAN_DATA = {
               "cards": [
                 "A22",
                 "A23",
-                "A27",
-                "A35",
-                "A24"
+                "A27"
               ]
             }
           ]
@@ -8429,7 +8223,18 @@ window.ENWAN_DATA = {
     "A07": "A49",
     "A03": "A48",
     "A04": "A48",
-    "A33": "A57"
+    "A33": "A57",
+    "A63": "A50",
+    "A30": "A37",
+    "A05": "A56",
+    "A09": "A10",
+    "A17": "A10",
+    "A11": "A12",
+    "A13": "A12",
+    "A14": "A12",
+    "A16": "A15",
+    "A71": "A44",
+    "A35": "A22"
   },
   "original_reference_directory": [
     {
@@ -8444,8 +8249,7 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-1",
               "title": "小区空镜",
               "cards": [
-                "A50",
-                "A63"
+                "A50"
               ]
             },
             {
@@ -8469,7 +8273,7 @@ window.ENWAN_DATA = {
               "title": "细节空镜：戒指、手捧花、秀禾",
               "cards": [
                 "A52",
-                "A30"
+                "A37"
               ]
             }
           ]
@@ -8572,7 +8376,7 @@ window.ENWAN_DATA = {
               "title": "车队镜头",
               "cards": [
                 "A54",
-                "A63"
+                "A50"
               ]
             }
           ]
@@ -8606,8 +8410,7 @@ window.ENWAN_DATA = {
               "id": "G-L-groom-20",
               "title": "献花、亲吻",
               "cards": [
-                "A56",
-                "A05"
+                "A56"
               ]
             },
             {
@@ -8635,7 +8438,7 @@ window.ENWAN_DATA = {
               "title": "车队镜头（返程）",
               "cards": [
                 "A54",
-                "A63"
+                "A50"
               ]
             },
             {
@@ -8664,17 +8467,10 @@ window.ENWAN_DATA = {
               "title": "男方家唯美镜头",
               "cards": [
                 "A61",
-                "A09",
                 "A10",
-                "A11",
                 "A12",
-                "A13",
-                "A14",
                 "A15",
-                "A16",
-                "A17",
                 "A28",
-                "A32",
                 "A62"
               ]
             },
@@ -8696,7 +8492,7 @@ window.ENWAN_DATA = {
               "title": "去酒店车队",
               "cards": [
                 "A54",
-                "A63"
+                "A50"
               ]
             },
             {
@@ -8733,8 +8529,7 @@ window.ENWAN_DATA = {
                 "A20",
                 "A21",
                 "A22",
-                "A23",
-                "A35"
+                "A23"
               ]
             },
             {
@@ -8760,8 +8555,7 @@ window.ENWAN_DATA = {
               "id": "G-L-bride-1",
               "title": "小区空镜",
               "cards": [
-                "A50",
-                "A63"
+                "A50"
               ]
             },
             {
@@ -8785,7 +8579,7 @@ window.ENWAN_DATA = {
               "title": "细节空镜",
               "cards": [
                 "A52",
-                "A30"
+                "A37"
               ]
             }
           ]
@@ -8805,7 +8599,7 @@ window.ENWAN_DATA = {
               "id": "G-L-bride-6",
               "title": "新娘晨袍单人摆拍",
               "cards": [
-                "A71"
+                "A44"
               ]
             },
             {
@@ -8837,7 +8631,7 @@ window.ENWAN_DATA = {
               "title": "秀禾服换妆造",
               "cards": [
                 "A67",
-                "A30"
+                "A37"
               ]
             },
             {
@@ -8922,8 +8716,7 @@ window.ENWAN_DATA = {
               "id": "G-L-bride-20",
               "title": "献花、亲吻",
               "cards": [
-                "A56",
-                "A05"
+                "A56"
               ]
             },
             {
@@ -8979,8 +8772,7 @@ window.ENWAN_DATA = {
                 "A20",
                 "A21",
                 "A22",
-                "A23",
-                "A35"
+                "A23"
               ]
             },
             {
