@@ -2343,17 +2343,6 @@
     "git_blob": "db43c30ac4cff5b605891e7b6ca4a4ba89b448c3"
   },
   {
-    "source_key": "Ub2a591b84ea90c2c1c4c28c2",
-    "sha256": "b2a591b84ea90c2c1c4c28c28c37f85d99e679983cf5e22b072847147de443d3",
-    "file_size": 23475,
-    "assigned_card_id": "A36",
-    "visual_description": "男方 · 新郎 化妆 · 原图 25",
-    "match_reason": "恢复初版已使用参考图：按原始分组「男方 · 新郎 化妆」恢复至「新郎化妆与发型」。保留原图及原始来源，不作二次筛除。",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/Ub2a591b84ea90c2c1c4c28c2.jpeg",
-    "git_blob": "0516dabcb5f64509356b1ef18ed15bad0a206eef"
-  },
-  {
     "source_key": "Ub7a1e986fecbe828383695ab",
     "sha256": "b7a1e986fecbe828383695ab47fae0bcc145b7e02062e4b6b403fabea6d7ed31",
     "file_size": 47033,
@@ -4431,39 +4420,6 @@
     "match_type": "reference",
     "path": "assets/references/reviewed/W617.jpeg",
     "git_blob": "d8362dcb786b858b46286b39cb05efad137691a7"
-  },
-  {
-    "source_key": "W629",
-    "sha256": "f8ca7f079335de90a74166b34825729a6bdb8212a4aa530a88ac20273a44178e",
-    "file_size": 218773,
-    "assigned_card_id": "A32",
-    "visual_description": "海边步道两人分骑自行车，侧前方全景",
-    "match_reason": "双人各骑一辆、空间关系明确；仅建议安全封闭场地低速拍摄",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W629.jpeg",
-    "git_blob": "f617a9b8a7648721d8872c1f498d8d89610d93fe"
-  },
-  {
-    "source_key": "W630",
-    "sha256": "5442752355e0750fd5eb7e970feca95d870d2ba3a21b99ba2d8a159348b41928",
-    "file_size": 188347,
-    "assigned_card_id": "A32",
-    "visual_description": "两人并列骑车看向对方，侧向中景",
-    "match_reason": "与W629全景互补，可参考停稳车辆后的双人视线和中景构图",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W630.jpeg",
-    "git_blob": "f0ccaf2df9382ef50e2223490045e8eb6456256b"
-  },
-  {
-    "source_key": "W636",
-    "sha256": "c202497afe1b9336fe1328d3d091f3c36330ec663b9b2793413867c1cc36c72d",
-    "file_size": 230069,
-    "assigned_card_id": "A32",
-    "visual_description": "两人跨在各自自行车上低头扶车把，正侧中全景",
-    "match_reason": "停稳准备状态与骑行远景互补，可在安全场地静态拍摄，保留原图角落水印",
-    "match_type": "reference",
-    "path": "assets/references/reviewed/W636.jpeg",
-    "git_blob": "9041b388d3fb6eda3aaee6b6afdf5432e3763d42"
   },
   {
     "source_key": "W654",

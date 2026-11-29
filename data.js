@@ -4757,26 +4757,9 @@ window.ENWAN_DATA = {
       "camera": "先拍环境与双人关系，再拍并行、前后跟随和手脚细节。",
       "delivery_check": "骑行关系、环境和停下后的互动；安全优先。",
       "is_core": false,
-      "images": [
-        "assets/references/reviewed/W629.jpeg",
-        "assets/references/reviewed/W630.jpeg",
-        "assets/references/reviewed/W636.jpeg"
-      ],
-      "image_notes": [
-        {
-          "source": "W629",
-          "reason": "双人各骑一辆、空间关系明确；仅建议安全封闭场地低速拍摄"
-        },
-        {
-          "source": "W630",
-          "reason": "与W629全景互补，可参考停稳车辆后的双人视线和中景构图"
-        },
-        {
-          "source": "W636",
-          "reason": "停稳准备状态与骑行远景互补，可在安全场地静态拍摄，保留原图角落水印"
-        }
-      ],
-      "reference_note": "已逐图审核的动作参考；影视或广告画面仅作为调度示范。"
+      "images": [],
+      "image_notes": [],
+      "reference_note": ""
     },
     {
       "id": "A34",
@@ -5279,16 +5262,11 @@ window.ENWAN_DATA = {
       "delivery_check": "环境、操作过程、妆发完成三个景别。",
       "is_core": false,
       "images": [
-        "assets/references/reviewed/Ub2a591b84ea90c2c1c4c28c2.jpeg",
         "assets/references/reviewed/U2fba60cfa626ea7fb6109cbb.jpeg",
         "assets/references/reviewed/Uf59ab64c62fc8447ef38b9f1.jpeg",
         "assets/references/reviewed/U052cba456e03c99d83e08ae1.jpeg"
       ],
       "image_notes": [
-        {
-          "source": "Ub2a591b84ea90c2c1c4c28c2",
-          "reason": "恢复初版已使用参考图：按原始分组「男方 · 新郎 化妆」恢复至「新郎化妆与发型」。保留原图及原始来源，不作二次筛除。"
-        },
         {
           "source": "U2fba60cfa626ea7fb6109cbb",
           "reason": "恢复初版已使用参考图：按原始分组「男方 · 新郎 化妆」恢复至「新郎化妆与发型」。保留原图及原始来源，不作二次筛除。"
@@ -7205,7 +7183,7 @@ window.ENWAN_DATA = {
     }
   ],
   "reviewed_release": {
-    "images": 448,
+    "images": 444,
     "core_cards": 24,
     "additional_cards": 42
   },
