@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateWorkbench,visibleCard,permissionChoice} from './user-management-v3.1.js';
+const modules=[{id:'eos',choices:['hidden','reader']},{id:'eos-money',status:'unintegrated',choices:[]},{id:'crm-export',status:'locked',choices:[]}];
+const card={id:'eos-app',name:'EOS',visible:true,controls:[{moduleId:'eos',label:'应用权限'},{moduleId:'eos-money',label:'金额'}]};
+const valid={cards:[card],excludedModules:[{moduleId:'crm-export',reason:'独立授权'}]};
+test('valid grouped controls',()=>assert.ok(validateWorkbench(valid,modules)));
+test('orphan permission rejected',()=>assert.ok(!validateWorkbench({cards:[card]},modules)));
+test('configurable permission cannot be excluded',()=>assert.ok(!validateWorkbench({cards:[],excludedModules:modules.map(m=>({moduleId:m.id,reason:'x'}))},modules)));
+test('unknown module rejected',()=>assert.ok(!validateWorkbench({cards:[{...card,controls:[{moduleId:'unknown'}]}]},modules)));
+test('visibility not inferred',()=>assert.equal(visibleCard(card,{levels:new Map([['eos','hidden']])}),true));
+test('locked permission denied',()=>assert.ok(!permissionChoice(modules[2])));
