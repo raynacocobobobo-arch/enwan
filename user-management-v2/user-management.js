@@ -24,6 +24,9 @@ const css=String.raw`
 .ewum .badge{display:inline-block;font-size:12px;color:#344054;background:#edf1f6;border-radius:6px;padding:2px 6px;overflow-wrap:anywhere}.ewum .permission{padding:10px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,46%);align-items:center;gap:8px}.ewum .permission select,.ewum .levelpick{width:100%;padding:8px 5px;font-size:14px}.ewum .levelpick{display:flex;justify-content:space-between;align-items:center;gap:4px;text-align:left;color:var(--blue)}.ewum .choices{grid-column:1/-1;display:grid;gap:6px;padding:4px 0 6px}.ewum .choices button{text-align:left;padding:9px 10px}.ewum .choices button[aria-pressed=true]{border-color:var(--blue);background:#eaf3ff}.ewum .choices small{margin-top:3px}.ewum .choices .titleline{display:flex;gap:8px;justify-content:space-between;align-items:center}.ewum .permission strong{font-size:15px;overflow-wrap:anywhere}.ewum .permission small{display:block}.ewum .alert{border-left:3px solid #b45309;padding:10px;background:#fff7e8;color:#783d13;margin:10px 0;overflow-wrap:anywhere}.ewum .notice{padding:8px;color:var(--muted)}.ewum .actions{position:sticky;bottom:0;background:var(--bg);padding:10px 0 calc(8px + env(safe-area-inset-bottom));display:flex;gap:8px;align-items:center;z-index:2}.ewum .actions button{flex:1}.ewum .rolehelp{padding:10px 0;border-top:1px solid var(--line)}.ewum .rolehelp p{font-size:14px;color:var(--muted)}.ewum .count{font-size:13px;color:var(--muted);font-weight:400}.ewum .spacer{height:6px}
 @media(min-width:700px){.ewum{padding:24px}.ewum .panel{padding:16px}.ewum .permission{grid-template-columns:minmax(0,1fr) 200px}}
 @media(max-width:350px){.ewum .permission{grid-template-columns:minmax(0,1fr)}.ewum .row-end{max-width:42%}.ewum h1{font-size:20px}}
+.ewum{padding-top:10px}.ewum .bar{gap:4px;margin-bottom:6px}.ewum .bar h1{font-size:21px}.ewum .bar button{padding:4px 7px;min-height:44px;font-size:14px}.ewum .bar .help-link{white-space:nowrap}.ewum .panel{padding:10px;margin:8px 0;border-radius:10px}.ewum .list-panel{min-width:0}.ewum .list-meta{padding:0 2px}.ewum .list-meta button{padding:4px 8px}.ewum .search{margin:4px 0 8px}.ewum .filters{margin-bottom:8px}.ewum .department-panel{padding:0 10px;margin:6px 0}.ewum .department-panel summary{min-height:44px}.ewum .person{min-height:54px;padding:7px 0;gap:8px}.ewum .person-name{font-size:15px}.ewum .person-meta{font-size:12px}.ewum .row-end{gap:2px}.ewum .notice{padding:5px 0;font-size:13px}.ewum .rolehelp{padding:7px 0}.ewum .help-content[hidden]{display:none}.ewum .permission{padding:8px 0}.ewum .choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.ewum .choices button{display:flex;align-items:center;justify-content:space-between;gap:4px;min-height:44px;padding:6px 8px;font-size:13px;text-align:left}.ewum .choices button strong{font-size:13px}.ewum .choices button[aria-pressed=true]{border:2px solid var(--blue);padding:5px 7px;background:#eaf3ff}.ewum .check{color:var(--blue);font-weight:700}.ewum .level-hint{grid-column:1/-1;font-size:12px;color:var(--muted);line-height:1.4}.ewum [data-level=manager1]{color:#a22a25}.ewum [data-level=manager2]{color:#1769d2}.ewum [data-level=editor]{color:#15743e}.ewum [data-level=reader]{color:#536273}.ewum [data-level=finance]{color:#87520d}.ewum [data-level=hidden],.ewum [data-level=legacy]{color:#647081}.ewum .actions{margin-top:6px}
+@media(max-width:350px){.ewum .bar h1{font-size:19px}.ewum .bar button{font-size:13px;padding:4px 5px}.ewum .choices button strong{font-size:12px}}
+
 `;
 function node(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=String(txt);return el}
 function add(el,...children){el.append(...children.filter(Boolean));return el}
@@ -33,6 +36,15 @@ function choice(items,value,onchange,label){const s=node('select');s.setAttribut
 function group(items,key){const m=new Map();for(const x of items){const k=key(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)}return [...m].sort((a,b)=>a[0].localeCompare(b[0],'zh-CN'))}
 const str=x=>typeof x==='string'?x:'';
 const dept=x=>str(x.department)||'未分部门';
+const DEPT_ORDER=['管理层','剪辑后期新媒体','活动部','摄影部','商务部','财务部','厨房','兼职','甲方','未分部门'];
+export function compareDepartments(a,b){const rank=x=>{const i=DEPT_ORDER.indexOf(x);return i<0?DEPT_ORDER.length:i};return rank(a)-rank(b)||a.localeCompare(b,'zh-CN')}
+export function moduleGroup(m){const state=str(m.status),note=str(m.note);
+ if(state==='unintegrated'||/未接入统一鉴权|未接入|独立鉴权|旧名单|占位/.test(note)&&m.choices.length===0)return '未接入统一鉴权';
+ return str(m.group)||'其他系统'}
+function identitySummary(u){return str(u.permissionSummary)|| (str(u.identityLabel)?'原角色：'+u.identityLabel:'按系统授权')}
+function levelTone(id){return validLevel(id)?id:'legacy'}
+function readExpanded(){try{const v=JSON.parse(sessionStorage.getItem('enwan-usermgmt-v2-departments')||'null');if(Array.isArray(v)&&v.every(x=>typeof x==='string'))return new Set(v)}catch{}return new Set(['管理层'])}
+function saveExpanded(s){try{sessionStorage.setItem('enwan-usermgmt-v2-departments',JSON.stringify([...s]))}catch{}}
 const validLevel=id=>levelMap.has(id);
 function labelOf(id){return levelMap.get(id)?.label||'原有自定义权限'}
 function assertUsers(r){if(!r||!Array.isArray(r.users))throw Error('用户列表返回格式异常');const ids=new Set();for(const u of r.users){if(!u||typeof u.id!=='string'||!u.id||ids.has(u.id)||typeof u.name!=='string'||typeof u.active!=='boolean')throw Error('账户数据不完整或重复');ids.add(u.id)}return r.users}
@@ -44,43 +56,44 @@ export function mountUserManagement(root,adapter){
  if(!document.getElementById('ewum-v2-css')){const style=node('style');style.id='ewum-v2-css';style.textContent=css;document.head.append(style)}
  root.classList.add('ewum');const wrap=node('main','wrap');root.replaceChildren(wrap);
  let users=[],query='',department='',status='all',detail=null,draft=null,busy=false,error='',message='',view='list',epoch=0,disposed=false;
- let expanded=new Set(),moduleQuery='',moduleOpen=new Set(),pickerId=null,searchEl=null;
+ let expanded=readExpanded(),moduleQuery='',moduleOpen=new Set(),pickerId=null,searchEl=null,helpOpen=false;
  const canLeave=()=>!dirty()||window.confirm('尚有未保存的修改，确定放弃？');
  const dirty=()=>{if(!detail||!draft)return false;try{const p=buildPatch(detail,draft);return !!(p.permissions.length||Object.keys(p.profile).length||Object.hasOwn(p,'active'))}catch{return true}};
  const onUnload=e=>{if(dirty()){e.preventDefault();e.returnValue=''}};
  window.addEventListener('beforeunload',onUnload);
- function header(title,back){const bar=node('header','bar');if(back)add(bar,btn('‹ 返回',back,'link'));add(bar,node('h1','grow',title));return bar}
+ function header(title,back,showHelp=true){const bar=node('header','bar');if(back)add(bar,btn('‹ 返回',back,'link'));add(bar,node('h1','grow',title));if(showHelp){const b=btn('权限说明',()=>{helpOpen=!helpOpen;const panel=wrap.querySelector('[data-ew-help]');if(panel)panel.hidden=!helpOpen;b.setAttribute('aria-expanded',String(helpOpen))},'link help-link');b.setAttribute('aria-expanded',String(helpOpen));add(bar,b)}return bar}
+ function contextualHelp(){const d=node('section','panel help-content');d.dataset.ewHelp='1';d.hidden=!helpOpen;add(d,node('h2','','六种标准权限'));for(const level of LEVELS)add(d,add(node('div','rolehelp'),node('strong','',level.label),node('p','',level.desc)));add(d,node('p','notice','按单个系统授权，不逐级继承；仅显示该系统实际支持的权限。甲方、外包及自定义授权保留原规则。'));return d}
  function alertArea(){if(error){const n=node('div','alert',error);n.setAttribute('role','alert');add(wrap,n)}if(message){const n=node('div','notice',message);n.setAttribute('role','status');add(wrap,n)}}
  function lock(){for(const c of wrap.querySelectorAll('button,input,select'))c.disabled=true}
  function render(){if(disposed)return;wrap.replaceChildren();if(view==='list')renderList();else if(view==='detail')renderDetail();else {add(wrap,header('用户管理',()=>{epoch++;busy=false;view='list';error='';render()}),node('p','notice','正在读取账户详情…'));}if(busy)lock()}
  function renderList(){
   const bar=header('用户管理',typeof adapter.goBack==='function'?()=>adapter.goBack():null);
   if(typeof adapter.openCreate==='function')add(bar,btn('＋ 新增',()=>runFlow('openCreate'),'primary'));
-  add(wrap,bar,helpPanel());alertArea();
-  const panel=node('section','panel');const top=node('div','line');add(top,node('h2','grow','人员列表'),node('small','',users.length+' 人'),btn('刷新',()=>load(),'link'));add(panel,top);
+  add(wrap,bar,contextualHelp());alertArea();
+  const panel=node('section','list-panel');const top=node('div','line list-meta');add(top,node('small','grow',users.length+' 个账户 · '+users.filter(u=>u.active).length+' 启用 · '+users.filter(u=>!u.active).length+' 停用'),btn('刷新',()=>load(),'link'));add(panel,top);
   searchEl=node('input','search');searchEl.type='search';searchEl.placeholder='搜索姓名、部门、职位';searchEl.value=query;searchEl.setAttribute('aria-label','搜索人员');
   const results=node('div');searchEl.addEventListener('input',()=>{query=searchEl.value;drawList(results)});add(panel,searchEl);
-  const filters=node('div','filters');const departments=[...new Set(users.map(dept))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+  const filters=node('div','filters');const departments=[...new Set(users.map(dept))].sort(compareDepartments);
   add(filters,choice([['','全部部门'],...departments.map(d=>[d,d])],department,v=>{department=v;drawList(results)},'部门筛选'),choice([['all','全部状态'],['active','已启用'],['off','已停用']],status,v=>{status=v;drawList(results)},'状态筛选'));
   add(panel,filters,results);add(wrap,panel);drawList(results)
  }
  function drawList(target){
   target.replaceChildren();const q=query.trim().toLocaleLowerCase();const filtered=users.filter(u=>(!department||dept(u)===department)&&(status==='all'||(status==='active')===u.active)&&(!q||[u.name,u.department,u.position,u.identityLabel].some(x=>str(x).toLocaleLowerCase().includes(q))));
   if(!filtered.length){add(target,node('p','notice',error?'账户列表读取失败，请刷新重试。':busy?'正在加载账户…':users.length?'没有符合条件的账户。':'暂无账户。'));return}
-  for(const [name,people] of group(filtered,dept)){const d=node('details','panel');d.open=!!q||expanded.has(name);d.addEventListener('toggle',()=>{if(!d.isConnected)return;d.open?expanded.add(name):expanded.delete(name)});add(d,add(node('summary'),node('span','grow',name),node('span','count',people.length+' 人')));
-   for(const u of people.sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'))){const b=btn('',()=>openUser(u.id),'person');const info=add(node('div','grow'),node('span','person-name',u.name),node('span','person-meta',[u.position,u.identityLabel].filter(Boolean).join(' · ')||'—'));const end=add(node('div','row-end'),node('span','status'+(u.active?'':' off'),u.active?'已启用':'已停用'));if(u.moneyLabel)add(end,node('span','badge',u.moneyLabel));add(b,info,end,node('span','chevron','›'));add(d,b)}add(target,d)
+  for(const [name,people] of group(filtered,dept).sort((a,b)=>compareDepartments(a[0],b[0]))){const d=node('details','panel department-panel');d.open=!!q||!!department||expanded.has(name);d.addEventListener('toggle',()=>{if(!d.isConnected||q||department)return;d.open?expanded.add(name):expanded.delete(name);saveExpanded(expanded)});add(d,add(node('summary'),node('span','grow',name),node('span','count',people.length+' 人')));
+   for(const u of people.sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'))){const b=btn('',()=>openUser(u.id),'person');const info=add(node('div','grow'),node('span','person-name',u.name),node('span','person-meta',[u.position,identitySummary(u)].filter(Boolean).join(' · ')));const end=add(node('div','row-end'),node('span','status'+(u.active?'':' off'),u.active?'已启用':'已停用'));if(u.moneyLabel)add(end,node('span','badge',u.moneyLabel));add(b,info,end,node('span','chevron','›'));add(d,b)}add(target,d)
   }
  }
- async function load(){const ticket=++epoch;busy=true;error='';view='list';render();try{const list=assertUsers(await adapter.listUsers());if(ticket!==epoch||disposed)return;users=list;if(!expanded.size&&users.length)for(const d of new Set(users.map(dept)))expanded.add(d);if(department&&!users.some(u=>dept(u)===department))department=''}catch(e){if(ticket===epoch)error='无法读取已有账户：'+(e?.message||'请重试')}finally{if(ticket===epoch){busy=false;render()}}}
+ async function load(){const ticket=++epoch;busy=true;error='';view='list';render();try{const list=assertUsers(await adapter.listUsers());if(ticket!==epoch||disposed)return;users=list;if(department&&!users.some(u=>dept(u)===department))department=''}catch(e){if(ticket===epoch)error='无法读取已有账户：'+(e?.message||'请重试')}finally{if(ticket===epoch){busy=false;render()}}}
  function initDraft(){draft={levels:new Map(),profile:{},active:detail.person.active};moduleQuery='';moduleOpen=new Set();pickerId=null}
- async function openUser(id){const ticket=++epoch;view='loading';busy=true;error='';message='';render();try{const data=assertDetail(await adapter.getUser(id),id);if(ticket!==epoch||disposed)return;detail=data;initDraft();view='detail'}catch(e){if(ticket===epoch){view='list';error='无法读取账户：'+(e?.message||'请重试')}}finally{if(ticket===epoch){busy=false;render()}}}
+ async function openUser(id){const ticket=++epoch;view='loading';busy=true;error='';message='';render();try{const data=assertDetail(await adapter.getUser(id),id);if(ticket!==epoch||disposed)return;detail=data;initDraft();helpOpen=false;view='detail';window.scrollTo(0,0)}catch(e){if(ticket===epoch){view='list';error='无法读取账户：'+(e?.message||'请重试')}}finally{if(ticket===epoch){busy=false;render()}}}
  function back(){if(busy||!canLeave())return;detail=null;draft=null;message='';load()}
  function renderDetail(){
-  const p=detail.person;add(wrap,header('账户设置',back),helpPanel());alertArea();
-  const basic=node('section','panel');add(basic,add(node('div','line'),node('h2','grow',p.name),node('span','status'+(p.active?'':' off'),p.active?'已启用':'已停用')),node('small','',p.identityLabel||'原有账户身份'));
-  for(const [k,label] of [['department','部门'],['position','职位']]){const field=node('label','',label);const value=Object.hasOwn(draft.profile,k)?draft.profile[k]:str(p[k]);const available=detail.profileChoices?.[k];if(Array.isArray(available)&&available.length){const items=[...new Set([str(p[k]),...available])].map(v=>[v,v||'未设置']);add(field,choice(items,value,v=>{draft.profile[k]=v;updateSave()},label))}else add(field,node('p','',value||'未设置'));add(basic,field)}
+  const p=detail.person;add(wrap,header('账户设置',back),contextualHelp());alertArea();
+  const basic=node('section','panel');add(basic,add(node('div','line'),node('h2','grow',p.name),node('span','status'+(p.active?'':' off'),p.active?'已启用':'已停用')),node('small','',identitySummary(p)));
+  for(const [k,label] of [['department','部门'],['position','职位']]){const field=node('label','',label);const value=Object.hasOwn(draft.profile,k)?draft.profile[k]:str(p[k]);const available=detail.profileChoices?.[k];if(k==='position'&&!value&&!(Array.isArray(available)&&available.length))continue;if(Array.isArray(available)&&available.length){const items=[...new Set([str(p[k]),...available])].map(v=>[v,v||'未设置']);add(field,choice(items,value,v=>{draft.profile[k]=v;updateSave()},label))}else add(field,node('p','',value||'未设置'));add(basic,field)}
   add(wrap,basic);
-  const perms=node('section','panel');add(perms,node('h2','','各系统权限'),node('p','notice','只修改选中的系统；未修改的历史权限保持原样。'));
+  const perms=node('section','panel');add(perms,node('h2','','各系统权限'),node('p','notice','仅保存本次修改，原授权保持不变。'));
   const s=node('input','search');s.type='search';s.placeholder='搜索系统名称';s.value=moduleQuery;s.setAttribute('aria-label','搜索系统');const results=node('div');s.addEventListener('input',()=>{moduleQuery=s.value;drawModules(results)});add(perms,s,results);drawModules(results);add(wrap,perms);
   const account=node('section','panel');add(account,node('h2','','账户安全'));
   if(typeof adapter.openPasswordReset==='function'&&detail.canResetPassword===true)add(account,btn('重置密码',()=>runFlow('openPasswordReset',p.id),'link'));
@@ -89,13 +102,13 @@ export function mountUserManagement(root,adapter){
  }
  function drawModules(target){target.replaceChildren();const q=moduleQuery.trim().toLocaleLowerCase();const modules=detail.modules.filter(m=>!q||[m.name,m.group].some(v=>str(v).toLocaleLowerCase().includes(q)));
   if(!modules.length){add(target,node('p','notice','没有匹配的系统'));return}
-  for(const [name,ms] of group(modules,m=>str(m.group)||'其他系统')){const d=node('details');d.open=!!q||moduleOpen.has(name);d.addEventListener('toggle',()=>{if(!d.isConnected)return;d.open?moduleOpen.add(name):moduleOpen.delete(name)});add(d,add(node('summary'),node('span','grow',name),node('span','count',ms.length+' 项')));
-   for(const m of ms){const current=draft.levels.has(m.id)?draft.levels.get(m.id):m.level;const row=node('div','permission');const title=add(node('div'),node('strong','',m.name||m.id),node('small','',m.level===null?'原有自定义权限 · 不修改即保留':m.note||''));let control;
-    if(m.choices.length===0){control=node('span','badge',labelOf(current))}else{
+  for(const [name,ms] of group(modules,moduleGroup).sort((a,b)=>(a[0]==='未接入统一鉴权')-(b[0]==='未接入统一鉴权')||a[0].localeCompare(b[0],'zh-CN'))){const d=node('details');d.open=!!q||moduleOpen.has(name);d.addEventListener('toggle',()=>{if(!d.isConnected)return;d.open?moduleOpen.add(name):moduleOpen.delete(name)});add(d,add(node('summary'),node('span','grow',name),node('span','count',ms.length+' 项')));
+   for(const m of ms){const current=draft.levels.has(m.id)?draft.levels.get(m.id):m.level;const row=node('div','permission');const title=add(node('div'),node('strong','',m.name||m.id),node('small','',[m.note,m.level===null&&m.choices.length?'原有自定义权限 · 不修改即保留':''].filter(Boolean).join(' · ')));let control;
+    if(m.choices.length===0){control=node('span','badge',moduleGroup(m)==='未接入统一鉴权'?'未接入 · 保留原值':'原有授权 · 锁定')}else{
      const options=m.choices.map(x=>[x,labelOf(x),levelMap.get(x).desc]);
      if(m.level===null)options.unshift([null,'保留原有权限','当前为自定义授权，不自动转换。']);else if(!m.choices.includes(m.level))options.unshift([m.level,labelOf(m.level)+'（保持）','保留现有授权。']);
-     control=btn('',()=>{pickerId=pickerId===m.id?null:m.id;moduleOpen.add(name);drawModules(target)},'levelpick');control.setAttribute('aria-expanded',String(pickerId===m.id));control.setAttribute('aria-label',(m.name||m.id)+'：'+labelOf(current));add(control,node('span','',labelOf(current)),node('span','',pickerId===m.id?'⌃':'⌄'));
-     if(pickerId===m.id){const choices=node('div','choices');for(const [value,label,desc] of options){const pick=btn('',()=>{if(value===m.level)draft.levels.delete(m.id);else draft.levels.set(m.id,value);pickerId=null;moduleOpen.add(name);drawModules(target);updateSave()});pick.setAttribute('aria-pressed',String(value===current));add(pick,add(node('div','titleline'),node('strong','',label),value===current?node('small','','当前选中'):null),node('small','',desc));add(choices,pick)}add(row,title,control,choices);add(d,row);continue}
+     control=btn('',()=>{pickerId=pickerId===m.id?null:m.id;moduleOpen.add(name);drawModules(target)},'levelpick');control.setAttribute('aria-expanded',String(pickerId===m.id));control.setAttribute('aria-label',(m.name||m.id)+'：'+labelOf(current));control.dataset.level=levelTone(current);add(control,node('span','',labelOf(current)),node('span','',pickerId===m.id?'⌃':'⌄'));
+     if(pickerId===m.id){const choices=node('div','choices');for(const [value,label,desc] of options){const pick=btn('',()=>{if(value===m.level)draft.levels.delete(m.id);else draft.levels.set(m.id,value);pickerId=null;moduleOpen.add(name);drawModules(target);updateSave()});pick.setAttribute('aria-pressed',String(value===current));pick.dataset.level=levelTone(value);pick.title=desc;add(pick,node('strong','',label),value===current?node('span','check','✓'):null);add(choices,pick)}add(row,title,control,choices,node('p','level-hint',levelMap.get(current)?.desc||'原有自定义授权保持不变，除非主动选择新权限。'));add(d,row);continue}
     }
     add(row,title,control);add(d,row)
    }add(target,d)
