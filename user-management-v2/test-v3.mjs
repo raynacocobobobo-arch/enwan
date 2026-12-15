@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateWorkbench,visibleCard,permissionChoice} from './user-management-v3.js';
+const mods=[{id:'fleet',choices:['hidden','reader']}];
+const card={id:'fleet-tile',name:'车辆',moduleId:'fleet',visible:true,visibilityByLevel:{hidden:false,reader:true}};
+test('valid actual registry',()=>assert.ok(validateWorkbench({cards:[card]},mods)));
+test('missing registry rejected',()=>assert.ok(!validateWorkbench(null,mods)));
+test('unknown module rejected',()=>assert.ok(!validateWorkbench({cards:[{...card,moduleId:'unknown'}]},mods)));
+test('duplicate cards rejected',()=>assert.ok(!validateWorkbench({cards:[card,card]},mods)));
+test('explicit preview visibility',()=>assert.equal(visibleCard(card,{levels:new Map([['fleet','hidden']])}),false));
+test('visibility not inferred from level',()=>assert.equal(visibleCard({...card,visibilityByLevel:undefined},{levels:new Map([['fleet','hidden']])}),true));
+test('locked denied',()=>assert.ok(!permissionChoice({status:'locked',choices:['reader']})));
+test('unintegrated denied',()=>assert.ok(!permissionChoice({status:'unintegrated',choices:['reader']})));
+test('supported permission allowed',()=>assert.ok(permissionChoice({status:'configurable',choices:['reader']})));
+test('empty choices denied',()=>assert.ok(!permissionChoice({choices:[]})));
