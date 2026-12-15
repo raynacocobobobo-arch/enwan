@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>用户管理 V2 · 离线演示</title><style>body{margin:0}#demo-banner{font:14px/1.5 system-ui;background:#fff7e6;color:#783d13;padding:9px 12px;text-align:center}</style></head>
+<body><div id="demo-banner">仅为虚构账户的界面演示，刷新后恢复，不连接公司服务器。</div><div id="users"></div>
+<script type="module">
+import {mountUserManagement,LEVELS} from './user-management.js';
+const all=LEVELS.map(x=>x.id),basic=['editor','reader','hidden'];
+const users=[
+{id:'demo-1',name:'示例人员 A',department:'管理层',position:'负责人',identityLabel:'一级管理者',moneyLabel:'全部金额',active:true},
+{id:'demo-2',name:'示例人员 B',department:'管理层',position:'部门主管',identityLabel:'二级管理者',moneyLabel:'无金额权限',active:true},
+{id:'demo-3',name:'示例人员 C',department:'摄影部',position:'摄影师',identityLabel:'可编辑使用者',moneyLabel:'无金额权限',active:true},
+{id:'demo-4',name:'示例人员 D',department:'摄影部',position:'摄影助理',identityLabel:'只读使用者',moneyLabel:'无金额权限',active:true},
+{id:'demo-5',name:'示例人员 E',department:'财务部',position:'财务',identityLabel:'财务使用者',moneyLabel:'财务金额',active:true},
+{id:'demo-6',name:'示例人员 F',department:'后期部',position:'后期制作',identityLabel:'原有自定义权限',moneyLabel:'按原授权',active:false}];
+const modules=[
+{id:'calendar',name:'恩万日程系统',group:'日常办公',choices:basic},
+{id:'log',name:'恩万日志系统',group:'日常办公',choices:basic},
+{id:'meal',name:'恩万餐厅',group:'日常办公',choices:all},
+{id:'fleet',name:'恩万车辆管理',group:'资产管理',choices:all},
+{id:'equipment',name:'器材库存管理',group:'资产管理',choices:all},
+{id:'eos',name:'EOS · 项目运营',group:'项目生产',choices:all},
+{id:'hrpm',name:'HRPM · 视频运营',group:'项目生产',choices:all},
+{id:'guide',name:'婚礼拍摄手册 2.0',group:'项目生产',choices:basic},
+{id:'accounts',name:'用户管理',group:'平台安全',choices:[]}];
+const records=new Map(users.map((u,i)=>[u.id,{revision:1,levels:Object.fromEntries(modules.map(m=>[m.id,m.id==='accounts'?'hidden':i===5?null:m.choices.includes(all[i])?all[i]:'reader']))}]));
+const copy=x=>JSON.parse(JSON.stringify(x));
+const adapter={
+async listUsers(){return {users:copy(users)}},
+async getUser(id){const person=users.find(u=>u.id===id),r=records.get(id);return copy({person,revision:String(r.revision),modules:modules.map(m=>({...m,level:r.levels[m.id]})),profileChoices:{department:['管理层','摄影部','后期部','财务部'],position:['负责人','部门主管','摄影师','摄影助理','财务','后期制作']},canChangeActive:true,canResetPassword:true})},
+async saveUser(id,patch){const r=records.get(id),u=users.find(x=>x.id===id);if(String(r.revision)!==patch.revision)throw Error('演示版本冲突');for(const p of patch.permissions){if(!modules.find(m=>m.id===p.moduleId)?.choices.includes(p.level))throw Error('不支持该权限')}for(const p of patch.permissions)r.levels[p.moduleId]=p.level;Object.assign(u,patch.profile);if(typeof patch.active==='boolean')u.active=patch.active;if(patch.permissions.length){u.identityLabel='各系统独立授权';u.moneyLabel=Object.values(r.levels).some(x=>x==='manager1'||x==='finance')?'部分模块金额可见':'按模块权限'}r.revision++},
+async openPasswordReset(){alert('演示：真实环境由原密码重置流程处理，不保存任何密码。')},
+async openCreate(){alert('演示：真实环境复用原有新增账户及人员映射流程。')},
+goBack(){alert('演示：真实环境返回现有工作台。')}
+};
+mountUserManagement(document.getElementById('users'),adapter);
+</script></body></html>
